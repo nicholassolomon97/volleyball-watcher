@@ -66,6 +66,17 @@
       "venue": "Pier 6 Brooklyn Heights 9PM",
       "venue_slug": "pier-6"
     },
+    "6247efb5-0306-40ca-bf60-4e0565b0961b": {
+      "count": "0",
+      "date": "2026-12-09T23:00:00+00:00",
+      "end": "18:45",
+      "full_name": "Wednesday 12/9 - Volleyball (6v6) - Pier 25 West Village 6PM",
+      "max": "14",
+      "start": "18:00",
+      "type": "Wednesday - Volleyball - West Village",
+      "venue": "Pier 25 West Village 6PM",
+      "venue_slug": "pier-25"
+    },
     "7b803fd3-934f-41e9-9b3c-276dacc61e57": {
       "count": "5",
       "date": "2026-12-08T00:15:00+00:00",
@@ -121,6 +132,17 @@
       "venue": "88 Bishop Jersey City",
       "venue_slug": null
     },
+    "be0c6479-8722-42ac-aee6-b67c7a19d0d6": {
+      "count": "6",
+      "date": "2026-12-09T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Wednesday 12/9 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
+      "max": "16",
+      "start": "18:00",
+      "type": "Wednesday - Volleyball - Williamsburg",
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
+    },
     "c26b607b-f50e-4833-a51b-2e69d865dac0": {
       "count": "0",
       "date": "2026-12-01T00:00:00+00:00",
@@ -142,6 +164,17 @@
       "type": "Saturday - Volleyball - Jersey City",
       "venue": "Kotofit - 88 Bishop",
       "venue_slug": "kotofit-88-bishop"
+    },
+    "f46834c3-9e40-46f1-9ef0-db8d227b7a2e": {
+      "count": "0",
+      "date": "2026-12-10T00:15:00+00:00",
+      "end": "20:00",
+      "full_name": "Wednesday 12/9 - Volleyball (6v6) - Art and Design Midtown East 7:15PM",
+      "max": "32",
+      "start": "19:15",
+      "type": "Wednesday - Volleyball - Midtown East",
+      "venue": "Art and Design Midtown East",
+      "venue_slug": "art-and-design"
     }
   },
   "seen": {
@@ -160,6 +193,7 @@
     "4d8d7893-e9a5-41c6-8eab-158a02a6b091": "2026-11-30",
     "5847919c-5d3c-42ac-90cb-b27c4e4e8abc": "2026-12-01",
     "5bd7c2c5-8a17-40c3-89a2-1792c5bca745": "2026-12-01",
+    "6247efb5-0306-40ca-bf60-4e0565b0961b": "2026-12-09",
     "6c9c364d-9efa-4b24-9458-fb9d7d7611b8": "2026-11-29",
     "6d8f480e-24c6-4237-ba9e-9257da2f67e4": "2026-11-30",
     "7b803fd3-934f-41e9-9b3c-276dacc61e57": "2026-12-07",
@@ -173,12 +207,14 @@
     "a17af972-3e21-410f-8aaa-b12b6f664ee2": "2026-12-06",
     "a28bf5f2-caa7-44fa-a4f6-0393918267fb": "2026-12-07",
     "a3f62f6a-79f5-424c-8a09-8bfefc079911": "2026-11-29",
+    "be0c6479-8722-42ac-aee6-b67c7a19d0d6": "2026-12-09",
     "c26b607b-f50e-4833-a51b-2e69d865dac0": "2026-11-30",
     "d0f522e9-2873-433e-9d88-f5786dfab80b": "2026-12-05",
     "dd80e01b-6200-4d12-aa50-7a5cdda4fc52": "2026-12-05",
     "e441edd6-d979-4900-bd12-e61be890cd52": "2026-12-08",
     "e6fd34db-44cd-4fc7-979d-e1f54472474e": "2026-12-08",
     "eee4f3d6-135e-4d59-9ad4-aeab6eb2159a": "2026-11-30",
-    "f38ce8a1-65c3-4908-a429-18943ab09b18": "2026-11-29"
+    "f38ce8a1-65c3-4908-a429-18943ab09b18": "2026-11-29",
+    "f46834c3-9e40-46f1-9ef0-db8d227b7a2e": "2026-12-09"
   }
 }
