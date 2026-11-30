@@ -22,17 +22,6 @@
       "venue": "Pier 25 West Village 6PM",
       "venue_slug": "pier-25"
     },
-    "1fd6f488-3c2e-49c3-9992-b6569032cc05": {
-      "count": "15",
-      "date": "2026-12-02T23:00:00+00:00",
-      "end": "19:00",
-      "full_name": "Wednesday 12/2 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
-      "max": "16",
-      "start": "18:00",
-      "type": "Wednesday - Volleyball - Williamsburg",
-      "venue": "The Post BK - 100 Dobbin St",
-      "venue_slug": "the-post-bk-100-dobbin-st"
-    },
     "23c383b7-c094-45d3-a80b-681d9f1f0e5d": {
       "count": "14",
       "date": "2026-12-03T01:45:00+00:00",
@@ -41,7 +30,7 @@
       "max": "16",
       "start": "20:45",
       "type": "Wednesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
     },
     "292fd440-36ab-4c67-ae62-482805931ec0": {
@@ -53,7 +42,7 @@
       "start": "20:30",
       "type": null,
       "venue": "Chelsea Piers",
-      "venue_slug": null
+      "venue_slug": "chelsea-piers-1"
     },
     "2fff64d4-507d-410c-a8ab-c4d08f90e17b": {
       "count": "1",
@@ -129,8 +118,8 @@
       "max": "16",
       "start": "18:00",
       "type": "Tuesday - Volleyball - Williamsburg",
-      "venue": "100 Dobbin St Williamsburg 6PM",
-      "venue_slug": null
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
     },
     "43e5cf20-4e66-45dd-8f70-0c9a3a1a487e": {
       "count": "10",
@@ -205,9 +194,9 @@
       "full_name": "Thursday 12/10 - Volleyball (6v6) - Chelsea Piers Chelsea 7PM",
       "max": "32",
       "start": "19:00",
-      "type": null,
+      "type": "Thursday - Volleyball - Chelsea",
       "venue": "Chelsea Piers",
-      "venue_slug": null
+      "venue_slug": "chelsea-piers-1"
     },
     "8f381686-c535-4a64-ae5e-92305f8d3354": {
       "count": "1",
@@ -219,17 +208,6 @@
       "type": "Sunday - Volleyball - Prospect Park",
       "venue": "John Jay High School Prospect Park 5PM",
       "venue_slug": "john-jay-high-school"
-    },
-    "9690f83a-ab5b-47b1-b539-6f9ec7d90bb1": {
-      "count": "31",
-      "date": "2026-12-01T23:15:00+00:00",
-      "end": "19:30",
-      "full_name": "Tuesday 12/1 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
-      "max": "32",
-      "start": "18:15",
-      "type": "Tuesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
-      "venue_slug": "st-patricks-youth-center"
     },
     "96bfd120-cd64-4108-a212-2dc0c2886957": {
       "count": "12",
@@ -282,8 +260,8 @@
       "full_name": "Thursday 12/10 - Volleyball (4v4) - John Jay High School Prospect Park 7PM",
       "max": "12",
       "start": "19:00",
-      "type": null,
-      "venue": "John Jay High School",
+      "type": "Thursday - Volleyball - Prospect Park",
+      "venue": "John Jay High School Prospect Park 7PM",
       "venue_slug": "john-jay-high-school"
     },
     "f46834c3-9e40-46f1-9ef0-db8d227b7a2e": {
