@@ -55,6 +55,17 @@
       "venue": "Pier 25 West Village 6PM",
       "venue_slug": "pier-25"
     },
+    "3e62fe17-e740-4803-8179-aa4c1d57c6fb": {
+      "count": "0",
+      "date": "2026-12-08T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Tuesday 12/8 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
+      "max": "16",
+      "start": "18:00",
+      "type": "Tuesday - Volleyball - Williamsburg",
+      "venue": "100 Dobbin St Williamsburg 6PM",
+      "venue_slug": null
+    },
     "3f716190-3c53-4962-a2aa-ea1114437765": {
       "count": "0",
       "date": "2026-12-10T23:00:00+00:00",
@@ -107,8 +118,8 @@
       "max": "16",
       "start": "18:00",
       "type": "Thursday - Volleyball - Williamsburg",
-      "venue": "The Post BK - 100 Dobbin St",
-      "venue_slug": "the-post-bk-100-dobbin-st"
+      "venue": "100 Dobbin St Williamsburg 6PM",
+      "venue_slug": null
     },
     "7b803fd3-934f-41e9-9b3c-276dacc61e57": {
       "count": "15",
@@ -176,6 +187,17 @@
       "venue": "88 Bishop Jersey City",
       "venue_slug": null
     },
+    "b4316a8e-6faf-4c85-a525-7a631e1ad567": {
+      "count": "0",
+      "date": "2026-12-01T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Tuesday 12/1 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
+      "max": "16",
+      "start": "18:00",
+      "type": "Tuesday - Volleyball - Williamsburg",
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
+    },
     "bd6e7794-9d8b-4fe4-85a9-e16196f86979": {
       "count": "1",
       "date": "2026-12-11T02:15:00+00:00",
@@ -223,6 +245,7 @@
     "32985883-c20c-430f-bd03-a43cf3bbfd7d": "2026-12-03",
     "338d5d04-9781-4425-989a-b34f5abdb851": "2026-12-07",
     "370f687c-21c3-4810-b176-1dafae97dd94": "2026-12-02",
+    "3e62fe17-e740-4803-8179-aa4c1d57c6fb": "2026-12-08",
     "3f56f722-fd8a-4eed-9750-0df7a577f1f5": "2026-12-05",
     "3f716190-3c53-4962-a2aa-ea1114437765": "2026-12-10",
     "47cf5baf-d22d-4c12-88bd-101eaf73e9ed": "2026-12-08",
@@ -246,6 +269,7 @@
     "a1077919-9f6c-4221-a8ee-a7da8d8ebe06": "2026-12-05",
     "a17af972-3e21-410f-8aaa-b12b6f664ee2": "2026-12-06",
     "a28bf5f2-caa7-44fa-a4f6-0393918267fb": "2026-12-07",
+    "b4316a8e-6faf-4c85-a525-7a631e1ad567": "2026-12-01",
     "bd6e7794-9d8b-4fe4-85a9-e16196f86979": "2026-12-10",
     "be0c6479-8722-42ac-aee6-b67c7a19d0d6": "2026-12-09",
     "c26b607b-f50e-4833-a51b-2e69d865dac0": "2026-11-30",
