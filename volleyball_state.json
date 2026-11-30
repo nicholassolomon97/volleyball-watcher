@@ -74,7 +74,7 @@
       "max": "14",
       "start": "18:00",
       "type": "Wednesday - Volleyball - West Village",
-      "venue": "Pier 25 West Village 6PM",
+      "venue": "Pier 25",
       "venue_slug": "pier-25"
     },
     "3c7378bb-8e74-48ff-a5c2-6263f80b6659": {
@@ -117,8 +117,8 @@
       "full_name": "Thursday 12/10 - Volleyball (4v4) - John Jay High School Prospect Park 8:30PM",
       "max": "12",
       "start": "20:30",
-      "type": null,
-      "venue": "John Jay High School",
+      "type": "Thursday - Volleyball - Prospect Park",
+      "venue": "John Jay High School Prospect Park",
       "venue_slug": "john-jay-high-school"
     },
     "47cf5baf-d22d-4c12-88bd-101eaf73e9ed": {
@@ -164,17 +164,6 @@
       "type": "Wednesday - Volleyball - Lower East Side",
       "venue": "St. Patrick's Youth Center Lower East Side",
       "venue_slug": "st-patricks-youth-center"
-    },
-    "89c04220-537c-4c57-8586-8ff6699eac3e": {
-      "count": "4",
-      "date": "2026-11-30T23:00:00+00:00",
-      "end": "18:45",
-      "full_name": "Monday 11/30 - Volleyball (6v6) - Pier 25 West Village 6PM",
-      "max": "14",
-      "start": "18:00",
-      "type": "Monday - Volleyball - West Village",
-      "venue": "Pier 25",
-      "venue_slug": "pier-25"
     },
     "8ca65335-21d4-4229-af1a-a987bc667c5b": {
       "count": "9",
