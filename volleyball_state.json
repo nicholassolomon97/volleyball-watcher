@@ -40,8 +40,8 @@
       "full_name": "Thursday 12/10 - Volleyball (6v6) - La Salle Academy Lower East Side 7PM",
       "max": "16",
       "start": "19:00",
-      "type": null,
-      "venue": "La Salle Academy",
+      "type": "Thursday - Volleyball - Lower East Side",
+      "venue": "La Salle Academy Lower East Side 7PM",
       "venue_slug": "la-salle-academy"
     },
     "32985883-c20c-430f-bd03-a43cf3bbfd7d": {
@@ -89,7 +89,7 @@
       "venue_slug": "john-jay-high-school"
     },
     "3c9667e4-83c0-44ba-95c1-fa7e4ca48560": {
-      "count": "0",
+      "count": "1",
       "date": "2026-12-09T23:15:00+00:00",
       "end": "19:30",
       "full_name": "Wednesday 12/9 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
@@ -162,8 +162,8 @@
       "max": "16",
       "start": "18:00",
       "type": "Thursday - Volleyball - Williamsburg",
-      "venue": "100 Dobbin St Williamsburg 6PM",
-      "venue_slug": null
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
     },
     "7b803fd3-934f-41e9-9b3c-276dacc61e57": {
       "count": "15",
@@ -177,7 +177,7 @@
       "venue_slug": "art-and-design"
     },
     "831a785a-5923-47a2-9de8-6640a6924f31": {
-      "count": "0",
+      "count": "1",
       "date": "2026-12-10T00:30:00+00:00",
       "end": "20:45",
       "full_name": "Wednesday 12/9 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 7:30PM",
@@ -252,17 +252,6 @@
       "type": "Saturday - Volleyball - Jersey City",
       "venue": "88 Bishop Jersey City",
       "venue_slug": null
-    },
-    "b4316a8e-6faf-4c85-a525-7a631e1ad567": {
-      "count": "15",
-      "date": "2026-12-01T23:00:00+00:00",
-      "end": "19:00",
-      "full_name": "Tuesday 12/1 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
-      "max": "16",
-      "start": "18:00",
-      "type": "Tuesday - Volleyball - Williamsburg",
-      "venue": "The Post BK - 100 Dobbin St",
-      "venue_slug": "the-post-bk-100-dobbin-st"
     },
     "d0f522e9-2873-433e-9d88-f5786dfab80b": {
       "count": "9",
