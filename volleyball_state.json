@@ -100,7 +100,7 @@
       "venue_slug": "pier-25"
     },
     "8ca65335-21d4-4229-af1a-a987bc667c5b": {
-      "count": "0",
+      "count": "1",
       "date": "2026-12-11T00:00:00+00:00",
       "end": "20:30",
       "full_name": "Thursday 12/10 - Volleyball (6v6) - Chelsea Piers Chelsea 7PM",
@@ -122,14 +122,14 @@
       "venue_slug": "xavier-high-school"
     },
     "9f1d52fa-f15e-42a8-8237-89c61d8e35d3": {
-      "count": "4",
+      "count": "5",
       "date": "2026-12-06T17:00:00+00:00",
       "end": "12:45",
       "full_name": "Sunday 12/6 - Volleyball (6v6) - The Door West Village 12PM",
       "max": "22",
       "start": "12:00",
       "type": "Sunday - Volleyball - West Village",
-      "venue": "The Door",
+      "venue": "The Door West Village 12PM",
       "venue_slug": "the-door"
     },
     "a1077919-9f6c-4221-a8ee-a7da8d8ebe06": {
@@ -164,6 +164,17 @@
       "type": "Saturday - Volleyball - Jersey City",
       "venue": "Kotofit - 88 Bishop",
       "venue_slug": "kotofit-88-bishop"
+    },
+    "dd80e01b-6200-4d12-aa50-7a5cdda4fc52": {
+      "count": "21",
+      "date": "2026-12-05T17:00:00+00:00",
+      "end": "14:00",
+      "full_name": "Saturday 12/5 - Volleyball (6v6) - The Door West Village 12PM",
+      "max": "22",
+      "start": "12:00",
+      "type": "Saturday - Volleyball - West Village",
+      "venue": "The Door",
+      "venue_slug": "the-door"
     },
     "f46834c3-9e40-46f1-9ef0-db8d227b7a2e": {
       "count": "5",
