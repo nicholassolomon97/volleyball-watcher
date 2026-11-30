@@ -22,17 +22,6 @@
       "venue": "Pier 25 West Village 6PM",
       "venue_slug": "pier-25"
     },
-    "27c2c768-4831-43ec-91c5-a8ed11719a08": {
-      "count": "15",
-      "date": "2026-12-01T00:00:00+00:00",
-      "end": "20:00",
-      "full_name": "Monday 11/30 - Volleyball (6v6) - La Salle Academy Lower East Side 7PM",
-      "max": "16",
-      "start": "19:00",
-      "type": "Monday - Volleyball - Lower East Side",
-      "venue": "La Salle Academy",
-      "venue_slug": "la-salle-academy"
-    },
     "292fd440-36ab-4c67-ae62-482805931ec0": {
       "count": "3",
       "date": "2026-12-11T01:30:00+00:00",
@@ -63,7 +52,7 @@
       "max": "16",
       "start": "13:00",
       "type": "Saturday - Volleyball - Lower East Side",
-      "venue": "La Salle Academy Lower East Side 1PM",
+      "venue": "La Salle Academy",
       "venue_slug": "la-salle-academy"
     },
     "47cf5baf-d22d-4c12-88bd-101eaf73e9ed": {
