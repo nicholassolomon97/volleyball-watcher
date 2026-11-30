@@ -23,7 +23,7 @@
       "venue_slug": "pier-25"
     },
     "23c383b7-c094-45d3-a80b-681d9f1f0e5d": {
-      "count": "13",
+      "count": "14",
       "date": "2026-12-03T01:45:00+00:00",
       "end": "22:00",
       "full_name": "Wednesday 12/2 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 8:45PM",
@@ -34,7 +34,7 @@
       "venue_slug": "st-patricks-youth-center"
     },
     "292fd440-36ab-4c67-ae62-482805931ec0": {
-      "count": "6",
+      "count": "7",
       "date": "2026-12-11T01:30:00+00:00",
       "end": "22:00",
       "full_name": "Thursday 12/10 - Volleyball (6v6) - Chelsea Piers Chelsea 8:30PM",
@@ -42,7 +42,7 @@
       "start": "20:30",
       "type": null,
       "venue": "Chelsea Piers",
-      "venue_slug": null
+      "venue_slug": "chelsea-piers-1"
     },
     "2fff64d4-507d-410c-a8ab-c4d08f90e17b": {
       "count": "1",
@@ -194,9 +194,9 @@
       "full_name": "Thursday 12/10 - Volleyball (6v6) - Chelsea Piers Chelsea 7PM",
       "max": "32",
       "start": "19:00",
-      "type": null,
+      "type": "Thursday - Volleyball - Chelsea",
       "venue": "Chelsea Piers",
-      "venue_slug": null
+      "venue_slug": "chelsea-piers-1"
     },
     "8f381686-c535-4a64-ae5e-92305f8d3354": {
       "count": "1",
@@ -263,17 +263,6 @@
       "type": "Saturday - Volleyball - Jersey City",
       "venue": "Kotofit - 88 Bishop",
       "venue_slug": "kotofit-88-bishop"
-    },
-    "e75d6459-62a4-4857-bc5b-2c6ba4a0ba49": {
-      "count": "15",
-      "date": "2026-12-03T00:30:00+00:00",
-      "end": "20:45",
-      "full_name": "Wednesday 12/2 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 7:30PM",
-      "max": "16",
-      "start": "19:30",
-      "type": "Wednesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center Lower East Side",
-      "venue_slug": "st-patricks-youth-center"
     },
     "f25a666f-0cdd-4695-a0bf-f126cf52333d": {
       "count": "10",
