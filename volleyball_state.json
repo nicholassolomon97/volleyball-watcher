@@ -11,6 +11,17 @@
       "venue": "Pier 25 West Village 6PM",
       "venue_slug": "pier-25"
     },
+    "23c383b7-c094-45d3-a80b-681d9f1f0e5d": {
+      "count": "0",
+      "date": "2026-12-03T01:45:00+00:00",
+      "end": "22:00",
+      "full_name": "Wednesday 12/2 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 8:45PM",
+      "max": "16",
+      "start": "20:45",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue_slug": "st-patricks-youth-center"
+    },
     "292fd440-36ab-4c67-ae62-482805931ec0": {
       "count": "5",
       "date": "2026-12-11T01:30:00+00:00",
@@ -18,9 +29,9 @@
       "full_name": "Thursday 12/10 - Volleyball (6v6) - Chelsea Piers Chelsea 8:30PM",
       "max": "32",
       "start": "20:30",
-      "type": "Thursday - Volleyball - Chelsea",
-      "venue": "Chelsea Piers Chelsea",
-      "venue_slug": "chelsea-piers-1"
+      "type": null,
+      "venue": "Chelsea Piers",
+      "venue_slug": null
     },
     "2fff64d4-507d-410c-a8ab-c4d08f90e17b": {
       "count": "0",
@@ -55,6 +66,17 @@
       "venue": "Pier 25 West Village 6PM",
       "venue_slug": "pier-25"
     },
+    "3c9667e4-83c0-44ba-95c1-fa7e4ca48560": {
+      "count": "0",
+      "date": "2026-12-09T23:15:00+00:00",
+      "end": "19:30",
+      "full_name": "Wednesday 12/9 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
+      "max": "16",
+      "start": "18:15",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue_slug": "st-patricks-youth-center"
+    },
     "3e62fe17-e740-4803-8179-aa4c1d57c6fb": {
       "count": "1",
       "date": "2026-12-08T23:00:00+00:00",
@@ -67,7 +89,7 @@
       "venue_slug": null
     },
     "3f716190-3c53-4962-a2aa-ea1114437765": {
-      "count": "2",
+      "count": "3",
       "date": "2026-12-10T23:00:00+00:00",
       "end": "19:00",
       "full_name": "Thursday 12/10 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
@@ -77,6 +99,17 @@
       "venue": "100 Dobbin St Williamsburg 6PM",
       "venue_slug": null
     },
+    "453700df-cc40-48c3-b7a8-f1888fc6b2e8": {
+      "count": "0",
+      "date": "2026-12-02T23:15:00+00:00",
+      "end": "19:30",
+      "full_name": "Wednesday 12/2 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
+      "max": "16",
+      "start": "18:15",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center",
+      "venue_slug": "st-patricks-youth-center"
+    },
     "47cf5baf-d22d-4c12-88bd-101eaf73e9ed": {
       "count": "24",
       "date": "2026-12-08T23:15:00+00:00",
@@ -85,11 +118,11 @@
       "max": "32",
       "start": "18:15",
       "type": "Tuesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
+      "venue": "St. Patrick's Youth Center Lower East Side",
       "venue_slug": "st-patricks-youth-center"
     },
     "59e94f90-32fa-4336-8db4-2b51190257f2": {
-      "count": "9",
+      "count": "10",
       "date": "2026-12-04T02:15:00+00:00",
       "end": "23:00",
       "full_name": "Thursday 12/3 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 9:15PM",
@@ -111,7 +144,7 @@
       "venue_slug": "pier-25"
     },
     "6cd5e94b-224e-46b8-bb0c-a1d3e8386a87": {
-      "count": "5",
+      "count": "7",
       "date": "2026-12-03T23:00:00+00:00",
       "end": "19:00",
       "full_name": "Thursday 12/3 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
@@ -132,6 +165,17 @@
       "venue": "Art and Design",
       "venue_slug": "art-and-design"
     },
+    "831a785a-5923-47a2-9de8-6640a6924f31": {
+      "count": "0",
+      "date": "2026-12-10T00:30:00+00:00",
+      "end": "20:45",
+      "full_name": "Wednesday 12/9 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 7:30PM",
+      "max": "16",
+      "start": "19:30",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue_slug": "st-patricks-youth-center"
+    },
     "89c04220-537c-4c57-8586-8ff6699eac3e": {
       "count": "5",
       "date": "2026-11-30T23:00:00+00:00",
@@ -150,9 +194,9 @@
       "full_name": "Thursday 12/10 - Volleyball (6v6) - Chelsea Piers Chelsea 7PM",
       "max": "32",
       "start": "19:00",
-      "type": "Thursday - Volleyball - Chelsea",
+      "type": null,
       "venue": "Chelsea Piers",
-      "venue_slug": "chelsea-piers-1"
+      "venue_slug": null
     },
     "96bfd120-cd64-4108-a212-2dc0c2886957": {
       "count": "12",
@@ -199,15 +243,15 @@
       "venue_slug": "the-post-bk-100-dobbin-st"
     },
     "bd6e7794-9d8b-4fe4-85a9-e16196f86979": {
-      "count": "4",
+      "count": "5",
       "date": "2026-12-11T02:15:00+00:00",
       "end": "23:00",
       "full_name": "Thursday 12/10 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 9:15PM",
       "max": "16",
       "start": "21:15",
-      "type": "Thursday - Volleyball - Williamsburg",
-      "venue": "100 Dobbin St Williamsburg",
-      "venue_slug": null
+      "type": null,
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
     },
     "d0f522e9-2873-433e-9d88-f5786dfab80b": {
       "count": "9",
@@ -220,6 +264,17 @@
       "venue": "Kotofit - 88 Bishop",
       "venue_slug": "kotofit-88-bishop"
     },
+    "e75d6459-62a4-4857-bc5b-2c6ba4a0ba49": {
+      "count": "0",
+      "date": "2026-12-03T00:30:00+00:00",
+      "end": "20:45",
+      "full_name": "Wednesday 12/2 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 7:30PM",
+      "max": "16",
+      "start": "19:30",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue_slug": "st-patricks-youth-center"
+    },
     "f46834c3-9e40-46f1-9ef0-db8d227b7a2e": {
       "count": "7",
       "date": "2026-12-10T00:15:00+00:00",
@@ -230,6 +285,17 @@
       "type": "Wednesday - Volleyball - Midtown East",
       "venue": "Art and Design Midtown East",
       "venue_slug": "art-and-design"
+    },
+    "fb7ce9f9-6271-4e27-baba-67ebe5a3388d": {
+      "count": "0",
+      "date": "2026-12-10T01:45:00+00:00",
+      "end": "22:00",
+      "full_name": "Wednesday 12/9 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 8:45PM",
+      "max": "16",
+      "start": "20:45",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue_slug": "st-patricks-youth-center"
     }
   },
   "seen": {
@@ -238,6 +304,7 @@
     "0db889eb-55b1-44d6-8106-fb74c39c5a1a": "2026-11-30",
     "1eec3e1d-8a8e-4c2a-b7e8-4e6f1fc16cf5": "2026-12-07",
     "1fd6f488-3c2e-49c3-9992-b6569032cc05": "2026-12-02",
+    "23c383b7-c094-45d3-a80b-681d9f1f0e5d": "2026-12-02",
     "27c2c768-4831-43ec-91c5-a8ed11719a08": "2026-11-30",
     "292fd440-36ab-4c67-ae62-482805931ec0": "2026-12-10",
     "2ac4b89f-98c9-4675-a38c-1e0faff66ac7": "2026-12-03",
@@ -245,9 +312,11 @@
     "32985883-c20c-430f-bd03-a43cf3bbfd7d": "2026-12-03",
     "338d5d04-9781-4425-989a-b34f5abdb851": "2026-12-07",
     "370f687c-21c3-4810-b176-1dafae97dd94": "2026-12-02",
+    "3c9667e4-83c0-44ba-95c1-fa7e4ca48560": "2026-12-09",
     "3e62fe17-e740-4803-8179-aa4c1d57c6fb": "2026-12-08",
     "3f56f722-fd8a-4eed-9750-0df7a577f1f5": "2026-12-05",
     "3f716190-3c53-4962-a2aa-ea1114437765": "2026-12-10",
+    "453700df-cc40-48c3-b7a8-f1888fc6b2e8": "2026-12-02",
     "47cf5baf-d22d-4c12-88bd-101eaf73e9ed": "2026-12-08",
     "4c83cbe9-f43b-4b2f-9e7b-83ee65f94509": "2026-12-06",
     "4d8d7893-e9a5-41c6-8eab-158a02a6b091": "2026-11-30",
@@ -259,6 +328,7 @@
     "6d8f480e-24c6-4237-ba9e-9257da2f67e4": "2026-11-30",
     "7b803fd3-934f-41e9-9b3c-276dacc61e57": "2026-12-07",
     "7e0c7999-4cc9-4755-b2a8-475ece7f3e92": "2026-12-01",
+    "831a785a-5923-47a2-9de8-6640a6924f31": "2026-12-09",
     "85b5f5db-b779-4131-b1d1-1a2950f23b97": "2026-12-03",
     "89c04220-537c-4c57-8586-8ff6699eac3e": "2026-11-30",
     "8ca65335-21d4-4229-af1a-a987bc667c5b": "2026-12-10",
@@ -277,7 +347,9 @@
     "dd80e01b-6200-4d12-aa50-7a5cdda4fc52": "2026-12-05",
     "e441edd6-d979-4900-bd12-e61be890cd52": "2026-12-08",
     "e6fd34db-44cd-4fc7-979d-e1f54472474e": "2026-12-08",
+    "e75d6459-62a4-4857-bc5b-2c6ba4a0ba49": "2026-12-02",
     "eee4f3d6-135e-4d59-9ad4-aeab6eb2159a": "2026-11-30",
-    "f46834c3-9e40-46f1-9ef0-db8d227b7a2e": "2026-12-09"
+    "f46834c3-9e40-46f1-9ef0-db8d227b7a2e": "2026-12-09",
+    "fb7ce9f9-6271-4e27-baba-67ebe5a3388d": "2026-12-09"
   }
 }
