@@ -11,6 +11,17 @@
       "venue": "Pier 25 West Village 6PM",
       "venue_slug": "pier-25"
     },
+    "27c2c768-4831-43ec-91c5-a8ed11719a08": {
+      "count": "15",
+      "date": "2026-12-01T00:00:00+00:00",
+      "end": "20:00",
+      "full_name": "Monday 11/30 - Volleyball (6v6) - La Salle Academy Lower East Side 7PM",
+      "max": "16",
+      "start": "19:00",
+      "type": "Monday - Volleyball - Lower East Side",
+      "venue": "La Salle Academy",
+      "venue_slug": "la-salle-academy"
+    },
     "292fd440-36ab-4c67-ae62-482805931ec0": {
       "count": "3",
       "date": "2026-12-11T01:30:00+00:00",
@@ -41,7 +52,7 @@
       "max": "16",
       "start": "13:00",
       "type": "Saturday - Volleyball - Lower East Side",
-      "venue": "La Salle Academy",
+      "venue": "La Salle Academy Lower East Side 1PM",
       "venue_slug": "la-salle-academy"
     },
     "47cf5baf-d22d-4c12-88bd-101eaf73e9ed": {
@@ -52,7 +63,7 @@
       "max": "32",
       "start": "18:15",
       "type": "Tuesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
+      "venue": "St. Patrick's Youth Center Lower East Side",
       "venue_slug": "st-patricks-youth-center"
     },
     "4d8d7893-e9a5-41c6-8eab-158a02a6b091": {
@@ -164,6 +175,17 @@
       "type": "Saturday - Volleyball - Jersey City",
       "venue": "Kotofit - 88 Bishop",
       "venue_slug": "kotofit-88-bishop"
+    },
+    "eee4f3d6-135e-4d59-9ad4-aeab6eb2159a": {
+      "count": "15",
+      "date": "2026-12-01T01:00:00+00:00",
+      "end": "21:00",
+      "full_name": "Monday 11/30 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 8PM",
+      "max": "16",
+      "start": "20:00",
+      "type": "Monday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center",
+      "venue_slug": "st-patricks-youth-center"
     },
     "f46834c3-9e40-46f1-9ef0-db8d227b7a2e": {
       "count": "6",
