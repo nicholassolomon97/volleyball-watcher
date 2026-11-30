@@ -77,6 +77,17 @@
       "venue": "Pier 25 West Village 6PM",
       "venue_slug": "pier-25"
     },
+    "6d8f480e-24c6-4237-ba9e-9257da2f67e4": {
+      "count": "15",
+      "date": "2026-11-30T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Monday 11/30 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
+      "max": "16",
+      "start": "18:00",
+      "type": "Monday - Volleyball - Williamsburg",
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
+    },
     "7b803fd3-934f-41e9-9b3c-276dacc61e57": {
       "count": "14",
       "date": "2026-12-08T00:15:00+00:00",
