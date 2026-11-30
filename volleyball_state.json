@@ -132,6 +132,17 @@
       "venue": "Xavier High School",
       "venue_slug": "xavier-high-school"
     },
+    "984e274f-65b0-4049-8c34-8a79d9818e51": {
+      "count": "0",
+      "date": "2026-12-06T20:00:00+00:00",
+      "end": "17:00",
+      "full_name": "Sunday 12/6 - Volleyball (6v6) - Boys and Girls Club Jersey City Jersey City 3PM",
+      "max": "18",
+      "start": "15:00",
+      "type": "Sunday - Volleyball - Jersey City",
+      "venue": "Boys and Girls Club Jersey City",
+      "venue_slug": "boys-and-girls-club-jersey-city"
+    },
     "9f1d52fa-f15e-42a8-8237-89c61d8e35d3": {
       "count": "6",
       "date": "2026-12-06T17:00:00+00:00",
@@ -216,6 +227,7 @@
     "8ca65335-21d4-4229-af1a-a987bc667c5b": "2026-12-10",
     "9690f83a-ab5b-47b1-b539-6f9ec7d90bb1": "2026-12-01",
     "96bfd120-cd64-4108-a212-2dc0c2886957": "2026-12-08",
+    "984e274f-65b0-4049-8c34-8a79d9818e51": "2026-12-06",
     "9f1d52fa-f15e-42a8-8237-89c61d8e35d3": "2026-12-06",
     "a1077919-9f6c-4221-a8ee-a7da8d8ebe06": "2026-12-05",
     "a17af972-3e21-410f-8aaa-b12b6f664ee2": "2026-12-06",
