@@ -40,8 +40,8 @@
       "full_name": "Thursday 12/10 - Volleyball (6v6) - La Salle Academy Lower East Side 7PM",
       "max": "16",
       "start": "19:00",
-      "type": "Thursday - Volleyball - Lower East Side",
-      "venue": "La Salle Academy Lower East Side 7PM",
+      "type": null,
+      "venue": "La Salle Academy",
       "venue_slug": "la-salle-academy"
     },
     "32985883-c20c-430f-bd03-a43cf3bbfd7d": {
@@ -107,8 +107,8 @@
       "max": "16",
       "start": "18:00",
       "type": "Tuesday - Volleyball - Williamsburg",
-      "venue": "The Post BK - 100 Dobbin St",
-      "venue_slug": "the-post-bk-100-dobbin-st"
+      "venue": "100 Dobbin St Williamsburg 6PM",
+      "venue_slug": null
     },
     "43e5cf20-4e66-45dd-8f70-0c9a3a1a487e": {
       "count": "9",
@@ -142,6 +142,17 @@
       "type": "Tuesday - Volleyball - Lower East Side",
       "venue": "St. Patrick's Youth Center Lower East Side",
       "venue_slug": "st-patricks-youth-center"
+    },
+    "59e94f90-32fa-4336-8db4-2b51190257f2": {
+      "count": "15",
+      "date": "2026-12-04T02:15:00+00:00",
+      "end": "23:00",
+      "full_name": "Thursday 12/3 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 9:15PM",
+      "max": "16",
+      "start": "21:15",
+      "type": "Thursday - Volleyball - Williamsburg",
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
     },
     "6247efb5-0306-40ca-bf60-4e0565b0961b": {
       "count": "0",
@@ -210,7 +221,7 @@
       "venue_slug": "john-jay-high-school"
     },
     "9690f83a-ab5b-47b1-b539-6f9ec7d90bb1": {
-      "count": "30",
+      "count": "31",
       "date": "2026-12-01T23:15:00+00:00",
       "end": "19:30",
       "full_name": "Tuesday 12/1 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
