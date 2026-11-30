@@ -8,7 +8,7 @@
       "max": "16",
       "start": "21:00",
       "type": "Monday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center Lower East Side 9PM",
+      "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
     },
     "1eec3e1d-8a8e-4c2a-b7e8-4e6f1fc16cf5": {
@@ -133,7 +133,7 @@
       "venue_slug": "xavier-high-school"
     },
     "984e274f-65b0-4049-8c34-8a79d9818e51": {
-      "count": "5",
+      "count": "7",
       "date": "2026-12-06T20:00:00+00:00",
       "end": "17:00",
       "full_name": "Sunday 12/6 - Volleyball (6v6) - Boys and Girls Club Jersey City Jersey City 3PM",
@@ -175,17 +175,6 @@
       "type": "Saturday - Volleyball - Jersey City",
       "venue": "Kotofit - 88 Bishop",
       "venue_slug": "kotofit-88-bishop"
-    },
-    "eee4f3d6-135e-4d59-9ad4-aeab6eb2159a": {
-      "count": "15",
-      "date": "2026-12-01T01:00:00+00:00",
-      "end": "21:00",
-      "full_name": "Monday 11/30 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 8PM",
-      "max": "16",
-      "start": "20:00",
-      "type": "Monday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
-      "venue_slug": "st-patricks-youth-center"
     },
     "f46834c3-9e40-46f1-9ef0-db8d227b7a2e": {
       "count": "7",
