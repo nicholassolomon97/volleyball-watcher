@@ -77,17 +77,6 @@
       "venue": "Pier 25 West Village 6PM",
       "venue_slug": "pier-25"
     },
-    "7e0c7999-4cc9-4755-b2a8-475ece7f3e92": {
-      "count": "15",
-      "date": "2026-12-01T23:30:00+00:00",
-      "end": "19:15",
-      "full_name": "Tuesday 12/1 - Volleyball (6v6) - Xavier High School Union Square 6:30PM",
-      "max": "16",
-      "start": "18:30",
-      "type": "Tuesday - Volleyball - Union Square",
-      "venue": "Xavier High School",
-      "venue_slug": "xavier-high-school"
-    },
     "8ca65335-21d4-4229-af1a-a987bc667c5b": {
       "count": "15",
       "date": "2026-12-11T00:00:00+00:00",
@@ -111,14 +100,14 @@
       "venue_slug": "john-jay-high-school"
     },
     "96bfd120-cd64-4108-a212-2dc0c2886957": {
-      "count": "13",
+      "count": "14",
       "date": "2026-12-08T23:30:00+00:00",
       "end": "19:15",
       "full_name": "Tuesday 12/8 - Volleyball (6v6) - Xavier High School Union Square 6:30PM",
       "max": "16",
       "start": "18:30",
       "type": "Tuesday - Volleyball - Union Square",
-      "venue": "Xavier High School Union Square",
+      "venue": "Xavier High School",
       "venue_slug": "xavier-high-school"
     },
     "9f1d52fa-f15e-42a8-8237-89c61d8e35d3": {
