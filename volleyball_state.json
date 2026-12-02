@@ -19,7 +19,7 @@
       "max": "16",
       "start": "20:45",
       "type": "Wednesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
+      "venue": "St. Patrick's Youth Center Lower East Side",
       "venue_slug": "st-patricks-youth-center"
     },
     "292fd440-36ab-4c67-ae62-482805931ec0": {
@@ -65,6 +65,17 @@
       "type": "Wednesday - Volleyball - West Village",
       "venue": "Pier 25",
       "venue_slug": "pier-25"
+    },
+    "453700df-cc40-48c3-b7a8-f1888fc6b2e8": {
+      "count": "15",
+      "date": "2026-12-02T23:15:00+00:00",
+      "end": "19:30",
+      "full_name": "Wednesday 12/2 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
+      "max": "16",
+      "start": "18:15",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center",
+      "venue_slug": "st-patricks-youth-center"
     },
     "56f5805a-27b2-4baa-92a5-c79698f5c4e8": {
       "count": "0",
