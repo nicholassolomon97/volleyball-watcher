@@ -22,6 +22,17 @@
       "venue": "Pier 25 West Village 6PM",
       "venue_slug": "pier-25"
     },
+    "23c383b7-c094-45d3-a80b-681d9f1f0e5d": {
+      "count": "15",
+      "date": "2026-12-03T01:45:00+00:00",
+      "end": "22:00",
+      "full_name": "Wednesday 12/2 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 8:45PM",
+      "max": "16",
+      "start": "20:45",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue_slug": "st-patricks-youth-center"
+    },
     "292fd440-36ab-4c67-ae62-482805931ec0": {
       "count": "25",
       "date": "2026-12-11T01:30:00+00:00",
@@ -65,6 +76,17 @@
       "type": "Saturday - Volleyball - Lower East Side",
       "venue": "La Salle Academy",
       "venue_slug": "la-salle-academy"
+    },
+    "453700df-cc40-48c3-b7a8-f1888fc6b2e8": {
+      "count": "15",
+      "date": "2026-12-02T23:15:00+00:00",
+      "end": "19:30",
+      "full_name": "Wednesday 12/2 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
+      "max": "16",
+      "start": "18:15",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center",
+      "venue_slug": "st-patricks-youth-center"
     },
     "56f5805a-27b2-4baa-92a5-c79698f5c4e8": {
       "count": "1",
@@ -153,6 +175,17 @@
       "type": "Saturday - Volleyball - Jersey City",
       "venue": "88 Bishop Jersey City 1PM",
       "venue_slug": null
+    },
+    "e75d6459-62a4-4857-bc5b-2c6ba4a0ba49": {
+      "count": "15",
+      "date": "2026-12-03T00:30:00+00:00",
+      "end": "20:45",
+      "full_name": "Wednesday 12/2 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 7:30PM",
+      "max": "16",
+      "start": "19:30",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue_slug": "st-patricks-youth-center"
     },
     "f46834c3-9e40-46f1-9ef0-db8d227b7a2e": {
       "count": "14",
