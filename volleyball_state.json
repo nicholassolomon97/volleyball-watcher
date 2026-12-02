@@ -41,7 +41,7 @@
       "max": "16",
       "start": "19:00",
       "type": "Thursday - Volleyball - Lower East Side",
-      "venue": "La Salle Academy",
+      "venue": "La Salle Academy Lower East Side 7PM",
       "venue_slug": "la-salle-academy"
     },
     "370f687c-21c3-4810-b176-1dafae97dd94": {
@@ -54,6 +54,17 @@
       "type": "Wednesday - Volleyball - West Village",
       "venue": "Pier 25",
       "venue_slug": "pier-25"
+    },
+    "3f56f722-fd8a-4eed-9750-0df7a577f1f5": {
+      "count": "15",
+      "date": "2026-12-05T18:00:00+00:00",
+      "end": "13:45",
+      "full_name": "Saturday 12/5 - Volleyball (6v6) - La Salle Academy Lower East Side 1PM",
+      "max": "16",
+      "start": "13:00",
+      "type": "Saturday - Volleyball - Lower East Side",
+      "venue": "La Salle Academy",
+      "venue_slug": "la-salle-academy"
     },
     "453700df-cc40-48c3-b7a8-f1888fc6b2e8": {
       "count": "15",
