@@ -66,6 +66,17 @@
       "venue": "Pier 25",
       "venue_slug": "pier-25"
     },
+    "453700df-cc40-48c3-b7a8-f1888fc6b2e8": {
+      "count": "15",
+      "date": "2026-12-02T23:15:00+00:00",
+      "end": "19:30",
+      "full_name": "Wednesday 12/2 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
+      "max": "16",
+      "start": "18:15",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center",
+      "venue_slug": "st-patricks-youth-center"
+    },
     "56f5805a-27b2-4baa-92a5-c79698f5c4e8": {
       "count": "0",
       "date": "2026-12-12T18:00:00+00:00",
@@ -120,17 +131,6 @@
       "type": "Sunday - Volleyball - Prospect Park",
       "venue": "John Jay High School",
       "venue_slug": "john-jay-high-school"
-    },
-    "96bfd120-cd64-4108-a212-2dc0c2886957": {
-      "count": "15",
-      "date": "2026-12-08T23:30:00+00:00",
-      "end": "19:15",
-      "full_name": "Tuesday 12/8 - Volleyball (6v6) - Xavier High School Union Square 6:30PM",
-      "max": "16",
-      "start": "18:30",
-      "type": "Tuesday - Volleyball - Union Square",
-      "venue": "Xavier High School",
-      "venue_slug": "xavier-high-school"
     },
     "9f1d52fa-f15e-42a8-8237-89c61d8e35d3": {
       "count": "13",
