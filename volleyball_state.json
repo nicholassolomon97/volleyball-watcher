@@ -19,7 +19,7 @@
       "max": "14",
       "start": "18:00",
       "type": "Monday - Volleyball - West Village",
-      "venue": "Pier 25 West Village 6PM",
+      "venue": "Pier 25",
       "venue_slug": "pier-25"
     },
     "292fd440-36ab-4c67-ae62-482805931ec0": {
@@ -43,17 +43,6 @@
       "type": "Thursday - Volleyball - Lower East Side",
       "venue": "La Salle Academy",
       "venue_slug": "la-salle-academy"
-    },
-    "370f687c-21c3-4810-b176-1dafae97dd94": {
-      "count": "1",
-      "date": "2026-12-02T23:00:00+00:00",
-      "end": "18:45",
-      "full_name": "Wednesday 12/2 - Volleyball (6v6) - Pier 25 West Village 6PM",
-      "max": "14",
-      "start": "18:00",
-      "type": "Wednesday - Volleyball - West Village",
-      "venue": "Pier 25",
-      "venue_slug": "pier-25"
     },
     "56f5805a-27b2-4baa-92a5-c79698f5c4e8": {
       "count": "1",
