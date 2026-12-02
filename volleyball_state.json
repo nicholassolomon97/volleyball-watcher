@@ -1,7 +1,7 @@
 {
   "current": {
     "000a231d-42ec-4bab-bcff-be3da8ede22d": {
-      "count": "28",
+      "count": "27",
       "date": "2026-12-03T00:15:00+00:00",
       "end": "20:00",
       "full_name": "Wednesday 12/2 - Volleyball (6v6) - Art and Design Midtown East 7:15PM",
@@ -21,6 +21,17 @@
       "type": "Monday - Volleyball - West Village",
       "venue": "Pier 25 West Village 6PM",
       "venue_slug": "pier-25"
+    },
+    "23c383b7-c094-45d3-a80b-681d9f1f0e5d": {
+      "count": "15",
+      "date": "2026-12-03T01:45:00+00:00",
+      "end": "22:00",
+      "full_name": "Wednesday 12/2 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 8:45PM",
+      "max": "16",
+      "start": "20:45",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue_slug": "st-patricks-youth-center"
     },
     "292fd440-36ab-4c67-ae62-482805931ec0": {
       "count": "24",
@@ -164,6 +175,17 @@
       "type": "Saturday - Volleyball - Jersey City",
       "venue": "88 Bishop Jersey City 1PM",
       "venue_slug": null
+    },
+    "e75d6459-62a4-4857-bc5b-2c6ba4a0ba49": {
+      "count": "15",
+      "date": "2026-12-03T00:30:00+00:00",
+      "end": "20:45",
+      "full_name": "Wednesday 12/2 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 7:30PM",
+      "max": "16",
+      "start": "19:30",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue_slug": "st-patricks-youth-center"
     },
     "f46834c3-9e40-46f1-9ef0-db8d227b7a2e": {
       "count": "14",
