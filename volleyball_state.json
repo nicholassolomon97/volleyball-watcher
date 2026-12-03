@@ -111,7 +111,7 @@
       "venue_slug": "pier-25"
     },
     "684b1f66-ae2a-4942-80a5-96ae9461afaf": {
-      "count": "0",
+      "count": "1",
       "date": "2026-12-13T22:00:00+00:00",
       "end": "18:00",
       "full_name": "Sunday 12/13 - Volleyball (4v4) - John Jay High School Prospect Park 5PM",
@@ -120,17 +120,6 @@
       "type": "Sunday - Volleyball - Prospect Park",
       "venue": "John Jay High School Prospect Park 5PM",
       "venue_slug": "john-jay-high-school"
-    },
-    "754d2eb8-5a13-4f73-8426-f5248e0001b5": {
-      "count": "15",
-      "date": "2026-12-13T16:00:00+00:00",
-      "end": "12:00",
-      "full_name": "Sunday 12/13 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 11AM",
-      "max": "16",
-      "start": "11:00",
-      "type": "Sunday - Volleyball - Murray Hill & Gramercy",
-      "venue": "Baruch College",
-      "venue_slug": "baruch-college"
     },
     "85b5f5db-b779-4131-b1d1-1a2950f23b97": {
       "count": "30",
