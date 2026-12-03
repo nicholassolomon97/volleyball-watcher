@@ -1,5 +1,16 @@
 {
   "current": {
+    "11cfeaae-acd6-41f4-b84a-01caf2e969ad": {
+      "count": "0",
+      "date": "2026-12-13T17:00:00+00:00",
+      "end": "12:45",
+      "full_name": "Sunday 12/13 - Volleyball (6v6) - The Door West Village 12PM",
+      "max": "22",
+      "start": "12:00",
+      "type": "Sunday - Volleyball - West Village",
+      "venue": "The Door West Village 12PM",
+      "venue_slug": "the-door"
+    },
     "1eec3e1d-8a8e-4c2a-b7e8-4e6f1fc16cf5": {
       "count": "1",
       "date": "2026-12-07T23:00:00+00:00",
@@ -66,6 +77,17 @@
       "venue": "La Salle Academy Lower East Side 1PM",
       "venue_slug": "la-salle-academy"
     },
+    "58b35f24-f9ba-4799-b9eb-f6fdab90df1d": {
+      "count": "0",
+      "date": "2026-12-13T17:00:00+00:00",
+      "end": "13:30",
+      "full_name": "Sunday 12/13 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 12PM",
+      "max": "16",
+      "start": "12:00",
+      "type": "Sunday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center",
+      "venue_slug": "st-patricks-youth-center"
+    },
     "5ca4edb7-7d29-49e3-aa59-288977fd9ea7": {
       "count": "2",
       "date": "2026-12-12T17:00:00+00:00",
@@ -87,6 +109,28 @@
       "type": "Wednesday - Volleyball - West Village",
       "venue": "Pier 25 West Village 6PM",
       "venue_slug": "pier-25"
+    },
+    "684b1f66-ae2a-4942-80a5-96ae9461afaf": {
+      "count": "0",
+      "date": "2026-12-13T22:00:00+00:00",
+      "end": "18:00",
+      "full_name": "Sunday 12/13 - Volleyball (4v4) - John Jay High School Prospect Park 5PM",
+      "max": "12",
+      "start": "17:00",
+      "type": "Sunday - Volleyball - Prospect Park",
+      "venue": "John Jay High School Prospect Park 5PM",
+      "venue_slug": "john-jay-high-school"
+    },
+    "754d2eb8-5a13-4f73-8426-f5248e0001b5": {
+      "count": "3",
+      "date": "2026-12-13T16:00:00+00:00",
+      "end": "12:00",
+      "full_name": "Sunday 12/13 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 11AM",
+      "max": "16",
+      "start": "11:00",
+      "type": "Sunday - Volleyball - Murray Hill & Gramercy",
+      "venue": "Baruch College",
+      "venue_slug": "baruch-college"
     },
     "85b5f5db-b779-4131-b1d1-1a2950f23b97": {
       "count": "31",
@@ -167,18 +211,15 @@
     }
   },
   "seen": {
-    "000a231d-42ec-4bab-bcff-be3da8ede22d": "2026-12-02",
     "01cc222a-9e6c-4e49-b310-903bc3f41ce1": "2026-12-07",
     "09064133-4d35-4993-95a1-6e8c0090cf00": "2026-12-13",
+    "11cfeaae-acd6-41f4-b84a-01caf2e969ad": "2026-12-13",
     "1eec3e1d-8a8e-4c2a-b7e8-4e6f1fc16cf5": "2026-12-07",
-    "1fd6f488-3c2e-49c3-9992-b6569032cc05": "2026-12-02",
-    "23c383b7-c094-45d3-a80b-681d9f1f0e5d": "2026-12-02",
     "292fd440-36ab-4c67-ae62-482805931ec0": "2026-12-10",
     "2ac4b89f-98c9-4675-a38c-1e0faff66ac7": "2026-12-03",
     "2fff64d4-507d-410c-a8ab-c4d08f90e17b": "2026-12-10",
     "32985883-c20c-430f-bd03-a43cf3bbfd7d": "2026-12-03",
     "338d5d04-9781-4425-989a-b34f5abdb851": "2026-12-07",
-    "370f687c-21c3-4810-b176-1dafae97dd94": "2026-12-02",
     "3bf730d8-3511-46a7-9d91-f5ee780fa6fb": "2026-12-03",
     "3c7378bb-8e74-48ff-a5c2-6263f80b6659": "2026-12-03",
     "3c9667e4-83c0-44ba-95c1-fa7e4ca48560": "2026-12-09",
@@ -186,14 +227,16 @@
     "3f56f722-fd8a-4eed-9750-0df7a577f1f5": "2026-12-05",
     "3f716190-3c53-4962-a2aa-ea1114437765": "2026-12-10",
     "43e5cf20-4e66-45dd-8f70-0c9a3a1a487e": "2026-12-10",
-    "453700df-cc40-48c3-b7a8-f1888fc6b2e8": "2026-12-02",
     "47cf5baf-d22d-4c12-88bd-101eaf73e9ed": "2026-12-08",
     "4c83cbe9-f43b-4b2f-9e7b-83ee65f94509": "2026-12-06",
     "56f5805a-27b2-4baa-92a5-c79698f5c4e8": "2026-12-12",
+    "58b35f24-f9ba-4799-b9eb-f6fdab90df1d": "2026-12-13",
     "59e94f90-32fa-4336-8db4-2b51190257f2": "2026-12-03",
     "5ca4edb7-7d29-49e3-aa59-288977fd9ea7": "2026-12-12",
     "6247efb5-0306-40ca-bf60-4e0565b0961b": "2026-12-09",
+    "684b1f66-ae2a-4942-80a5-96ae9461afaf": "2026-12-13",
     "6cd5e94b-224e-46b8-bb0c-a1d3e8386a87": "2026-12-03",
+    "754d2eb8-5a13-4f73-8426-f5248e0001b5": "2026-12-13",
     "7b803fd3-934f-41e9-9b3c-276dacc61e57": "2026-12-07",
     "831a785a-5923-47a2-9de8-6640a6924f31": "2026-12-09",
     "85b5f5db-b779-4131-b1d1-1a2950f23b97": "2026-12-03",
@@ -212,7 +255,6 @@
     "dd80e01b-6200-4d12-aa50-7a5cdda4fc52": "2026-12-05",
     "e441edd6-d979-4900-bd12-e61be890cd52": "2026-12-08",
     "e6fd34db-44cd-4fc7-979d-e1f54472474e": "2026-12-08",
-    "e75d6459-62a4-4857-bc5b-2c6ba4a0ba49": "2026-12-02",
     "f25a666f-0cdd-4695-a0bf-f126cf52333d": "2026-12-10",
     "f46834c3-9e40-46f1-9ef0-db8d227b7a2e": "2026-12-09",
     "fb7ce9f9-6271-4e27-baba-67ebe5a3388d": "2026-12-09"
