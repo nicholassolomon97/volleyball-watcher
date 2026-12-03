@@ -121,6 +121,17 @@
       "venue": "John Jay High School Prospect Park 5PM",
       "venue_slug": "john-jay-high-school"
     },
+    "6cd5e94b-224e-46b8-bb0c-a1d3e8386a87": {
+      "count": "15",
+      "date": "2026-12-03T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Thursday 12/3 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
+      "max": "16",
+      "start": "18:00",
+      "type": "Thursday - Volleyball - Williamsburg",
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
+    },
     "85b5f5db-b779-4131-b1d1-1a2950f23b97": {
       "count": "31",
       "date": "2026-12-04T00:00:00+00:00",
