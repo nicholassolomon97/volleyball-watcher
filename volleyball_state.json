@@ -1,5 +1,16 @@
 {
   "current": {
+    "09064133-4d35-4993-95a1-6e8c0090cf00": {
+      "count": "11",
+      "date": "2026-12-13T20:00:00+00:00",
+      "end": "17:00",
+      "full_name": "Sunday 12/13 - Volleyball (6v6) - Boys and Girls Club Jersey City Jersey City 3PM",
+      "max": "18",
+      "start": "15:00",
+      "type": "Sunday - Volleyball - Jersey City",
+      "venue": "Boys and Girls Club Jersey City",
+      "venue_slug": "boys-and-girls-club-jersey-city"
+    },
     "1eec3e1d-8a8e-4c2a-b7e8-4e6f1fc16cf5": {
       "count": "1",
       "date": "2026-12-07T23:00:00+00:00",
@@ -169,6 +180,7 @@
   "seen": {
     "000a231d-42ec-4bab-bcff-be3da8ede22d": "2026-12-02",
     "01cc222a-9e6c-4e49-b310-903bc3f41ce1": "2026-12-07",
+    "09064133-4d35-4993-95a1-6e8c0090cf00": "2026-12-13",
     "1eec3e1d-8a8e-4c2a-b7e8-4e6f1fc16cf5": "2026-12-07",
     "1fd6f488-3c2e-49c3-9992-b6569032cc05": "2026-12-02",
     "23c383b7-c094-45d3-a80b-681d9f1f0e5d": "2026-12-02",
