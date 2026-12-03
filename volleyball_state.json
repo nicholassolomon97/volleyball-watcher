@@ -66,6 +66,28 @@
       "venue": "La Salle Academy",
       "venue_slug": "la-salle-academy"
     },
+    "3bf730d8-3511-46a7-9d91-f5ee780fa6fb": {
+      "count": "11",
+      "date": "2026-12-04T00:00:00+00:00",
+      "end": "20:30",
+      "full_name": "Thursday 12/3 - Volleyball (4v4) - John Jay High School Prospect Park 7PM",
+      "max": "12",
+      "start": "19:00",
+      "type": "Thursday - Volleyball - Prospect Park",
+      "venue": "John Jay High School",
+      "venue_slug": "john-jay-high-school"
+    },
+    "3c7378bb-8e74-48ff-a5c2-6263f80b6659": {
+      "count": "11",
+      "date": "2026-12-04T01:30:00+00:00",
+      "end": "22:00",
+      "full_name": "Thursday 12/3 - Volleyball (4v4) - John Jay High School Prospect Park 8:30PM",
+      "max": "12",
+      "start": "20:30",
+      "type": "Thursday - Volleyball - Prospect Park",
+      "venue": "John Jay High School Prospect Park",
+      "venue_slug": "john-jay-high-school"
+    },
     "56f5805a-27b2-4baa-92a5-c79698f5c4e8": {
       "count": "4",
       "date": "2026-12-12T18:00:00+00:00",
@@ -140,7 +162,7 @@
       "max": "12",
       "start": "17:00",
       "type": "Sunday - Volleyball - Prospect Park",
-      "venue": "John Jay High School",
+      "venue": "John Jay High School Prospect Park 5PM",
       "venue_slug": "john-jay-high-school"
     },
     "9f1d52fa-f15e-42a8-8237-89c61d8e35d3": {
