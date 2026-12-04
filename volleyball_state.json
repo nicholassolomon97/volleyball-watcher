@@ -33,17 +33,6 @@
       "venue": "Pier 25",
       "venue_slug": "pier-25"
     },
-    "43e5cf20-4e66-45dd-8f70-0c9a3a1a487e": {
-      "count": "11",
-      "date": "2026-12-11T01:30:00+00:00",
-      "end": "22:00",
-      "full_name": "Thursday 12/10 - Volleyball (4v4) - John Jay High School Prospect Park 8:30PM",
-      "max": "12",
-      "start": "20:30",
-      "type": "Thursday - Volleyball - Prospect Park",
-      "venue": "John Jay High School Prospect Park",
-      "venue_slug": "john-jay-high-school"
-    },
     "56f5805a-27b2-4baa-92a5-c79698f5c4e8": {
       "count": "7",
       "date": "2026-12-12T18:00:00+00:00",
@@ -153,17 +142,6 @@
       "type": "Saturday - Volleyball - Jersey City",
       "venue": "88 Bishop Jersey City 1PM",
       "venue_slug": null
-    },
-    "f25a666f-0cdd-4695-a0bf-f126cf52333d": {
-      "count": "11",
-      "date": "2026-12-11T00:00:00+00:00",
-      "end": "20:30",
-      "full_name": "Thursday 12/10 - Volleyball (4v4) - John Jay High School Prospect Park 7PM",
-      "max": "12",
-      "start": "19:00",
-      "type": "Thursday - Volleyball - Prospect Park",
-      "venue": "John Jay High School Prospect Park 7PM",
-      "venue_slug": "john-jay-high-school"
     },
     "f46834c3-9e40-46f1-9ef0-db8d227b7a2e": {
       "count": "31",
