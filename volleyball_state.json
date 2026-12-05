@@ -63,7 +63,7 @@
       "max": "22",
       "start": "12:00",
       "type": "Saturday - Volleyball - West Village",
-      "venue": "The Door West Village 12PM",
+      "venue": "The Door",
       "venue_slug": "the-door"
     },
     "6247efb5-0306-40ca-bf60-4e0565b0961b": {
@@ -98,17 +98,6 @@
       "type": "Sunday - Volleyball - Prospect Park",
       "venue": "John Jay High School",
       "venue_slug": "john-jay-high-school"
-    },
-    "9f1d52fa-f15e-42a8-8237-89c61d8e35d3": {
-      "count": "21",
-      "date": "2026-12-06T17:00:00+00:00",
-      "end": "12:45",
-      "full_name": "Sunday 12/6 - Volleyball (6v6) - The Door West Village 12PM",
-      "max": "22",
-      "start": "12:00",
-      "type": "Sunday - Volleyball - West Village",
-      "venue": "The Door",
-      "venue_slug": "the-door"
     },
     "a1077919-9f6c-4221-a8ee-a7da8d8ebe06": {
       "count": "13",
