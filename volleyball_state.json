@@ -110,6 +110,17 @@
       "venue": "Kotofit - 88 Bishop",
       "venue_slug": "kotofit-88-bishop"
     },
+    "a17af972-3e21-410f-8aaa-b12b6f664ee2": {
+      "count": "15",
+      "date": "2026-12-06T16:00:00+00:00",
+      "end": "12:00",
+      "full_name": "Sunday 12/6 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 11AM",
+      "max": "16",
+      "start": "11:00",
+      "type": "Sunday - Volleyball - Murray Hill & Gramercy",
+      "venue": "Baruch College",
+      "venue_slug": "baruch-college"
+    },
     "c0f0c817-e570-4a0e-a3c3-cb60af4a61b7": {
       "count": "4",
       "date": "2026-12-15T23:15:00+00:00",
