@@ -122,15 +122,15 @@
       "venue_slug": "the-door"
     },
     "a1077919-9f6c-4221-a8ee-a7da8d8ebe06": {
-      "count": "15",
+      "count": "14",
       "date": "2026-12-05T18:45:00+00:00",
       "end": "15:00",
       "full_name": "Saturday 12/5 - Volleyball - Kotofit - 88 Bishop Jersey City 1:45PM",
       "max": "16",
       "start": "13:45",
       "type": "Saturday - Volleyball - Jersey City",
-      "venue": "Kotofit - 88 Bishop",
-      "venue_slug": "kotofit-88-bishop"
+      "venue": "88 Bishop Jersey City",
+      "venue_slug": null
     },
     "c0f0c817-e570-4a0e-a3c3-cb60af4a61b7": {
       "count": "1",
@@ -142,6 +142,17 @@
       "type": "Tuesday - Volleyball - Lower East Side",
       "venue": "St. Patrick's Youth Center Lower East Side",
       "venue_slug": "st-patricks-youth-center"
+    },
+    "d0f522e9-2873-433e-9d88-f5786dfab80b": {
+      "count": "15",
+      "date": "2026-12-05T17:15:00+00:00",
+      "end": "13:45",
+      "full_name": "Saturday 12/5 - Volleyball - Kotofit - 88 Bishop Jersey City 12:15PM",
+      "max": "16",
+      "start": "12:15",
+      "type": "Saturday - Volleyball - Jersey City",
+      "venue": "Kotofit - 88 Bishop",
+      "venue_slug": "kotofit-88-bishop"
     },
     "daf65f7f-2516-4334-90eb-7a5345632298": {
       "count": "9",
