@@ -74,7 +74,7 @@
       "max": "12",
       "start": "17:00",
       "type": "Sunday - Volleyball - Prospect Park",
-      "venue": "John Jay High School Prospect Park 5PM",
+      "venue": "John Jay High School",
       "venue_slug": "john-jay-high-school"
     },
     "7b803fd3-934f-41e9-9b3c-276dacc61e57": {
@@ -87,17 +87,6 @@
       "type": "Monday - Volleyball - Midtown East",
       "venue": "Art and Design",
       "venue_slug": "art-and-design"
-    },
-    "8f381686-c535-4a64-ae5e-92305f8d3354": {
-      "count": "8",
-      "date": "2026-12-06T22:00:00+00:00",
-      "end": "18:00",
-      "full_name": "Sunday 12/6 - Volleyball (4v4) - John Jay High School Prospect Park 5PM",
-      "max": "12",
-      "start": "17:00",
-      "type": "Sunday - Volleyball - Prospect Park",
-      "venue": "John Jay High School",
-      "venue_slug": "john-jay-high-school"
     },
     "a28bf5f2-caa7-44fa-a4f6-0393918267fb": {
       "count": "15",
