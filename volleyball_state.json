@@ -8,7 +8,7 @@
       "max": "16",
       "start": "19:15",
       "type": "Monday - Volleyball - Midtown East",
-      "venue": "Art and Design",
+      "venue": "Art and Design Midtown East",
       "venue_slug": "art-and-design"
     },
     "11cfeaae-acd6-41f4-b84a-01caf2e969ad": {
@@ -21,6 +21,17 @@
       "type": "Sunday - Volleyball - West Village",
       "venue": "The Door West Village 12PM",
       "venue_slug": "the-door"
+    },
+    "1d69e883-361e-4e44-9c88-aeccf383f88b": {
+      "count": "0",
+      "date": "2026-12-17T00:30:00+00:00",
+      "end": "20:45",
+      "full_name": "Wednesday 12/16 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 7:30PM",
+      "max": "16",
+      "start": "19:30",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue_slug": "st-patricks-youth-center"
     },
     "1eec3e1d-8a8e-4c2a-b7e8-4e6f1fc16cf5": {
       "count": "1",
@@ -88,6 +99,17 @@
       "venue": "John Jay High School Prospect Park 5PM",
       "venue_slug": "john-jay-high-school"
     },
+    "775b219e-4cbf-4a39-a5c4-d8ca2b865708": {
+      "count": "0",
+      "date": "2026-12-17T01:45:00+00:00",
+      "end": "22:00",
+      "full_name": "Wednesday 12/16 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 8:45PM",
+      "max": "16",
+      "start": "20:45",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue_slug": "st-patricks-youth-center"
+    },
     "8f381686-c535-4a64-ae5e-92305f8d3354": {
       "count": "9",
       "date": "2026-12-06T22:00:00+00:00",
@@ -121,6 +143,17 @@
       "venue": "Baruch College",
       "venue_slug": "baruch-college"
     },
+    "a64e06c9-d5ca-43e9-8898-41e05a7bdb0c": {
+      "count": "0",
+      "date": "2026-12-17T00:15:00+00:00",
+      "end": "20:00",
+      "full_name": "Wednesday 12/16 - Volleyball (6v6) - Art and Design Midtown East 7:15PM",
+      "max": "32",
+      "start": "19:15",
+      "type": "Wednesday - Volleyball - Midtown East",
+      "venue": "Art and Design Midtown East",
+      "venue_slug": "art-and-design"
+    },
     "c0f0c817-e570-4a0e-a3c3-cb60af4a61b7": {
       "count": "6",
       "date": "2026-12-15T23:15:00+00:00",
@@ -132,6 +165,17 @@
       "venue": "St. Patrick's Youth Center Lower East Side",
       "venue_slug": "st-patricks-youth-center"
     },
+    "d56522cf-6b1c-4d16-9041-9bfae8cdc160": {
+      "count": "2",
+      "date": "2026-12-16T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Wednesday 12/16 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
+      "max": "16",
+      "start": "18:00",
+      "type": "Wednesday - Volleyball - Williamsburg",
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
+    },
     "daf65f7f-2516-4334-90eb-7a5345632298": {
       "count": "12",
       "date": "2026-12-12T18:00:00+00:00",
@@ -142,6 +186,28 @@
       "type": "Saturday - Volleyball - Jersey City",
       "venue": "Kotofit - 88 Bishop",
       "venue_slug": "kotofit-88-bishop"
+    },
+    "f3852906-a777-49fa-a177-003a36d88d54": {
+      "count": "0",
+      "date": "2026-12-16T23:15:00+00:00",
+      "end": "19:30",
+      "full_name": "Wednesday 12/16 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
+      "max": "16",
+      "start": "18:15",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue_slug": "st-patricks-youth-center"
+    },
+    "f46834c3-9e40-46f1-9ef0-db8d227b7a2e": {
+      "count": "31",
+      "date": "2026-12-10T00:15:00+00:00",
+      "end": "20:00",
+      "full_name": "Wednesday 12/9 - Volleyball (6v6) - Art and Design Midtown East 7:15PM",
+      "max": "32",
+      "start": "19:15",
+      "type": "Wednesday - Volleyball - Midtown East",
+      "venue": "Art and Design",
+      "venue_slug": "art-and-design"
     }
   },
   "seen": {
@@ -150,13 +216,13 @@
     "0ba08092-8f1b-4af3-aea0-a8ec3e84bdcb": "2026-12-14",
     "11cfeaae-acd6-41f4-b84a-01caf2e969ad": "2026-12-13",
     "1305541f-b44b-4320-a6bd-76a305ca0b0e": "2026-12-14",
+    "1d69e883-361e-4e44-9c88-aeccf383f88b": "2026-12-16",
     "1eec3e1d-8a8e-4c2a-b7e8-4e6f1fc16cf5": "2026-12-07",
     "292fd440-36ab-4c67-ae62-482805931ec0": "2026-12-10",
     "2fff64d4-507d-410c-a8ab-c4d08f90e17b": "2026-12-10",
     "338d5d04-9781-4425-989a-b34f5abdb851": "2026-12-07",
     "3c9667e4-83c0-44ba-95c1-fa7e4ca48560": "2026-12-09",
     "3e62fe17-e740-4803-8179-aa4c1d57c6fb": "2026-12-08",
-    "3f56f722-fd8a-4eed-9750-0df7a577f1f5": "2026-12-05",
     "3f716190-3c53-4962-a2aa-ea1114437765": "2026-12-10",
     "43e5cf20-4e66-45dd-8f70-0c9a3a1a487e": "2026-12-10",
     "47cf5baf-d22d-4c12-88bd-101eaf73e9ed": "2026-12-08",
@@ -169,6 +235,7 @@
     "684b1f66-ae2a-4942-80a5-96ae9461afaf": "2026-12-13",
     "7201be92-8626-4f90-900a-5aa433df12b6": "2026-12-14",
     "754d2eb8-5a13-4f73-8426-f5248e0001b5": "2026-12-13",
+    "775b219e-4cbf-4a39-a5c4-d8ca2b865708": "2026-12-16",
     "7b803fd3-934f-41e9-9b3c-276dacc61e57": "2026-12-07",
     "831a785a-5923-47a2-9de8-6640a6924f31": "2026-12-09",
     "8ca65335-21d4-4229-af1a-a987bc667c5b": "2026-12-10",
@@ -176,21 +243,21 @@
     "96bfd120-cd64-4108-a212-2dc0c2886957": "2026-12-08",
     "984e274f-65b0-4049-8c34-8a79d9818e51": "2026-12-06",
     "9f1d52fa-f15e-42a8-8237-89c61d8e35d3": "2026-12-06",
-    "a1077919-9f6c-4221-a8ee-a7da8d8ebe06": "2026-12-05",
     "a17af972-3e21-410f-8aaa-b12b6f664ee2": "2026-12-06",
     "a1d2ef14-e458-4707-b6c2-e14ef08a9928": "2026-12-14",
     "a28bf5f2-caa7-44fa-a4f6-0393918267fb": "2026-12-07",
+    "a64e06c9-d5ca-43e9-8898-41e05a7bdb0c": "2026-12-16",
     "bd6e7794-9d8b-4fe4-85a9-e16196f86979": "2026-12-10",
     "be0c6479-8722-42ac-aee6-b67c7a19d0d6": "2026-12-09",
     "c0f0c817-e570-4a0e-a3c3-cb60af4a61b7": "2026-12-15",
     "c6c52bcd-a9fb-4a0f-b0f7-d292a75ee3c7": "2026-12-15",
-    "d0f522e9-2873-433e-9d88-f5786dfab80b": "2026-12-05",
+    "d56522cf-6b1c-4d16-9041-9bfae8cdc160": "2026-12-16",
     "daf65f7f-2516-4334-90eb-7a5345632298": "2026-12-12",
-    "dd80e01b-6200-4d12-aa50-7a5cdda4fc52": "2026-12-05",
     "e352d045-5300-4168-aba4-f8103d326690": "2026-12-15",
     "e441edd6-d979-4900-bd12-e61be890cd52": "2026-12-08",
     "e6fd34db-44cd-4fc7-979d-e1f54472474e": "2026-12-08",
     "f25a666f-0cdd-4695-a0bf-f126cf52333d": "2026-12-10",
+    "f3852906-a777-49fa-a177-003a36d88d54": "2026-12-16",
     "f46834c3-9e40-46f1-9ef0-db8d227b7a2e": "2026-12-09",
     "fb7ce9f9-6271-4e27-baba-67ebe5a3388d": "2026-12-09"
   }
