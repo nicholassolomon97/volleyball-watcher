@@ -74,7 +74,7 @@
       "max": "22",
       "start": "12:00",
       "type": "Saturday - Volleyball - West Village",
-      "venue": "The Door",
+      "venue": "The Door West Village 12PM",
       "venue_slug": "the-door"
     },
     "6247efb5-0306-40ca-bf60-4e0565b0961b": {
@@ -131,6 +131,17 @@
       "type": "Sunday - Volleyball - Jersey City",
       "venue": "Boys and Girls Club Jersey City",
       "venue_slug": "boys-and-girls-club-jersey-city"
+    },
+    "9f1d52fa-f15e-42a8-8237-89c61d8e35d3": {
+      "count": "21",
+      "date": "2026-12-06T17:00:00+00:00",
+      "end": "12:45",
+      "full_name": "Sunday 12/6 - Volleyball (6v6) - The Door West Village 12PM",
+      "max": "22",
+      "start": "12:00",
+      "type": "Sunday - Volleyball - West Village",
+      "venue": "The Door",
+      "venue_slug": "the-door"
     },
     "a17af972-3e21-410f-8aaa-b12b6f664ee2": {
       "count": "14",
