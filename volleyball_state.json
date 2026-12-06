@@ -120,17 +120,6 @@
       "type": "Saturday - Volleyball - Jersey City",
       "venue": "Kotofit - 88 Bishop",
       "venue_slug": "kotofit-88-bishop"
-    },
-    "f3852906-a777-49fa-a177-003a36d88d54": {
-      "count": "15",
-      "date": "2026-12-16T23:15:00+00:00",
-      "end": "19:30",
-      "full_name": "Wednesday 12/16 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
-      "max": "16",
-      "start": "18:15",
-      "type": "Wednesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center Lower East Side",
-      "venue_slug": "st-patricks-youth-center"
     }
   },
   "seen": {
