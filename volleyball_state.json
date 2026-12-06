@@ -8,7 +8,7 @@
       "max": "16",
       "start": "19:15",
       "type": "Monday - Volleyball - Midtown East",
-      "venue": "Art and Design",
+      "venue": "Art and Design Midtown East",
       "venue_slug": "art-and-design"
     },
     "11cfeaae-acd6-41f4-b84a-01caf2e969ad": {
@@ -77,6 +77,17 @@
       "venue": "John Jay High School Prospect Park 5PM",
       "venue_slug": "john-jay-high-school"
     },
+    "7b803fd3-934f-41e9-9b3c-276dacc61e57": {
+      "count": "15",
+      "date": "2026-12-08T00:15:00+00:00",
+      "end": "20:00",
+      "full_name": "Monday 12/7 - Volleyball (6v6) - Art and Design Midtown East 7:15PM",
+      "max": "16",
+      "start": "19:15",
+      "type": "Monday - Volleyball - Midtown East",
+      "venue": "Art and Design",
+      "venue_slug": "art-and-design"
+    },
     "8f381686-c535-4a64-ae5e-92305f8d3354": {
       "count": "8",
       "date": "2026-12-06T22:00:00+00:00",
@@ -87,6 +98,17 @@
       "type": "Sunday - Volleyball - Prospect Park",
       "venue": "John Jay High School",
       "venue_slug": "john-jay-high-school"
+    },
+    "a28bf5f2-caa7-44fa-a4f6-0393918267fb": {
+      "count": "15",
+      "date": "2026-12-08T02:00:00+00:00",
+      "end": "22:15",
+      "full_name": "Monday 12/7 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 9PM",
+      "max": "16",
+      "start": "21:00",
+      "type": "Monday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center",
+      "venue_slug": "st-patricks-youth-center"
     },
     "a64e06c9-d5ca-43e9-8898-41e05a7bdb0c": {
       "count": "3",
@@ -107,7 +129,7 @@
       "max": "32",
       "start": "18:15",
       "type": "Tuesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
+      "venue": "St. Patrick's Youth Center Lower East Side",
       "venue_slug": "st-patricks-youth-center"
     },
     "daf65f7f-2516-4334-90eb-7a5345632298": {
