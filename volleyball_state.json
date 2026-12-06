@@ -44,6 +44,17 @@
       "venue": "Pier 25",
       "venue_slug": "pier-25"
     },
+    "338d5d04-9781-4425-989a-b34f5abdb851": {
+      "count": "15",
+      "date": "2026-12-07T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Monday 12/7 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
+      "max": "16",
+      "start": "18:00",
+      "type": "Monday - Volleyball - Williamsburg",
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
+    },
     "4c83cbe9-f43b-4b2f-9e7b-83ee65f94509": {
       "count": "15",
       "date": "2026-12-06T17:00:00+00:00",
@@ -184,8 +195,8 @@
       "max": "16",
       "start": "18:00",
       "type": "Wednesday - Volleyball - Williamsburg",
-      "venue": "The Post BK - 100 Dobbin St",
-      "venue_slug": "the-post-bk-100-dobbin-st"
+      "venue": "100 Dobbin St Williamsburg 6PM",
+      "venue_slug": null
     },
     "daf65f7f-2516-4334-90eb-7a5345632298": {
       "count": "12",
