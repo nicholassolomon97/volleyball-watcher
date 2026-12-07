@@ -33,6 +33,17 @@
       "venue": "Chelsea Piers Chelsea",
       "venue_slug": "chelsea-piers-1"
     },
+    "4d792274-08b5-49d1-9122-b984c8b6799d": {
+      "count": "0",
+      "date": "2026-12-11T01:00:00+00:00",
+      "end": "22:15",
+      "full_name": "Thursday 12/10 - Volleyball (6v6) - Xavier High School Union Square 8PM",
+      "max": "16",
+      "start": "20:00",
+      "type": "Thursday - Volleyball - Union Square",
+      "venue": "Xavier High School Union Square 8PM",
+      "venue_slug": "xavier-high-school"
+    },
     "557c2a56-b3c5-4a0a-9387-ebd4a8e6a336": {
       "count": "2",
       "date": "2026-12-18T00:00:00+00:00",
@@ -99,6 +110,17 @@
       "venue": "Chelsea Piers",
       "venue_slug": "chelsea-piers-1"
     },
+    "c0631c83-3efa-4c2f-9932-e14215b9906e": {
+      "count": "0",
+      "date": "2026-12-10T23:30:00+00:00",
+      "end": "20:00",
+      "full_name": "Thursday 12/10 - Volleyball (6v6) - Xavier High School Union Square 6:30PM",
+      "max": "16",
+      "start": "18:30",
+      "type": "Thursday - Volleyball - Union Square",
+      "venue": "Xavier High School",
+      "venue_slug": "xavier-high-school"
+    },
     "c0f0c817-e570-4a0e-a3c3-cb60af4a61b7": {
       "count": "25",
       "date": "2026-12-15T23:15:00+00:00",
@@ -142,6 +164,7 @@
     "43e5cf20-4e66-45dd-8f70-0c9a3a1a487e": "2026-12-10",
     "47cf5baf-d22d-4c12-88bd-101eaf73e9ed": "2026-12-08",
     "49dcb7bc-88ed-4945-8f1e-db7dc6919137": "2026-12-15",
+    "4d792274-08b5-49d1-9122-b984c8b6799d": "2026-12-10",
     "557c2a56-b3c5-4a0a-9387-ebd4a8e6a336": "2026-12-17",
     "56f5805a-27b2-4baa-92a5-c79698f5c4e8": "2026-12-12",
     "58b35f24-f9ba-4799-b9eb-f6fdab90df1d": "2026-12-13",
@@ -162,6 +185,7 @@
     "b7ce05ee-f4c8-4771-bc4b-1544eb5c5c4c": "2026-12-17",
     "bd6e7794-9d8b-4fe4-85a9-e16196f86979": "2026-12-10",
     "be0c6479-8722-42ac-aee6-b67c7a19d0d6": "2026-12-09",
+    "c0631c83-3efa-4c2f-9932-e14215b9906e": "2026-12-10",
     "c0f0c817-e570-4a0e-a3c3-cb60af4a61b7": "2026-12-15",
     "c6c52bcd-a9fb-4a0f-b0f7-d292a75ee3c7": "2026-12-15",
     "c7843269-dc06-4860-90e8-475a6cdd71a4": "2026-12-17",
