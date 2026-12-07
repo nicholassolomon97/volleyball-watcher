@@ -33,17 +33,6 @@
       "venue": "Chelsea Piers Chelsea",
       "venue_slug": "chelsea-piers-1"
     },
-    "292fd440-36ab-4c67-ae62-482805931ec0": {
-      "count": "31",
-      "date": "2026-12-11T01:30:00+00:00",
-      "end": "22:00",
-      "full_name": "Thursday 12/10 - Volleyball (6v6) - Chelsea Piers Chelsea 8:30PM",
-      "max": "32",
-      "start": "20:30",
-      "type": "Thursday - Volleyball - Chelsea",
-      "venue": "Chelsea Piers",
-      "venue_slug": "chelsea-piers-1"
-    },
     "557c2a56-b3c5-4a0a-9387-ebd4a8e6a336": {
       "count": "2",
       "date": "2026-12-18T00:00:00+00:00",
@@ -107,7 +96,7 @@
       "max": "32",
       "start": "19:00",
       "type": "Thursday - Volleyball - Chelsea",
-      "venue": "Chelsea Piers Chelsea 7PM",
+      "venue": "Chelsea Piers",
       "venue_slug": "chelsea-piers-1"
     },
     "c0f0c817-e570-4a0e-a3c3-cb60af4a61b7": {
