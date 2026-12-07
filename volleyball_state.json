@@ -1,5 +1,16 @@
 {
   "current": {
+    "086c8160-3a95-4c70-bb00-efb6d152f483": {
+      "count": "3",
+      "date": "2026-12-17T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Thursday 12/17 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
+      "max": "16",
+      "start": "18:00",
+      "type": "Thursday - Volleyball - Williamsburg",
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
+    },
     "0ba08092-8f1b-4af3-aea0-a8ec3e84bdcb": {
       "count": "6",
       "date": "2026-12-15T00:15:00+00:00",
@@ -22,6 +33,17 @@
       "venue": "The Door West Village 12PM",
       "venue_slug": "the-door"
     },
+    "1ad12b75-2290-498b-a564-edeb2cb945ab": {
+      "count": "0",
+      "date": "2026-12-18T01:30:00+00:00",
+      "end": "22:00",
+      "full_name": "Thursday 12/17 - Volleyball (6v6) - Chelsea Piers Chelsea 8:30PM",
+      "max": "32",
+      "start": "20:30",
+      "type": "Thursday - Volleyball - Chelsea",
+      "venue": "Chelsea Piers Chelsea",
+      "venue_slug": "chelsea-piers-1"
+    },
     "1eec3e1d-8a8e-4c2a-b7e8-4e6f1fc16cf5": {
       "count": "0",
       "date": "2026-12-07T23:00:00+00:00",
@@ -32,6 +54,28 @@
       "type": "Monday - Volleyball - West Village",
       "venue": "Pier 25",
       "venue_slug": "pier-25"
+    },
+    "36ab058d-ae32-4b67-beed-2980fbcc0653": {
+      "count": "0",
+      "date": "2026-12-18T01:30:00+00:00",
+      "end": "22:00",
+      "full_name": "Thursday 12/17 - Volleyball (4v4) - John Jay High School Prospect Park 8:30PM",
+      "max": "12",
+      "start": "20:30",
+      "type": "Thursday - Volleyball - Prospect Park",
+      "venue": "John Jay High School Prospect Park",
+      "venue_slug": "john-jay-high-school"
+    },
+    "557c2a56-b3c5-4a0a-9387-ebd4a8e6a336": {
+      "count": "0",
+      "date": "2026-12-18T00:00:00+00:00",
+      "end": "19:45",
+      "full_name": "Thursday 12/17 - Volleyball (6v6) - La Salle Academy Lower East Side 7PM",
+      "max": "16",
+      "start": "19:00",
+      "type": "Thursday - Volleyball - Lower East Side",
+      "venue": "La Salle Academy Lower East Side 7PM",
+      "venue_slug": "la-salle-academy"
     },
     "56f5805a-27b2-4baa-92a5-c79698f5c4e8": {
       "count": "13",
@@ -54,6 +98,17 @@
       "type": "Saturday - Volleyball - West Village",
       "venue": "The Door",
       "venue_slug": "the-door"
+    },
+    "5d3775e7-3ae5-444d-967a-800eecc87c8e": {
+      "count": "0",
+      "date": "2026-12-18T00:00:00+00:00",
+      "end": "20:30",
+      "full_name": "Thursday 12/17 - Volleyball (4v4) - John Jay High School Prospect Park 7PM",
+      "max": "12",
+      "start": "19:00",
+      "type": "Thursday - Volleyball - Prospect Park",
+      "venue": "John Jay High School Prospect Park 7PM",
+      "venue_slug": "john-jay-high-school"
     },
     "6247efb5-0306-40ca-bf60-4e0565b0961b": {
       "count": "0",
@@ -88,6 +143,17 @@
       "venue": "Art and Design Midtown East",
       "venue_slug": "art-and-design"
     },
+    "b7ce05ee-f4c8-4771-bc4b-1544eb5c5c4c": {
+      "count": "0",
+      "date": "2026-12-18T00:00:00+00:00",
+      "end": "20:30",
+      "full_name": "Thursday 12/17 - Volleyball (6v6) - Chelsea Piers Chelsea 7PM",
+      "max": "32",
+      "start": "19:00",
+      "type": "Thursday - Volleyball - Chelsea",
+      "venue": "Chelsea Piers",
+      "venue_slug": "chelsea-piers-1"
+    },
     "c0f0c817-e570-4a0e-a3c3-cb60af4a61b7": {
       "count": "15",
       "date": "2026-12-15T23:15:00+00:00",
@@ -98,6 +164,17 @@
       "type": "Tuesday - Volleyball - Lower East Side",
       "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
+    },
+    "c7843269-dc06-4860-90e8-475a6cdd71a4": {
+      "count": "2",
+      "date": "2026-12-18T02:15:00+00:00",
+      "end": "23:00",
+      "full_name": "Thursday 12/17 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 9:15PM",
+      "max": "16",
+      "start": "21:15",
+      "type": "Thursday - Volleyball - Williamsburg",
+      "venue": "100 Dobbin St Williamsburg",
+      "venue_slug": null
     },
     "daf65f7f-2516-4334-90eb-7a5345632298": {
       "count": "16",
@@ -113,25 +190,29 @@
   },
   "seen": {
     "01cc222a-9e6c-4e49-b310-903bc3f41ce1": "2026-12-07",
+    "086c8160-3a95-4c70-bb00-efb6d152f483": "2026-12-17",
     "09064133-4d35-4993-95a1-6e8c0090cf00": "2026-12-13",
     "0ba08092-8f1b-4af3-aea0-a8ec3e84bdcb": "2026-12-14",
     "11cfeaae-acd6-41f4-b84a-01caf2e969ad": "2026-12-13",
     "1305541f-b44b-4320-a6bd-76a305ca0b0e": "2026-12-14",
+    "1ad12b75-2290-498b-a564-edeb2cb945ab": "2026-12-17",
     "1d69e883-361e-4e44-9c88-aeccf383f88b": "2026-12-16",
     "1eec3e1d-8a8e-4c2a-b7e8-4e6f1fc16cf5": "2026-12-07",
     "292fd440-36ab-4c67-ae62-482805931ec0": "2026-12-10",
     "2fff64d4-507d-410c-a8ab-c4d08f90e17b": "2026-12-10",
     "338d5d04-9781-4425-989a-b34f5abdb851": "2026-12-07",
+    "36ab058d-ae32-4b67-beed-2980fbcc0653": "2026-12-17",
     "3c9667e4-83c0-44ba-95c1-fa7e4ca48560": "2026-12-09",
     "3e62fe17-e740-4803-8179-aa4c1d57c6fb": "2026-12-08",
     "3f716190-3c53-4962-a2aa-ea1114437765": "2026-12-10",
     "43e5cf20-4e66-45dd-8f70-0c9a3a1a487e": "2026-12-10",
     "47cf5baf-d22d-4c12-88bd-101eaf73e9ed": "2026-12-08",
     "49dcb7bc-88ed-4945-8f1e-db7dc6919137": "2026-12-15",
-    "4c83cbe9-f43b-4b2f-9e7b-83ee65f94509": "2026-12-06",
+    "557c2a56-b3c5-4a0a-9387-ebd4a8e6a336": "2026-12-17",
     "56f5805a-27b2-4baa-92a5-c79698f5c4e8": "2026-12-12",
     "58b35f24-f9ba-4799-b9eb-f6fdab90df1d": "2026-12-13",
     "5ca4edb7-7d29-49e3-aa59-288977fd9ea7": "2026-12-12",
+    "5d3775e7-3ae5-444d-967a-800eecc87c8e": "2026-12-17",
     "6247efb5-0306-40ca-bf60-4e0565b0961b": "2026-12-09",
     "684b1f66-ae2a-4942-80a5-96ae9461afaf": "2026-12-13",
     "7201be92-8626-4f90-900a-5aa433df12b6": "2026-12-14",
@@ -140,18 +221,16 @@
     "7b803fd3-934f-41e9-9b3c-276dacc61e57": "2026-12-07",
     "831a785a-5923-47a2-9de8-6640a6924f31": "2026-12-09",
     "8ca65335-21d4-4229-af1a-a987bc667c5b": "2026-12-10",
-    "8f381686-c535-4a64-ae5e-92305f8d3354": "2026-12-06",
     "96bfd120-cd64-4108-a212-2dc0c2886957": "2026-12-08",
-    "984e274f-65b0-4049-8c34-8a79d9818e51": "2026-12-06",
-    "9f1d52fa-f15e-42a8-8237-89c61d8e35d3": "2026-12-06",
-    "a17af972-3e21-410f-8aaa-b12b6f664ee2": "2026-12-06",
     "a1d2ef14-e458-4707-b6c2-e14ef08a9928": "2026-12-14",
     "a28bf5f2-caa7-44fa-a4f6-0393918267fb": "2026-12-07",
     "a64e06c9-d5ca-43e9-8898-41e05a7bdb0c": "2026-12-16",
+    "b7ce05ee-f4c8-4771-bc4b-1544eb5c5c4c": "2026-12-17",
     "bd6e7794-9d8b-4fe4-85a9-e16196f86979": "2026-12-10",
     "be0c6479-8722-42ac-aee6-b67c7a19d0d6": "2026-12-09",
     "c0f0c817-e570-4a0e-a3c3-cb60af4a61b7": "2026-12-15",
     "c6c52bcd-a9fb-4a0f-b0f7-d292a75ee3c7": "2026-12-15",
+    "c7843269-dc06-4860-90e8-475a6cdd71a4": "2026-12-17",
     "d56522cf-6b1c-4d16-9041-9bfae8cdc160": "2026-12-16",
     "daf65f7f-2516-4334-90eb-7a5345632298": "2026-12-12",
     "e352d045-5300-4168-aba4-f8103d326690": "2026-12-15",
