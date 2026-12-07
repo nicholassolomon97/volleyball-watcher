@@ -8,7 +8,7 @@
       "max": "16",
       "start": "19:15",
       "type": "Monday - Volleyball - Midtown East",
-      "venue": "Art and Design Midtown East",
+      "venue": "Art and Design",
       "venue_slug": "art-and-design"
     },
     "11cfeaae-acd6-41f4-b84a-01caf2e969ad": {
@@ -99,17 +99,6 @@
       "venue": "John Jay High School",
       "venue_slug": "john-jay-high-school"
     },
-    "7b803fd3-934f-41e9-9b3c-276dacc61e57": {
-      "count": "15",
-      "date": "2026-12-08T00:15:00+00:00",
-      "end": "20:00",
-      "full_name": "Monday 12/7 - Volleyball (6v6) - Art and Design Midtown East 7:15PM",
-      "max": "16",
-      "start": "19:15",
-      "type": "Monday - Volleyball - Midtown East",
-      "venue": "Art and Design",
-      "venue_slug": "art-and-design"
-    },
     "96bfd120-cd64-4108-a212-2dc0c2886957": {
       "count": "15",
       "date": "2026-12-08T23:30:00+00:00",
@@ -133,7 +122,7 @@
       "venue_slug": "art-and-design"
     },
     "b7ce05ee-f4c8-4771-bc4b-1544eb5c5c4c": {
-      "count": "14",
+      "count": "15",
       "date": "2026-12-18T00:00:00+00:00",
       "end": "20:30",
       "full_name": "Thursday 12/17 - Volleyball (6v6) - Chelsea Piers Chelsea 7PM",
