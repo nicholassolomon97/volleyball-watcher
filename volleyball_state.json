@@ -1,7 +1,7 @@
 {
   "current": {
     "0ba08092-8f1b-4af3-aea0-a8ec3e84bdcb": {
-      "count": "7",
+      "count": "8",
       "date": "2026-12-15T00:15:00+00:00",
       "end": "20:00",
       "full_name": "Monday 12/14 - Volleyball (6v6) - Art and Design Midtown East 7:15PM",
@@ -12,7 +12,7 @@
       "venue_slug": "art-and-design"
     },
     "11cfeaae-acd6-41f4-b84a-01caf2e969ad": {
-      "count": "1",
+      "count": "2",
       "date": "2026-12-13T17:00:00+00:00",
       "end": "12:45",
       "full_name": "Sunday 12/13 - Volleyball (6v6) - The Door West Village 12PM",
@@ -23,7 +23,7 @@
       "venue_slug": "the-door"
     },
     "1ad12b75-2290-498b-a564-edeb2cb945ab": {
-      "count": "11",
+      "count": "13",
       "date": "2026-12-18T01:30:00+00:00",
       "end": "22:00",
       "full_name": "Thursday 12/17 - Volleyball (6v6) - Chelsea Piers Chelsea 8:30PM",
@@ -89,7 +89,7 @@
       "venue_slug": "art-and-design"
     },
     "b7ce05ee-f4c8-4771-bc4b-1544eb5c5c4c": {
-      "count": "16",
+      "count": "18",
       "date": "2026-12-18T00:00:00+00:00",
       "end": "20:30",
       "full_name": "Thursday 12/17 - Volleyball (6v6) - Chelsea Piers Chelsea 7PM",
@@ -100,7 +100,7 @@
       "venue_slug": "chelsea-piers-1"
     },
     "c0f0c817-e570-4a0e-a3c3-cb60af4a61b7": {
-      "count": "22",
+      "count": "23",
       "date": "2026-12-15T23:15:00+00:00",
       "end": "19:30",
       "full_name": "Tuesday 12/15 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
