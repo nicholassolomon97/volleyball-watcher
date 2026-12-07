@@ -77,6 +77,17 @@
       "venue": "John Jay High School",
       "venue_slug": "john-jay-high-school"
     },
+    "8ca65335-21d4-4229-af1a-a987bc667c5b": {
+      "count": "31",
+      "date": "2026-12-11T00:00:00+00:00",
+      "end": "20:30",
+      "full_name": "Thursday 12/10 - Volleyball (6v6) - Chelsea Piers Chelsea 7PM",
+      "max": "32",
+      "start": "19:00",
+      "type": "Thursday - Volleyball - Chelsea",
+      "venue": "Chelsea Piers",
+      "venue_slug": "chelsea-piers-1"
+    },
     "a64e06c9-d5ca-43e9-8898-41e05a7bdb0c": {
       "count": "6",
       "date": "2026-12-17T00:15:00+00:00",
@@ -96,7 +107,7 @@
       "max": "32",
       "start": "19:00",
       "type": "Thursday - Volleyball - Chelsea",
-      "venue": "Chelsea Piers",
+      "venue": "Chelsea Piers Chelsea 7PM",
       "venue_slug": "chelsea-piers-1"
     },
     "c0f0c817-e570-4a0e-a3c3-cb60af4a61b7": {
