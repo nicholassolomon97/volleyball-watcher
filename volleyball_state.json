@@ -19,7 +19,7 @@
       "max": "16",
       "start": "12:00",
       "type": "Sunday - Volleyball - West Village",
-      "venue": "The Door West Village 12PM",
+      "venue": "The Door",
       "venue_slug": "the-door"
     },
     "1ad12b75-2290-498b-a564-edeb2cb945ab": {
@@ -76,17 +76,6 @@
       "type": "Saturday - Volleyball - Lower East Side",
       "venue": "La Salle Academy",
       "venue_slug": "la-salle-academy"
-    },
-    "5ca4edb7-7d29-49e3-aa59-288977fd9ea7": {
-      "count": "21",
-      "date": "2026-12-12T17:00:00+00:00",
-      "end": "14:00",
-      "full_name": "Saturday 12/12 - Volleyball (6v6) - The Door West Village 12PM",
-      "max": "22",
-      "start": "12:00",
-      "type": "Saturday - Volleyball - West Village",
-      "venue": "The Door",
-      "venue_slug": "the-door"
     },
     "6247efb5-0306-40ca-bf60-4e0565b0961b": {
       "count": "0",
