@@ -8,7 +8,7 @@
       "max": "16",
       "start": "19:15",
       "type": "Monday - Volleyball - Midtown East",
-      "venue": "Art and Design",
+      "venue": "Art and Design Midtown East",
       "venue_slug": "art-and-design"
     },
     "11cfeaae-acd6-41f4-b84a-01caf2e969ad": {
@@ -120,6 +120,17 @@
       "type": "Sunday - Volleyball - Prospect Park",
       "venue": "John Jay High School",
       "venue_slug": "john-jay-high-school"
+    },
+    "7b803fd3-934f-41e9-9b3c-276dacc61e57": {
+      "count": "15",
+      "date": "2026-12-08T00:15:00+00:00",
+      "end": "20:00",
+      "full_name": "Monday 12/7 - Volleyball (6v6) - Art and Design Midtown East 7:15PM",
+      "max": "16",
+      "start": "19:15",
+      "type": "Monday - Volleyball - Midtown East",
+      "venue": "Art and Design",
+      "venue_slug": "art-and-design"
     },
     "96bfd120-cd64-4108-a212-2dc0c2886957": {
       "count": "15",
