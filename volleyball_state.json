@@ -1,16 +1,5 @@
 {
   "current": {
-    "01cc222a-9e6c-4e49-b310-903bc3f41ce1": {
-      "count": "15",
-      "date": "2026-12-08T01:00:00+00:00",
-      "end": "21:00",
-      "full_name": "Monday 12/7 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 8PM",
-      "max": "16",
-      "start": "20:00",
-      "type": "Monday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
-      "venue_slug": "st-patricks-youth-center"
-    },
     "0ba08092-8f1b-4af3-aea0-a8ec3e84bdcb": {
       "count": "7",
       "date": "2026-12-15T00:15:00+00:00",
@@ -88,17 +77,6 @@
       "venue": "John Jay High School",
       "venue_slug": "john-jay-high-school"
     },
-    "a28bf5f2-caa7-44fa-a4f6-0393918267fb": {
-      "count": "15",
-      "date": "2026-12-08T02:00:00+00:00",
-      "end": "22:15",
-      "full_name": "Monday 12/7 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 9PM",
-      "max": "16",
-      "start": "21:00",
-      "type": "Monday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center Lower East Side 9PM",
-      "venue_slug": "st-patricks-youth-center"
-    },
     "a64e06c9-d5ca-43e9-8898-41e05a7bdb0c": {
       "count": "6",
       "date": "2026-12-17T00:15:00+00:00",
@@ -129,7 +107,7 @@
       "max": "32",
       "start": "18:15",
       "type": "Tuesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
     },
     "daf65f7f-2516-4334-90eb-7a5345632298": {
