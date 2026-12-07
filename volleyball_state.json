@@ -33,6 +33,17 @@
       "venue": "Chelsea Piers Chelsea",
       "venue_slug": "chelsea-piers-1"
     },
+    "3e62fe17-e740-4803-8179-aa4c1d57c6fb": {
+      "count": "15",
+      "date": "2026-12-08T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Tuesday 12/8 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
+      "max": "16",
+      "start": "18:00",
+      "type": "Tuesday - Volleyball - Williamsburg",
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
+    },
     "557c2a56-b3c5-4a0a-9387-ebd4a8e6a336": {
       "count": "2",
       "date": "2026-12-18T00:00:00+00:00",
