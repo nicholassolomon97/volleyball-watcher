@@ -34,7 +34,7 @@
       "venue_slug": "the-door"
     },
     "1ad12b75-2290-498b-a564-edeb2cb945ab": {
-      "count": "4",
+      "count": "5",
       "date": "2026-12-18T01:30:00+00:00",
       "end": "22:00",
       "full_name": "Thursday 12/17 - Volleyball (6v6) - Chelsea Piers Chelsea 8:30PM",
@@ -67,14 +67,14 @@
       "venue_slug": "john-jay-high-school"
     },
     "43e5cf20-4e66-45dd-8f70-0c9a3a1a487e": {
-      "count": "11",
+      "count": "12",
       "date": "2026-12-11T01:30:00+00:00",
       "end": "22:00",
       "full_name": "Thursday 12/10 - Volleyball (4v4) - John Jay High School Prospect Park 8:30PM",
       "max": "12",
       "start": "20:30",
       "type": "Thursday - Volleyball - Prospect Park",
-      "venue": "John Jay High School Prospect Park",
+      "venue": "John Jay High School",
       "venue_slug": "john-jay-high-school"
     },
     "47cf5baf-d22d-4c12-88bd-101eaf73e9ed": {
@@ -208,17 +208,6 @@
       "type": "Saturday - Volleyball - Jersey City",
       "venue": "Kotofit - 88 Bishop",
       "venue_slug": "kotofit-88-bishop"
-    },
-    "f25a666f-0cdd-4695-a0bf-f126cf52333d": {
-      "count": "11",
-      "date": "2026-12-11T00:00:00+00:00",
-      "end": "20:30",
-      "full_name": "Thursday 12/10 - Volleyball (4v4) - John Jay High School Prospect Park 7PM",
-      "max": "12",
-      "start": "19:00",
-      "type": "Thursday - Volleyball - Prospect Park",
-      "venue": "John Jay High School",
-      "venue_slug": "john-jay-high-school"
     }
   },
   "seen": {
