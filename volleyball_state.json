@@ -33,17 +33,6 @@
       "venue": "Chelsea Piers Chelsea",
       "venue_slug": "chelsea-piers-1"
     },
-    "1eec3e1d-8a8e-4c2a-b7e8-4e6f1fc16cf5": {
-      "count": "0",
-      "date": "2026-12-07T23:00:00+00:00",
-      "end": "18:45",
-      "full_name": "Monday 12/7 - Volleyball (6v6) - Pier 25 West Village 6PM",
-      "max": "14",
-      "start": "18:00",
-      "type": "Monday - Volleyball - West Village",
-      "venue": "Pier 25",
-      "venue_slug": "pier-25"
-    },
     "36ab058d-ae32-4b67-beed-2980fbcc0653": {
       "count": "11",
       "date": "2026-12-18T01:30:00+00:00",
@@ -107,7 +96,7 @@
       "max": "14",
       "start": "18:00",
       "type": "Wednesday - Volleyball - West Village",
-      "venue": "Pier 25 West Village 6PM",
+      "venue": "Pier 25",
       "venue_slug": "pier-25"
     },
     "684b1f66-ae2a-4942-80a5-96ae9461afaf": {
