@@ -66,6 +66,17 @@
       "venue": "La Salle Academy",
       "venue_slug": "la-salle-academy"
     },
+    "58b35f24-f9ba-4799-b9eb-f6fdab90df1d": {
+      "count": "15",
+      "date": "2026-12-13T17:00:00+00:00",
+      "end": "13:30",
+      "full_name": "Sunday 12/13 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 12PM",
+      "max": "16",
+      "start": "12:00",
+      "type": "Sunday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side 12PM",
+      "venue_slug": "st-patricks-youth-center"
+    },
     "6247efb5-0306-40ca-bf60-4e0565b0961b": {
       "count": "0",
       "date": "2026-12-09T23:00:00+00:00",
@@ -111,7 +122,7 @@
       "venue_slug": "chelsea-piers-1"
     },
     "c0f0c817-e570-4a0e-a3c3-cb60af4a61b7": {
-      "count": "28",
+      "count": "30",
       "date": "2026-12-15T23:15:00+00:00",
       "end": "19:30",
       "full_name": "Tuesday 12/15 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
