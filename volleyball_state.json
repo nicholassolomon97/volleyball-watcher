@@ -33,17 +33,6 @@
       "venue": "Chelsea Piers Chelsea",
       "venue_slug": "chelsea-piers-1"
     },
-    "3e62fe17-e740-4803-8179-aa4c1d57c6fb": {
-      "count": "15",
-      "date": "2026-12-08T23:00:00+00:00",
-      "end": "19:00",
-      "full_name": "Tuesday 12/8 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
-      "max": "16",
-      "start": "18:00",
-      "type": "Tuesday - Volleyball - Williamsburg",
-      "venue": "The Post BK - 100 Dobbin St",
-      "venue_slug": "the-post-bk-100-dobbin-st"
-    },
     "47cf5baf-d22d-4c12-88bd-101eaf73e9ed": {
       "count": "31",
       "date": "2026-12-08T23:15:00+00:00",
@@ -99,17 +88,6 @@
       "venue": "John Jay High School",
       "venue_slug": "john-jay-high-school"
     },
-    "96bfd120-cd64-4108-a212-2dc0c2886957": {
-      "count": "16",
-      "date": "2026-12-08T23:30:00+00:00",
-      "end": "19:15",
-      "full_name": "Tuesday 12/8 - Volleyball (6v6) - Xavier High School Union Square 6:30PM",
-      "max": "16",
-      "start": "18:30",
-      "type": "Tuesday - Volleyball - Union Square",
-      "venue": "Xavier High School",
-      "venue_slug": "xavier-high-school"
-    },
     "a64e06c9-d5ca-43e9-8898-41e05a7bdb0c": {
       "count": "8",
       "date": "2026-12-17T00:15:00+00:00",
@@ -151,8 +129,8 @@
       "max": "16",
       "start": "21:00",
       "type": "Tuesday - Volleyball - Williamsburg",
-      "venue": "100 Dobbin St Williamsburg 9PM",
-      "venue_slug": null
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
     }
   },
   "seen": {
