@@ -33,6 +33,17 @@
       "venue": "Chelsea Piers Chelsea",
       "venue_slug": "chelsea-piers-1"
     },
+    "3c9667e4-83c0-44ba-95c1-fa7e4ca48560": {
+      "count": "15",
+      "date": "2026-12-09T23:15:00+00:00",
+      "end": "19:30",
+      "full_name": "Wednesday 12/9 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
+      "max": "16",
+      "start": "18:15",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue_slug": "st-patricks-youth-center"
+    },
     "47cf5baf-d22d-4c12-88bd-101eaf73e9ed": {
       "count": "30",
       "date": "2026-12-08T23:15:00+00:00",
