@@ -45,7 +45,7 @@
       "venue_slug": "the-post-bk-100-dobbin-st"
     },
     "47cf5baf-d22d-4c12-88bd-101eaf73e9ed": {
-      "count": "27",
+      "count": "26",
       "date": "2026-12-08T23:15:00+00:00",
       "end": "19:30",
       "full_name": "Tuesday 12/8 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
@@ -100,7 +100,7 @@
       "venue_slug": "john-jay-high-school"
     },
     "7121f9e5-4388-445b-a5fe-b1d4f87c630b": {
-      "count": "20",
+      "count": "21",
       "date": "2026-12-16T23:15:00+00:00",
       "end": "20:00",
       "full_name": "Wednesday 12/16 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 6:15PM",
@@ -142,6 +142,17 @@
       "type": "Thursday - Volleyball - Chelsea",
       "venue": "Chelsea Piers",
       "venue_slug": "chelsea-piers-1"
+    },
+    "be0c6479-8722-42ac-aee6-b67c7a19d0d6": {
+      "count": "15",
+      "date": "2026-12-09T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Wednesday 12/9 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
+      "max": "16",
+      "start": "18:00",
+      "type": "Wednesday - Volleyball - Williamsburg",
+      "venue": "100 Dobbin St Williamsburg 6PM",
+      "venue_slug": null
     }
   },
   "seen": {
