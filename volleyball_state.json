@@ -22,17 +22,6 @@
       "venue": "Chelsea Piers",
       "venue_slug": "chelsea-piers-1"
     },
-    "3c9667e4-83c0-44ba-95c1-fa7e4ca48560": {
-      "count": "15",
-      "date": "2026-12-09T23:15:00+00:00",
-      "end": "19:30",
-      "full_name": "Wednesday 12/9 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
-      "max": "16",
-      "start": "18:15",
-      "type": "Wednesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
-      "venue_slug": "st-patricks-youth-center"
-    },
     "478523cf-b26d-4f79-96c0-11e9ae8cd10e": {
       "count": "8",
       "date": "2026-12-19T18:00:00+00:00",
@@ -85,7 +74,7 @@
       "max": "16",
       "start": "19:30",
       "type": "Wednesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
     },
     "8ec7d910-c1b2-4178-a0c7-b6f9f16f0517": {
@@ -142,17 +131,6 @@
       "type": "Wednesday - Volleyball - Midtown East",
       "venue": "Art and Design",
       "venue_slug": "art-and-design"
-    },
-    "fb7ce9f9-6271-4e27-baba-67ebe5a3388d": {
-      "count": "15",
-      "date": "2026-12-10T01:45:00+00:00",
-      "end": "22:00",
-      "full_name": "Wednesday 12/9 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 8:45PM",
-      "max": "16",
-      "start": "20:45",
-      "type": "Wednesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center Lower East Side",
-      "venue_slug": "st-patricks-youth-center"
     }
   },
   "seen": {
