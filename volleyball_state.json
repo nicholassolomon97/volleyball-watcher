@@ -33,6 +33,17 @@
       "venue": "Kotofit - 88 Bishop",
       "venue_slug": "kotofit-88-bishop"
     },
+    "4d792274-08b5-49d1-9122-b984c8b6799d": {
+      "count": "15",
+      "date": "2026-12-11T01:00:00+00:00",
+      "end": "22:15",
+      "full_name": "Thursday 12/10 - Volleyball (6v6) - Xavier High School Union Square 8PM",
+      "max": "16",
+      "start": "20:00",
+      "type": "Thursday - Volleyball - Union Square",
+      "venue": "Xavier High School Union Square 8PM",
+      "venue_slug": "xavier-high-school"
+    },
     "557c2a56-b3c5-4a0a-9387-ebd4a8e6a336": {
       "count": "4",
       "date": "2026-12-18T00:00:00+00:00",
@@ -54,6 +65,17 @@
       "type": "Saturday - Volleyball - Lower East Side",
       "venue": "La Salle Academy",
       "venue_slug": "la-salle-academy"
+    },
+    "58b35f24-f9ba-4799-b9eb-f6fdab90df1d": {
+      "count": "15",
+      "date": "2026-12-13T17:00:00+00:00",
+      "end": "13:30",
+      "full_name": "Sunday 12/13 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 12PM",
+      "max": "16",
+      "start": "12:00",
+      "type": "Sunday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center",
+      "venue_slug": "st-patricks-youth-center"
     },
     "684b1f66-ae2a-4942-80a5-96ae9461afaf": {
       "count": "2",
@@ -98,6 +120,17 @@
       "type": "Wednesday - Volleyball - Williamsburg",
       "venue": "The Post BK - 100 Dobbin St",
       "venue_slug": "the-post-bk-100-dobbin-st"
+    },
+    "c0631c83-3efa-4c2f-9932-e14215b9906e": {
+      "count": "15",
+      "date": "2026-12-10T23:30:00+00:00",
+      "end": "20:00",
+      "full_name": "Thursday 12/10 - Volleyball (6v6) - Xavier High School Union Square 6:30PM",
+      "max": "16",
+      "start": "18:30",
+      "type": "Thursday - Volleyball - Union Square",
+      "venue": "Xavier High School",
+      "venue_slug": "xavier-high-school"
     },
     "dac172c8-a4d0-4d9d-8374-dc45d7a59aa7": {
       "count": "3",
