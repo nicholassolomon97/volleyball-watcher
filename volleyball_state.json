@@ -22,8 +22,30 @@
       "venue": "Chelsea Piers",
       "venue_slug": "chelsea-piers-1"
     },
+    "3c9667e4-83c0-44ba-95c1-fa7e4ca48560": {
+      "count": "15",
+      "date": "2026-12-09T23:15:00+00:00",
+      "end": "19:30",
+      "full_name": "Wednesday 12/9 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
+      "max": "16",
+      "start": "18:15",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center",
+      "venue_slug": "st-patricks-youth-center"
+    },
+    "43e5cf20-4e66-45dd-8f70-0c9a3a1a487e": {
+      "count": "10",
+      "date": "2026-12-11T01:30:00+00:00",
+      "end": "22:00",
+      "full_name": "Thursday 12/10 - Volleyball (4v4) - John Jay High School Prospect Park 8:30PM",
+      "max": "12",
+      "start": "20:30",
+      "type": "Thursday - Volleyball - Prospect Park",
+      "venue": "John Jay High School Prospect Park",
+      "venue_slug": "john-jay-high-school"
+    },
     "478523cf-b26d-4f79-96c0-11e9ae8cd10e": {
-      "count": "8",
+      "count": "9",
       "date": "2026-12-19T18:00:00+00:00",
       "end": "15:00",
       "full_name": "Saturday 12/19 - Volleyball (6v6) - Kotofit - 88 Bishop Jersey City 1PM",
@@ -63,7 +85,7 @@
       "max": "12",
       "start": "17:00",
       "type": "Sunday - Volleyball - Prospect Park",
-      "venue": "John Jay High School",
+      "venue": "John Jay High School Prospect Park 5PM",
       "venue_slug": "john-jay-high-school"
     },
     "831a785a-5923-47a2-9de8-6640a6924f31": {
@@ -74,7 +96,7 @@
       "max": "16",
       "start": "19:30",
       "type": "Wednesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
+      "venue": "St. Patrick's Youth Center Lower East Side",
       "venue_slug": "st-patricks-youth-center"
     },
     "8ec7d910-c1b2-4178-a0c7-b6f9f16f0517": {
@@ -121,8 +143,19 @@
       "venue": "La Salle Academy Lower East Side 1PM",
       "venue_slug": "la-salle-academy"
     },
+    "f25a666f-0cdd-4695-a0bf-f126cf52333d": {
+      "count": "11",
+      "date": "2026-12-11T00:00:00+00:00",
+      "end": "20:30",
+      "full_name": "Thursday 12/10 - Volleyball (4v4) - John Jay High School Prospect Park 7PM",
+      "max": "12",
+      "start": "19:00",
+      "type": "Thursday - Volleyball - Prospect Park",
+      "venue": "John Jay High School",
+      "venue_slug": "john-jay-high-school"
+    },
     "f46834c3-9e40-46f1-9ef0-db8d227b7a2e": {
-      "count": "31",
+      "count": "30",
       "date": "2026-12-10T00:15:00+00:00",
       "end": "20:00",
       "full_name": "Wednesday 12/9 - Volleyball (6v6) - Art and Design Midtown East 7:15PM",
@@ -131,6 +164,17 @@
       "type": "Wednesday - Volleyball - Midtown East",
       "venue": "Art and Design",
       "venue_slug": "art-and-design"
+    },
+    "fb7ce9f9-6271-4e27-baba-67ebe5a3388d": {
+      "count": "15",
+      "date": "2026-12-10T01:45:00+00:00",
+      "end": "22:00",
+      "full_name": "Wednesday 12/9 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 8:45PM",
+      "max": "16",
+      "start": "20:45",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue_slug": "st-patricks-youth-center"
     }
   },
   "seen": {
