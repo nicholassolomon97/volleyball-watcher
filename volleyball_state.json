@@ -30,7 +30,7 @@
       "max": "32",
       "start": "20:30",
       "type": "Thursday - Volleyball - Chelsea",
-      "venue": "Chelsea Piers Chelsea",
+      "venue": "Chelsea Piers",
       "venue_slug": "chelsea-piers-1"
     },
     "557c2a56-b3c5-4a0a-9387-ebd4a8e6a336": {
@@ -76,17 +76,6 @@
       "type": "Wednesday - Volleyball - Midtown East",
       "venue": "Art and Design Midtown East",
       "venue_slug": "art-and-design"
-    },
-    "b7ce05ee-f4c8-4771-bc4b-1544eb5c5c4c": {
-      "count": "31",
-      "date": "2026-12-18T00:00:00+00:00",
-      "end": "20:30",
-      "full_name": "Thursday 12/17 - Volleyball (6v6) - Chelsea Piers Chelsea 7PM",
-      "max": "32",
-      "start": "19:00",
-      "type": "Thursday - Volleyball - Chelsea",
-      "venue": "Chelsea Piers",
-      "venue_slug": "chelsea-piers-1"
     }
   },
   "seen": {
