@@ -1,16 +1,5 @@
 {
   "current": {
-    "0ba08092-8f1b-4af3-aea0-a8ec3e84bdcb": {
-      "count": "15",
-      "date": "2026-12-15T00:15:00+00:00",
-      "end": "20:00",
-      "full_name": "Monday 12/14 - Volleyball (6v6) - Art and Design Midtown East 7:15PM",
-      "max": "16",
-      "start": "19:15",
-      "type": "Monday - Volleyball - Midtown East",
-      "venue": "Art and Design",
-      "venue_slug": "art-and-design"
-    },
     "11cfeaae-acd6-41f4-b84a-01caf2e969ad": {
       "count": "4",
       "date": "2026-12-13T17:00:00+00:00",
@@ -96,7 +85,7 @@
       "max": "32",
       "start": "19:15",
       "type": "Wednesday - Volleyball - Midtown East",
-      "venue": "Art and Design Midtown East",
+      "venue": "Art and Design",
       "venue_slug": "art-and-design"
     },
     "dac172c8-a4d0-4d9d-8374-dc45d7a59aa7": {
