@@ -63,7 +63,7 @@
       "max": "12",
       "start": "17:00",
       "type": "Sunday - Volleyball - Prospect Park",
-      "venue": "John Jay High School",
+      "venue": "John Jay High School Prospect Park 5PM",
       "venue_slug": "john-jay-high-school"
     },
     "831a785a-5923-47a2-9de8-6640a6924f31": {
@@ -120,6 +120,17 @@
       "type": "Saturday - Volleyball - Lower East Side",
       "venue": "La Salle Academy Lower East Side 1PM",
       "venue_slug": "la-salle-academy"
+    },
+    "f25a666f-0cdd-4695-a0bf-f126cf52333d": {
+      "count": "11",
+      "date": "2026-12-11T00:00:00+00:00",
+      "end": "20:30",
+      "full_name": "Thursday 12/10 - Volleyball (4v4) - John Jay High School Prospect Park 7PM",
+      "max": "12",
+      "start": "19:00",
+      "type": "Thursday - Volleyball - Prospect Park",
+      "venue": "John Jay High School",
+      "venue_slug": "john-jay-high-school"
     },
     "fb7ce9f9-6271-4e27-baba-67ebe5a3388d": {
       "count": "15",
