@@ -22,17 +22,6 @@
       "venue": "Chelsea Piers",
       "venue_slug": "chelsea-piers-1"
     },
-    "43e5cf20-4e66-45dd-8f70-0c9a3a1a487e": {
-      "count": "11",
-      "date": "2026-12-11T01:30:00+00:00",
-      "end": "22:00",
-      "full_name": "Thursday 12/10 - Volleyball (4v4) - John Jay High School Prospect Park 8:30PM",
-      "max": "12",
-      "start": "20:30",
-      "type": "Thursday - Volleyball - Prospect Park",
-      "venue": "John Jay High School",
-      "venue_slug": "john-jay-high-school"
-    },
     "478523cf-b26d-4f79-96c0-11e9ae8cd10e": {
       "count": "9",
       "date": "2026-12-19T18:00:00+00:00",
@@ -74,7 +63,7 @@
       "max": "12",
       "start": "17:00",
       "type": "Sunday - Volleyball - Prospect Park",
-      "venue": "John Jay High School Prospect Park 5PM",
+      "venue": "John Jay High School",
       "venue_slug": "john-jay-high-school"
     },
     "8ec7d910-c1b2-4178-a0c7-b6f9f16f0517": {
