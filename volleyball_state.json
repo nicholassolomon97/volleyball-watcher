@@ -33,6 +33,17 @@
       "venue": "Chelsea Piers",
       "venue_slug": "chelsea-piers-1"
     },
+    "478523cf-b26d-4f79-96c0-11e9ae8cd10e": {
+      "count": "1",
+      "date": "2026-12-19T18:00:00+00:00",
+      "end": "15:00",
+      "full_name": "Saturday 12/19 - Volleyball (6v6) - Kotofit - 88 Bishop Jersey City 1PM",
+      "max": "18",
+      "start": "13:00",
+      "type": "Saturday - Volleyball - Jersey City",
+      "venue": "Kotofit - 88 Bishop",
+      "venue_slug": "kotofit-88-bishop"
+    },
     "557c2a56-b3c5-4a0a-9387-ebd4a8e6a336": {
       "count": "5",
       "date": "2026-12-18T00:00:00+00:00",
@@ -66,6 +77,17 @@
       "venue": "John Jay High School",
       "venue_slug": "john-jay-high-school"
     },
+    "8ec7d910-c1b2-4178-a0c7-b6f9f16f0517": {
+      "count": "0",
+      "date": "2026-12-19T17:00:00+00:00",
+      "end": "14:00",
+      "full_name": "Saturday 12/19 - Volleyball (6v6) - The Door West Village 12PM",
+      "max": "16",
+      "start": "12:00",
+      "type": "Saturday - Volleyball - West Village",
+      "venue": "The Door West Village 12PM",
+      "venue_slug": "the-door"
+    },
     "a64e06c9-d5ca-43e9-8898-41e05a7bdb0c": {
       "count": "17",
       "date": "2026-12-17T00:15:00+00:00",
@@ -76,6 +98,17 @@
       "type": "Wednesday - Volleyball - Midtown East",
       "venue": "Art and Design Midtown East",
       "venue_slug": "art-and-design"
+    },
+    "dac172c8-a4d0-4d9d-8374-dc45d7a59aa7": {
+      "count": "0",
+      "date": "2026-12-19T18:00:00+00:00",
+      "end": "13:45",
+      "full_name": "Saturday 12/19 - Volleyball (6v6) - La Salle Academy Lower East Side 1PM",
+      "max": "16",
+      "start": "13:00",
+      "type": "Saturday - Volleyball - Lower East Side",
+      "venue": "La Salle Academy Lower East Side 1PM",
+      "venue_slug": "la-salle-academy"
     }
   },
   "seen": {
@@ -90,10 +123,9 @@
     "2fff64d4-507d-410c-a8ab-c4d08f90e17b": "2026-12-10",
     "36ab058d-ae32-4b67-beed-2980fbcc0653": "2026-12-17",
     "3c9667e4-83c0-44ba-95c1-fa7e4ca48560": "2026-12-09",
-    "3e62fe17-e740-4803-8179-aa4c1d57c6fb": "2026-12-08",
     "3f716190-3c53-4962-a2aa-ea1114437765": "2026-12-10",
     "43e5cf20-4e66-45dd-8f70-0c9a3a1a487e": "2026-12-10",
-    "47cf5baf-d22d-4c12-88bd-101eaf73e9ed": "2026-12-08",
+    "478523cf-b26d-4f79-96c0-11e9ae8cd10e": "2026-12-19",
     "49dcb7bc-88ed-4945-8f1e-db7dc6919137": "2026-12-15",
     "4d792274-08b5-49d1-9122-b984c8b6799d": "2026-12-10",
     "557c2a56-b3c5-4a0a-9387-ebd4a8e6a336": "2026-12-17",
@@ -109,7 +141,7 @@
     "775b219e-4cbf-4a39-a5c4-d8ca2b865708": "2026-12-16",
     "831a785a-5923-47a2-9de8-6640a6924f31": "2026-12-09",
     "8ca65335-21d4-4229-af1a-a987bc667c5b": "2026-12-10",
-    "96bfd120-cd64-4108-a212-2dc0c2886957": "2026-12-08",
+    "8ec7d910-c1b2-4178-a0c7-b6f9f16f0517": "2026-12-19",
     "a1d2ef14-e458-4707-b6c2-e14ef08a9928": "2026-12-14",
     "a64e06c9-d5ca-43e9-8898-41e05a7bdb0c": "2026-12-16",
     "b7ce05ee-f4c8-4771-bc4b-1544eb5c5c4c": "2026-12-17",
@@ -120,10 +152,9 @@
     "c6c52bcd-a9fb-4a0f-b0f7-d292a75ee3c7": "2026-12-15",
     "c7843269-dc06-4860-90e8-475a6cdd71a4": "2026-12-17",
     "d56522cf-6b1c-4d16-9041-9bfae8cdc160": "2026-12-16",
+    "dac172c8-a4d0-4d9d-8374-dc45d7a59aa7": "2026-12-19",
     "daf65f7f-2516-4334-90eb-7a5345632298": "2026-12-12",
     "e352d045-5300-4168-aba4-f8103d326690": "2026-12-15",
-    "e441edd6-d979-4900-bd12-e61be890cd52": "2026-12-08",
-    "e6fd34db-44cd-4fc7-979d-e1f54472474e": "2026-12-08",
     "f25a666f-0cdd-4695-a0bf-f126cf52333d": "2026-12-10",
     "f3852906-a777-49fa-a177-003a36d88d54": "2026-12-16",
     "f46834c3-9e40-46f1-9ef0-db8d227b7a2e": "2026-12-09",
