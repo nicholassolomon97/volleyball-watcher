@@ -12,7 +12,7 @@
       "venue_slug": "the-door"
     },
     "1ad12b75-2290-498b-a564-edeb2cb945ab": {
-      "count": "28",
+      "count": "29",
       "date": "2026-12-18T01:30:00+00:00",
       "end": "22:00",
       "full_name": "Thursday 12/17 - Volleyball (6v6) - Chelsea Piers Chelsea 8:30PM",
@@ -21,17 +21,6 @@
       "type": "Thursday - Volleyball - Chelsea",
       "venue": "Chelsea Piers",
       "venue_slug": "chelsea-piers-1"
-    },
-    "3c9667e4-83c0-44ba-95c1-fa7e4ca48560": {
-      "count": "15",
-      "date": "2026-12-09T23:15:00+00:00",
-      "end": "19:30",
-      "full_name": "Wednesday 12/9 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
-      "max": "16",
-      "start": "18:15",
-      "type": "Wednesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
-      "venue_slug": "st-patricks-youth-center"
     },
     "43e5cf20-4e66-45dd-8f70-0c9a3a1a487e": {
       "count": "11",
