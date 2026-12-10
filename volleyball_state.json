@@ -22,17 +22,6 @@
       "venue": "Chelsea Piers",
       "venue_slug": "chelsea-piers-1"
     },
-    "2fff64d4-507d-410c-a8ab-c4d08f90e17b": {
-      "count": "16",
-      "date": "2026-12-11T00:00:00+00:00",
-      "end": "19:45",
-      "full_name": "Thursday 12/10 - Volleyball (6v6) - La Salle Academy Lower East Side 7PM",
-      "max": "16",
-      "start": "19:00",
-      "type": "Thursday - Volleyball - Lower East Side",
-      "venue": "La Salle Academy",
-      "venue_slug": "la-salle-academy"
-    },
     "4078563e-831e-4a22-9ab1-6dd1b70e2f65": {
       "count": "0",
       "date": "2026-12-20T17:00:00+00:00",
@@ -85,7 +74,7 @@
       "max": "16",
       "start": "13:00",
       "type": "Saturday - Volleyball - Lower East Side",
-      "venue": "La Salle Academy Lower East Side 1PM",
+      "venue": "La Salle Academy",
       "venue_slug": "la-salle-academy"
     },
     "684b1f66-ae2a-4942-80a5-96ae9461afaf": {
