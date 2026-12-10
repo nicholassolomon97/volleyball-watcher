@@ -33,6 +33,17 @@
       "venue": "La Salle Academy",
       "venue_slug": "la-salle-academy"
     },
+    "4078563e-831e-4a22-9ab1-6dd1b70e2f65": {
+      "count": "0",
+      "date": "2026-12-20T17:00:00+00:00",
+      "end": "12:45",
+      "full_name": "Sunday 12/20 - Volleyball (6v6) - The Door West Village 12PM",
+      "max": "16",
+      "start": "12:00",
+      "type": "Sunday - Volleyball - West Village",
+      "venue": "The Door West Village 12PM",
+      "venue_slug": "the-door"
+    },
     "43e5cf20-4e66-45dd-8f70-0c9a3a1a487e": {
       "count": "8",
       "date": "2026-12-11T01:30:00+00:00",
@@ -88,6 +99,39 @@
       "venue": "John Jay High School Prospect Park 5PM",
       "venue_slug": "john-jay-high-school"
     },
+    "76450b07-1ee8-45ef-9d29-29db4b0ab45b": {
+      "count": "2",
+      "date": "2026-12-20T16:00:00+00:00",
+      "end": "12:00",
+      "full_name": "Sunday 12/20 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 11AM",
+      "max": "16",
+      "start": "11:00",
+      "type": "Sunday - Volleyball - Murray Hill & Gramercy",
+      "venue": "Baruch College",
+      "venue_slug": "baruch-college"
+    },
+    "7998a16b-d6b6-4f01-bf17-dd36e63e4f54": {
+      "count": "0",
+      "date": "2026-12-20T22:00:00+00:00",
+      "end": "18:00",
+      "full_name": "Sunday 12/20 - Volleyball (4v4) - John Jay High School Prospect Park 5PM",
+      "max": "12",
+      "start": "17:00",
+      "type": "Sunday - Volleyball - Prospect Park",
+      "venue": "John Jay High School Prospect Park 5PM",
+      "venue_slug": "john-jay-high-school"
+    },
+    "8811cc6b-2b08-4e54-b8b1-d7fca0b794da": {
+      "count": "0",
+      "date": "2026-12-20T17:00:00+00:00",
+      "end": "13:30",
+      "full_name": "Sunday 12/20 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 12PM",
+      "max": "16",
+      "start": "12:00",
+      "type": "Sunday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center",
+      "venue_slug": "st-patricks-youth-center"
+    },
     "8ec7d910-c1b2-4178-a0c7-b6f9f16f0517": {
       "count": "4",
       "date": "2026-12-19T17:00:00+00:00",
@@ -122,7 +166,7 @@
       "venue_slug": "la-salle-academy"
     },
     "f25a666f-0cdd-4695-a0bf-f126cf52333d": {
-      "count": "8",
+      "count": "9",
       "date": "2026-12-11T00:00:00+00:00",
       "end": "20:30",
       "full_name": "Thursday 12/10 - Volleyball (4v4) - John Jay High School Prospect Park 7PM",
@@ -144,8 +188,8 @@
     "292fd440-36ab-4c67-ae62-482805931ec0": "2026-12-10",
     "2fff64d4-507d-410c-a8ab-c4d08f90e17b": "2026-12-10",
     "36ab058d-ae32-4b67-beed-2980fbcc0653": "2026-12-17",
-    "3c9667e4-83c0-44ba-95c1-fa7e4ca48560": "2026-12-09",
     "3f716190-3c53-4962-a2aa-ea1114437765": "2026-12-10",
+    "4078563e-831e-4a22-9ab1-6dd1b70e2f65": "2026-12-20",
     "43e5cf20-4e66-45dd-8f70-0c9a3a1a487e": "2026-12-10",
     "478523cf-b26d-4f79-96c0-11e9ae8cd10e": "2026-12-19",
     "49dcb7bc-88ed-4945-8f1e-db7dc6919137": "2026-12-15",
@@ -155,20 +199,20 @@
     "58b35f24-f9ba-4799-b9eb-f6fdab90df1d": "2026-12-13",
     "5ca4edb7-7d29-49e3-aa59-288977fd9ea7": "2026-12-12",
     "5d3775e7-3ae5-444d-967a-800eecc87c8e": "2026-12-17",
-    "6247efb5-0306-40ca-bf60-4e0565b0961b": "2026-12-09",
     "684b1f66-ae2a-4942-80a5-96ae9461afaf": "2026-12-13",
     "7121f9e5-4388-445b-a5fe-b1d4f87c630b": "2026-12-16",
     "7201be92-8626-4f90-900a-5aa433df12b6": "2026-12-14",
     "754d2eb8-5a13-4f73-8426-f5248e0001b5": "2026-12-13",
+    "76450b07-1ee8-45ef-9d29-29db4b0ab45b": "2026-12-20",
     "775b219e-4cbf-4a39-a5c4-d8ca2b865708": "2026-12-16",
-    "831a785a-5923-47a2-9de8-6640a6924f31": "2026-12-09",
+    "7998a16b-d6b6-4f01-bf17-dd36e63e4f54": "2026-12-20",
+    "8811cc6b-2b08-4e54-b8b1-d7fca0b794da": "2026-12-20",
     "8ca65335-21d4-4229-af1a-a987bc667c5b": "2026-12-10",
     "8ec7d910-c1b2-4178-a0c7-b6f9f16f0517": "2026-12-19",
     "a1d2ef14-e458-4707-b6c2-e14ef08a9928": "2026-12-14",
     "a64e06c9-d5ca-43e9-8898-41e05a7bdb0c": "2026-12-16",
     "b7ce05ee-f4c8-4771-bc4b-1544eb5c5c4c": "2026-12-17",
     "bd6e7794-9d8b-4fe4-85a9-e16196f86979": "2026-12-10",
-    "be0c6479-8722-42ac-aee6-b67c7a19d0d6": "2026-12-09",
     "c0631c83-3efa-4c2f-9932-e14215b9906e": "2026-12-10",
     "c0f0c817-e570-4a0e-a3c3-cb60af4a61b7": "2026-12-15",
     "c6c52bcd-a9fb-4a0f-b0f7-d292a75ee3c7": "2026-12-15",
@@ -178,8 +222,6 @@
     "daf65f7f-2516-4334-90eb-7a5345632298": "2026-12-12",
     "e352d045-5300-4168-aba4-f8103d326690": "2026-12-15",
     "f25a666f-0cdd-4695-a0bf-f126cf52333d": "2026-12-10",
-    "f3852906-a777-49fa-a177-003a36d88d54": "2026-12-16",
-    "f46834c3-9e40-46f1-9ef0-db8d227b7a2e": "2026-12-09",
-    "fb7ce9f9-6271-4e27-baba-67ebe5a3388d": "2026-12-09"
+    "f3852906-a777-49fa-a177-003a36d88d54": "2026-12-16"
   }
 }
