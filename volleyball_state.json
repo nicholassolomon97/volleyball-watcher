@@ -89,7 +89,7 @@
       "venue_slug": "la-salle-academy"
     },
     "684b1f66-ae2a-4942-80a5-96ae9461afaf": {
-      "count": "2",
+      "count": "1",
       "date": "2026-12-13T22:00:00+00:00",
       "end": "18:00",
       "full_name": "Sunday 12/13 - Volleyball (4v4) - John Jay High School Prospect Park 5PM",
@@ -111,7 +111,7 @@
       "venue_slug": "baruch-college"
     },
     "76450b07-1ee8-45ef-9d29-29db4b0ab45b": {
-      "count": "14",
+      "count": "15",
       "date": "2026-12-20T16:00:00+00:00",
       "end": "12:00",
       "full_name": "Sunday 12/20 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 11AM",
@@ -153,6 +153,17 @@
       "type": "Saturday - Volleyball - West Village",
       "venue": "The Door West Village 12PM",
       "venue_slug": "the-door"
+    },
+    "a1d2ef14-e458-4707-b6c2-e14ef08a9928": {
+      "count": "15",
+      "date": "2026-12-14T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Monday 12/14 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
+      "max": "16",
+      "start": "18:00",
+      "type": "Monday - Volleyball - Williamsburg",
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
     },
     "a64e06c9-d5ca-43e9-8898-41e05a7bdb0c": {
       "count": "30",
