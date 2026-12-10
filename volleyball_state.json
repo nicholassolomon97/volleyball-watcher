@@ -132,6 +132,17 @@
       "venue": "The Door West Village 12PM",
       "venue_slug": "the-door"
     },
+    "a1d2ef14-e458-4707-b6c2-e14ef08a9928": {
+      "count": "15",
+      "date": "2026-12-14T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Monday 12/14 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
+      "max": "16",
+      "start": "18:00",
+      "type": "Monday - Volleyball - Williamsburg",
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
+    },
     "dac172c8-a4d0-4d9d-8374-dc45d7a59aa7": {
       "count": "4",
       "date": "2026-12-19T18:00:00+00:00",
