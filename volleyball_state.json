@@ -11,17 +11,6 @@
       "venue": "The Door",
       "venue_slug": "the-door"
     },
-    "1d69e883-361e-4e44-9c88-aeccf383f88b": {
-      "count": "15",
-      "date": "2026-12-17T00:30:00+00:00",
-      "end": "20:45",
-      "full_name": "Wednesday 12/16 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 7:30PM",
-      "max": "16",
-      "start": "19:30",
-      "type": "Wednesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
-      "venue_slug": "st-patricks-youth-center"
-    },
     "4078563e-831e-4a22-9ab1-6dd1b70e2f65": {
       "count": "0",
       "date": "2026-12-20T17:00:00+00:00",
@@ -96,7 +85,7 @@
       "max": "16",
       "start": "12:00",
       "type": "Sunday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center Lower East Side 12PM",
+      "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
     },
     "8ec7d910-c1b2-4178-a0c7-b6f9f16f0517": {
