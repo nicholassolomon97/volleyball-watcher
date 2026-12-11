@@ -11,6 +11,17 @@
       "venue": "The Door",
       "venue_slug": "the-door"
     },
+    "1ad12b75-2290-498b-a564-edeb2cb945ab": {
+      "count": "31",
+      "date": "2026-12-18T01:30:00+00:00",
+      "end": "22:00",
+      "full_name": "Thursday 12/17 - Volleyball (6v6) - Chelsea Piers Chelsea 8:30PM",
+      "max": "32",
+      "start": "20:30",
+      "type": "Thursday - Volleyball - Chelsea",
+      "venue": "Chelsea Piers",
+      "venue_slug": "chelsea-piers-1"
+    },
     "4078563e-831e-4a22-9ab1-6dd1b70e2f65": {
       "count": "0",
       "date": "2026-12-20T17:00:00+00:00",
