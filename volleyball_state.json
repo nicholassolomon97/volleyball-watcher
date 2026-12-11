@@ -41,8 +41,8 @@
       "max": "18",
       "start": "13:00",
       "type": "Saturday - Volleyball - Jersey City",
-      "venue": "Kotofit - 88 Bishop",
-      "venue_slug": "kotofit-88-bishop"
+      "venue": "88 Bishop Jersey City 1PM",
+      "venue_slug": null
     },
     "557c2a56-b3c5-4a0a-9387-ebd4a8e6a336": {
       "count": "6",
@@ -120,6 +120,17 @@
       "type": "Saturday - Volleyball - Lower East Side",
       "venue": "La Salle Academy Lower East Side 1PM",
       "venue_slug": "la-salle-academy"
+    },
+    "daf65f7f-2516-4334-90eb-7a5345632298": {
+      "count": "17",
+      "date": "2026-12-12T18:00:00+00:00",
+      "end": "15:00",
+      "full_name": "Saturday 12/12 - Volleyball (6v6) - Kotofit - 88 Bishop Jersey City 1PM",
+      "max": "18",
+      "start": "13:00",
+      "type": "Saturday - Volleyball - Jersey City",
+      "venue": "Kotofit - 88 Bishop",
+      "venue_slug": "kotofit-88-bishop"
     },
     "feedb3c8-4fdb-4df3-b9ce-41cc63b3913f": {
       "count": "4",
