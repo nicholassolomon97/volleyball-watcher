@@ -1,5 +1,38 @@
 {
   "current": {
+    "086c8160-3a95-4c70-bb00-efb6d152f483": {
+      "count": "15",
+      "date": "2026-12-17T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Thursday 12/17 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
+      "max": "16",
+      "start": "18:00",
+      "type": "Thursday - Volleyball - Williamsburg",
+      "venue": "100 Dobbin St Williamsburg 6PM",
+      "venue_slug": null
+    },
+    "09064133-4d35-4993-95a1-6e8c0090cf00": {
+      "count": "17",
+      "date": "2026-12-13T20:00:00+00:00",
+      "end": "17:00",
+      "full_name": "Sunday 12/13 - Volleyball (6v6) - Boys and Girls Club Jersey City Jersey City 3PM",
+      "max": "18",
+      "start": "15:00",
+      "type": "Sunday - Volleyball - Jersey City",
+      "venue": "Boys and Girls Club Jersey City",
+      "venue_slug": "boys-and-girls-club-jersey-city"
+    },
+    "3bd6464f-6810-4519-9b91-f588eb53632f": {
+      "count": "2",
+      "date": "2026-12-22T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Tuesday 12/22 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
+      "max": "16",
+      "start": "18:00",
+      "type": "Tuesday - Volleyball - Williamsburg",
+      "venue": "100 Dobbin St Williamsburg 6PM",
+      "venue_slug": null
+    },
     "3c761f48-7c85-4abb-afe2-28d49b2cafad": {
       "count": "13",
       "date": "2026-12-21T23:00:00+00:00",
@@ -8,8 +41,8 @@
       "max": "16",
       "start": "18:00",
       "type": "Monday - Volleyball - Williamsburg",
-      "venue": "The Post BK - 100 Dobbin St",
-      "venue_slug": "the-post-bk-100-dobbin-st"
+      "venue": "100 Dobbin St Williamsburg 6PM",
+      "venue_slug": null
     },
     "4078563e-831e-4a22-9ab1-6dd1b70e2f65": {
       "count": "2",
@@ -66,6 +99,28 @@
       "venue": "John Jay High School Prospect Park 5PM",
       "venue_slug": "john-jay-high-school"
     },
+    "79a1618b-9123-4352-b5a4-da532fce7746": {
+      "count": "0",
+      "date": "2026-12-22T23:30:00+00:00",
+      "end": "19:15",
+      "full_name": "Tuesday 12/22 - Volleyball (6v6) - Xavier High School Union Square 6:30PM",
+      "max": "16",
+      "start": "18:30",
+      "type": "Tuesday - Volleyball - Union Square",
+      "venue": "Xavier High School",
+      "venue_slug": "xavier-high-school"
+    },
+    "7b0d79be-c049-4bf0-b6eb-c46aba4231b4": {
+      "count": "0",
+      "date": "2026-12-23T02:00:00+00:00",
+      "end": "23:00",
+      "full_name": "Tuesday 12/22 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 9PM",
+      "max": "16",
+      "start": "21:00",
+      "type": "Tuesday - Volleyball - Williamsburg",
+      "venue": "100 Dobbin St Williamsburg 9PM",
+      "venue_slug": null
+    },
     "8ec7d910-c1b2-4178-a0c7-b6f9f16f0517": {
       "count": "12",
       "date": "2026-12-19T17:00:00+00:00",
@@ -76,6 +131,50 @@
       "type": "Saturday - Volleyball - West Village",
       "venue": "The Door",
       "venue_slug": "the-door"
+    },
+    "a1d2ef14-e458-4707-b6c2-e14ef08a9928": {
+      "count": "15",
+      "date": "2026-12-14T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Monday 12/14 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
+      "max": "16",
+      "start": "18:00",
+      "type": "Monday - Volleyball - Williamsburg",
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
+    },
+    "ba980253-dd77-4c0a-b394-73c70b63e3d3": {
+      "count": "0",
+      "date": "2026-12-22T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Tuesday 12/22 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 6PM",
+      "max": "32",
+      "start": "18:00",
+      "type": "Tuesday - Volleyball - Murray Hill & Gramercy",
+      "venue": "Baruch College",
+      "venue_slug": "baruch-college"
+    },
+    "bcb324ec-427f-4e60-94eb-1dbbdfbbbc2f": {
+      "count": "1",
+      "date": "2026-12-23T00:00:00+00:00",
+      "end": "21:00",
+      "full_name": "Tuesday 12/22 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 7PM",
+      "max": "16",
+      "start": "19:00",
+      "type": "Tuesday - Volleyball - Williamsburg",
+      "venue": "100 Dobbin St Williamsburg 7PM",
+      "venue_slug": null
+    },
+    "c7807e48-81f4-4bc9-9480-4176ce52e29e": {
+      "count": "0",
+      "date": "2026-12-22T23:15:00+00:00",
+      "end": "19:30",
+      "full_name": "Tuesday 12/22 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
+      "max": "32",
+      "start": "18:15",
+      "type": "Tuesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center",
+      "venue_slug": "st-patricks-youth-center"
     },
     "dac172c8-a4d0-4d9d-8374-dc45d7a59aa7": {
       "count": "6",
@@ -120,6 +219,7 @@
     "1ad12b75-2290-498b-a564-edeb2cb945ab": "2026-12-17",
     "1d69e883-361e-4e44-9c88-aeccf383f88b": "2026-12-16",
     "36ab058d-ae32-4b67-beed-2980fbcc0653": "2026-12-17",
+    "3bd6464f-6810-4519-9b91-f588eb53632f": "2026-12-22",
     "3c761f48-7c85-4abb-afe2-28d49b2cafad": "2026-12-21",
     "4078563e-831e-4a22-9ab1-6dd1b70e2f65": "2026-12-20",
     "478523cf-b26d-4f79-96c0-11e9ae8cd10e": "2026-12-19",
@@ -136,14 +236,19 @@
     "76450b07-1ee8-45ef-9d29-29db4b0ab45b": "2026-12-20",
     "775b219e-4cbf-4a39-a5c4-d8ca2b865708": "2026-12-16",
     "7998a16b-d6b6-4f01-bf17-dd36e63e4f54": "2026-12-20",
+    "79a1618b-9123-4352-b5a4-da532fce7746": "2026-12-22",
+    "7b0d79be-c049-4bf0-b6eb-c46aba4231b4": "2026-12-22",
     "8811cc6b-2b08-4e54-b8b1-d7fca0b794da": "2026-12-20",
     "8dd5d167-1145-4a55-a790-ebcb986c7129": "2026-12-20",
     "8ec7d910-c1b2-4178-a0c7-b6f9f16f0517": "2026-12-19",
     "a1d2ef14-e458-4707-b6c2-e14ef08a9928": "2026-12-14",
     "a64e06c9-d5ca-43e9-8898-41e05a7bdb0c": "2026-12-16",
     "b7ce05ee-f4c8-4771-bc4b-1544eb5c5c4c": "2026-12-17",
+    "ba980253-dd77-4c0a-b394-73c70b63e3d3": "2026-12-22",
+    "bcb324ec-427f-4e60-94eb-1dbbdfbbbc2f": "2026-12-22",
     "c0f0c817-e570-4a0e-a3c3-cb60af4a61b7": "2026-12-15",
     "c6c52bcd-a9fb-4a0f-b0f7-d292a75ee3c7": "2026-12-15",
+    "c7807e48-81f4-4bc9-9480-4176ce52e29e": "2026-12-22",
     "c7843269-dc06-4860-90e8-475a6cdd71a4": "2026-12-17",
     "d56522cf-6b1c-4d16-9041-9bfae8cdc160": "2026-12-16",
     "dac172c8-a4d0-4d9d-8374-dc45d7a59aa7": "2026-12-19",
