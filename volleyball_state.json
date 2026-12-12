@@ -12,7 +12,7 @@
       "venue_slug": null
     },
     "3bd6464f-6810-4519-9b91-f588eb53632f": {
-      "count": "3",
+      "count": "5",
       "date": "2026-12-22T23:00:00+00:00",
       "end": "19:00",
       "full_name": "Tuesday 12/22 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
@@ -88,6 +88,17 @@
       "venue": "John Jay High School",
       "venue_slug": "john-jay-high-school"
     },
+    "76450b07-1ee8-45ef-9d29-29db4b0ab45b": {
+      "count": "15",
+      "date": "2026-12-20T16:00:00+00:00",
+      "end": "12:00",
+      "full_name": "Sunday 12/20 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 11AM",
+      "max": "16",
+      "start": "11:00",
+      "type": "Sunday - Volleyball - Murray Hill & Gramercy",
+      "venue": "Baruch College",
+      "venue_slug": "baruch-college"
+    },
     "7998a16b-d6b6-4f01-bf17-dd36e63e4f54": {
       "count": "3",
       "date": "2026-12-20T22:00:00+00:00",
@@ -111,7 +122,7 @@
       "venue_slug": "xavier-high-school"
     },
     "7b0d79be-c049-4bf0-b6eb-c46aba4231b4": {
-      "count": "4",
+      "count": "6",
       "date": "2026-12-23T02:00:00+00:00",
       "end": "23:00",
       "full_name": "Tuesday 12/22 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 9PM",
@@ -151,11 +162,11 @@
       "max": "32",
       "start": "18:00",
       "type": "Tuesday - Volleyball - Murray Hill & Gramercy",
-      "venue": "Baruch College",
+      "venue": "Baruch College Murray Hill & Gramercy 6PM",
       "venue_slug": "baruch-college"
     },
     "bcb324ec-427f-4e60-94eb-1dbbdfbbbc2f": {
-      "count": "7",
+      "count": "8",
       "date": "2026-12-23T00:00:00+00:00",
       "end": "21:00",
       "full_name": "Tuesday 12/22 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 7PM",
