@@ -1,16 +1,5 @@
 {
   "current": {
-    "11cfeaae-acd6-41f4-b84a-01caf2e969ad": {
-      "count": "15",
-      "date": "2026-12-13T17:00:00+00:00",
-      "end": "12:45",
-      "full_name": "Sunday 12/13 - Volleyball (6v6) - The Door West Village 12PM",
-      "max": "16",
-      "start": "12:00",
-      "type": "Sunday - Volleyball - West Village",
-      "venue": "The Door",
-      "venue_slug": "the-door"
-    },
     "3c761f48-7c85-4abb-afe2-28d49b2cafad": {
       "count": "13",
       "date": "2026-12-21T23:00:00+00:00",
@@ -85,7 +74,7 @@
       "max": "16",
       "start": "12:00",
       "type": "Saturday - Volleyball - West Village",
-      "venue": "The Door West Village 12PM",
+      "venue": "The Door",
       "venue_slug": "the-door"
     },
     "dac172c8-a4d0-4d9d-8374-dc45d7a59aa7": {
