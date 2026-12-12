@@ -66,6 +66,17 @@
       "venue": "La Salle Academy",
       "venue_slug": "la-salle-academy"
     },
+    "5ca4edb7-7d29-49e3-aa59-288977fd9ea7": {
+      "count": "21",
+      "date": "2026-12-12T17:00:00+00:00",
+      "end": "14:00",
+      "full_name": "Saturday 12/12 - Volleyball (6v6) - The Door West Village 12PM",
+      "max": "22",
+      "start": "12:00",
+      "type": "Saturday - Volleyball - West Village",
+      "venue": "The Door",
+      "venue_slug": "the-door"
+    },
     "684b1f66-ae2a-4942-80a5-96ae9461afaf": {
       "count": "3",
       "date": "2026-12-13T22:00:00+00:00",
@@ -107,7 +118,7 @@
       "max": "16",
       "start": "12:00",
       "type": "Saturday - Volleyball - West Village",
-      "venue": "The Door",
+      "venue": "The Door West Village 12PM",
       "venue_slug": "the-door"
     },
     "ba980253-dd77-4c0a-b394-73c70b63e3d3": {
@@ -166,7 +177,7 @@
       "venue_slug": "kotofit-88-bishop"
     },
     "feedb3c8-4fdb-4df3-b9ce-41cc63b3913f": {
-      "count": "9",
+      "count": "10",
       "date": "2026-12-22T00:15:00+00:00",
       "end": "20:00",
       "full_name": "Monday 12/21 - Volleyball (6v6) - Art and Design Midtown East 7:15PM",
