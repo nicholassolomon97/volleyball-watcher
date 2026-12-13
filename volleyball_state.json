@@ -12,7 +12,7 @@
       "venue_slug": "boys-and-girls-club-jersey-city"
     },
     "11cfeaae-acd6-41f4-b84a-01caf2e969ad": {
-      "count": "15",
+      "count": "14",
       "date": "2026-12-13T17:00:00+00:00",
       "end": "12:45",
       "full_name": "Sunday 12/13 - Volleyball (6v6) - The Door West Village 12PM",
@@ -54,17 +54,6 @@
       "type": "Thursday - Volleyball - Lower East Side",
       "venue": "La Salle Academy",
       "venue_slug": "la-salle-academy"
-    },
-    "58b35f24-f9ba-4799-b9eb-f6fdab90df1d": {
-      "count": "15",
-      "date": "2026-12-13T17:00:00+00:00",
-      "end": "13:30",
-      "full_name": "Sunday 12/13 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 12PM",
-      "max": "16",
-      "start": "12:00",
-      "type": "Sunday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
-      "venue_slug": "st-patricks-youth-center"
     },
     "5e696031-af83-4cf2-97ab-a851232f1f0e": {
       "count": "7",
@@ -140,7 +129,7 @@
       "max": "32",
       "start": "18:15",
       "type": "Tuesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
     },
     "dac172c8-a4d0-4d9d-8374-dc45d7a59aa7": {
