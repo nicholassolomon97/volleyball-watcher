@@ -30,17 +30,6 @@
       "max": "16",
       "start": "18:00",
       "type": "Tuesday - Volleyball - Williamsburg",
-      "venue": "100 Dobbin St Williamsburg 6PM",
-      "venue_slug": null
-    },
-    "3c761f48-7c85-4abb-afe2-28d49b2cafad": {
-      "count": "15",
-      "date": "2026-12-21T23:00:00+00:00",
-      "end": "19:00",
-      "full_name": "Monday 12/21 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
-      "max": "16",
-      "start": "18:00",
-      "type": "Monday - Volleyball - Williamsburg",
       "venue": "The Post BK - 100 Dobbin St",
       "venue_slug": "the-post-bk-100-dobbin-st"
     },
