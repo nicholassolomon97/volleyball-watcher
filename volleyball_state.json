@@ -8,8 +8,8 @@
       "max": "16",
       "start": "18:00",
       "type": "Tuesday - Volleyball - Williamsburg",
-      "venue": "The Post BK - 100 Dobbin St",
-      "venue_slug": "the-post-bk-100-dobbin-st"
+      "venue": "100 Dobbin St Williamsburg 6PM",
+      "venue_slug": null
     },
     "4078563e-831e-4a22-9ab1-6dd1b70e2f65": {
       "count": "2",
@@ -120,6 +120,17 @@
       "type": "Saturday - Volleyball - Lower East Side",
       "venue": "La Salle Academy Lower East Side 1PM",
       "venue_slug": "la-salle-academy"
+    },
+    "e352d045-5300-4168-aba4-f8103d326690": {
+      "count": "15",
+      "date": "2026-12-16T00:00:00+00:00",
+      "end": "21:00",
+      "full_name": "Tuesday 12/15 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 7PM",
+      "max": "16",
+      "start": "19:00",
+      "type": "Tuesday - Volleyball - Williamsburg",
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
     },
     "e8d32f4c-7e65-4ccb-8a73-b596e60f1ff8": {
       "count": "19",
