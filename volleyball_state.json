@@ -19,8 +19,8 @@
       "max": "16",
       "start": "18:00",
       "type": "Tuesday - Volleyball - Williamsburg",
-      "venue": "100 Dobbin St Williamsburg 6PM",
-      "venue_slug": null
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
     },
     "4078563e-831e-4a22-9ab1-6dd1b70e2f65": {
       "count": "2",
@@ -76,17 +76,6 @@
       "type": "Tuesday - Volleyball - Union Square",
       "venue": "Xavier High School",
       "venue_slug": "xavier-high-school"
-    },
-    "a1d2ef14-e458-4707-b6c2-e14ef08a9928": {
-      "count": "15",
-      "date": "2026-12-14T23:00:00+00:00",
-      "end": "19:00",
-      "full_name": "Monday 12/14 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
-      "max": "16",
-      "start": "18:00",
-      "type": "Monday - Volleyball - Williamsburg",
-      "venue": "The Post BK - 100 Dobbin St",
-      "venue_slug": "the-post-bk-100-dobbin-st"
     },
     "a64e06c9-d5ca-43e9-8898-41e05a7bdb0c": {
       "count": "31",
