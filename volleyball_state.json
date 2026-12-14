@@ -22,6 +22,17 @@
       "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
     },
+    "213c3d7e-a48e-489b-b239-7c3f362049d8": {
+      "count": "0",
+      "date": "2026-12-19T16:00:00+00:00",
+      "end": "13:00",
+      "full_name": "Saturday 12/19 - Volleyball (6v6) - Kotofit - 88 Bishop Jersey City 11AM",
+      "max": "18",
+      "start": "11:00",
+      "type": "Saturday - Volleyball - Jersey City",
+      "venue": "Kotofit - 88 Bishop",
+      "venue_slug": "kotofit-88-bishop"
+    },
     "4078563e-831e-4a22-9ab1-6dd1b70e2f65": {
       "count": "3",
       "date": "2026-12-20T17:00:00+00:00",
@@ -139,6 +150,7 @@
     "1305541f-b44b-4320-a6bd-76a305ca0b0e": "2026-12-14",
     "1ad12b75-2290-498b-a564-edeb2cb945ab": "2026-12-17",
     "1d69e883-361e-4e44-9c88-aeccf383f88b": "2026-12-16",
+    "213c3d7e-a48e-489b-b239-7c3f362049d8": "2026-12-19",
     "36ab058d-ae32-4b67-beed-2980fbcc0653": "2026-12-17",
     "3bd6464f-6810-4519-9b91-f588eb53632f": "2026-12-22",
     "3c761f48-7c85-4abb-afe2-28d49b2cafad": "2026-12-21",
