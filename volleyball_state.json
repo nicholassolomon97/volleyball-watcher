@@ -11,6 +11,17 @@
       "venue": "Art and Design",
       "venue_slug": "art-and-design"
     },
+    "1305541f-b44b-4320-a6bd-76a305ca0b0e": {
+      "count": "15",
+      "date": "2026-12-15T01:00:00+00:00",
+      "end": "21:00",
+      "full_name": "Monday 12/14 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 8PM",
+      "max": "16",
+      "start": "20:00",
+      "type": "Monday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center",
+      "venue_slug": "st-patricks-youth-center"
+    },
     "3bd6464f-6810-4519-9b91-f588eb53632f": {
       "count": "14",
       "date": "2026-12-22T23:00:00+00:00",
@@ -54,6 +65,17 @@
       "type": "Wednesday - Volleyball - Murray Hill & Gramercy",
       "venue": "Baruch College Murray Hill & Gramercy",
       "venue_slug": "baruch-college"
+    },
+    "7201be92-8626-4f90-900a-5aa433df12b6": {
+      "count": "15",
+      "date": "2026-12-15T02:00:00+00:00",
+      "end": "22:15",
+      "full_name": "Monday 12/14 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 9PM",
+      "max": "16",
+      "start": "21:00",
+      "type": "Monday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side 9PM",
+      "venue_slug": "st-patricks-youth-center"
     },
     "7998a16b-d6b6-4f01-bf17-dd36e63e4f54": {
       "count": "3",
@@ -107,7 +129,7 @@
       "max": "32",
       "start": "18:15",
       "type": "Tuesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
+      "venue": "St. Patrick's Youth Center Lower East Side",
       "venue_slug": "st-patricks-youth-center"
     },
     "dac172c8-a4d0-4d9d-8374-dc45d7a59aa7": {
