@@ -45,7 +45,7 @@
       "venue_slug": "la-salle-academy"
     },
     "5e696031-af83-4cf2-97ab-a851232f1f0e": {
-      "count": "11",
+      "count": "10",
       "date": "2026-12-23T23:15:00+00:00",
       "end": "19:45",
       "full_name": "Wednesday 12/23 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 6:15PM",
@@ -76,6 +76,17 @@
       "type": "Tuesday - Volleyball - Union Square",
       "venue": "Xavier High School",
       "venue_slug": "xavier-high-school"
+    },
+    "8811cc6b-2b08-4e54-b8b1-d7fca0b794da": {
+      "count": "15",
+      "date": "2026-12-20T17:00:00+00:00",
+      "end": "13:30",
+      "full_name": "Sunday 12/20 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 12PM",
+      "max": "16",
+      "start": "12:00",
+      "type": "Sunday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center",
+      "venue_slug": "st-patricks-youth-center"
     },
     "9f448681-f915-4b9e-a712-65d8e415578a": {
       "count": "31",
@@ -118,7 +129,7 @@
       "max": "32",
       "start": "18:15",
       "type": "Tuesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
+      "venue": "St. Patrick's Youth Center Lower East Side",
       "venue_slug": "st-patricks-youth-center"
     },
     "dac172c8-a4d0-4d9d-8374-dc45d7a59aa7": {
