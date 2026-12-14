@@ -1,5 +1,16 @@
 {
   "current": {
+    "0ba08092-8f1b-4af3-aea0-a8ec3e84bdcb": {
+      "count": "15",
+      "date": "2026-12-15T00:15:00+00:00",
+      "end": "20:00",
+      "full_name": "Monday 12/14 - Volleyball (6v6) - Art and Design Midtown East 7:15PM",
+      "max": "16",
+      "start": "19:15",
+      "type": "Monday - Volleyball - Midtown East",
+      "venue": "Art and Design",
+      "venue_slug": "art-and-design"
+    },
     "3bd6464f-6810-4519-9b91-f588eb53632f": {
       "count": "12",
       "date": "2026-12-22T23:00:00+00:00",
@@ -8,8 +19,8 @@
       "max": "16",
       "start": "18:00",
       "type": "Tuesday - Volleyball - Williamsburg",
-      "venue": "The Post BK - 100 Dobbin St",
-      "venue_slug": "the-post-bk-100-dobbin-st"
+      "venue": "100 Dobbin St Williamsburg 6PM",
+      "venue_slug": null
     },
     "4078563e-831e-4a22-9ab1-6dd1b70e2f65": {
       "count": "2",
@@ -66,6 +77,17 @@
       "venue": "Xavier High School",
       "venue_slug": "xavier-high-school"
     },
+    "a1d2ef14-e458-4707-b6c2-e14ef08a9928": {
+      "count": "15",
+      "date": "2026-12-14T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Monday 12/14 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
+      "max": "16",
+      "start": "18:00",
+      "type": "Monday - Volleyball - Williamsburg",
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
+    },
     "b7ce05ee-f4c8-4771-bc4b-1544eb5c5c4c": {
       "count": "31",
       "date": "2026-12-18T00:00:00+00:00",
@@ -118,7 +140,7 @@
       "max": "16",
       "start": "19:15",
       "type": "Monday - Volleyball - Midtown East",
-      "venue": "Art and Design",
+      "venue": "Art and Design Midtown East",
       "venue_slug": "art-and-design"
     }
   },
