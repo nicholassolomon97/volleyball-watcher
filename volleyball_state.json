@@ -44,17 +44,6 @@
       "venue": "Baruch College Murray Hill & Gramercy",
       "venue_slug": "baruch-college"
     },
-    "7201be92-8626-4f90-900a-5aa433df12b6": {
-      "count": "15",
-      "date": "2026-12-15T02:00:00+00:00",
-      "end": "22:15",
-      "full_name": "Monday 12/14 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 9PM",
-      "max": "16",
-      "start": "21:00",
-      "type": "Monday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
-      "venue_slug": "st-patricks-youth-center"
-    },
     "7998a16b-d6b6-4f01-bf17-dd36e63e4f54": {
       "count": "3",
       "date": "2026-12-20T22:00:00+00:00",
@@ -99,6 +88,17 @@
       "venue": "The Post BK - 100 Dobbin St",
       "venue_slug": "the-post-bk-100-dobbin-st"
     },
+    "a64e06c9-d5ca-43e9-8898-41e05a7bdb0c": {
+      "count": "31",
+      "date": "2026-12-17T00:15:00+00:00",
+      "end": "20:00",
+      "full_name": "Wednesday 12/16 - Volleyball (6v6) - Art and Design Midtown East 7:15PM",
+      "max": "32",
+      "start": "19:15",
+      "type": "Wednesday - Volleyball - Midtown East",
+      "venue": "Art and Design",
+      "venue_slug": "art-and-design"
+    },
     "ba980253-dd77-4c0a-b394-73c70b63e3d3": {
       "count": "15",
       "date": "2026-12-22T23:00:00+00:00",
@@ -118,7 +118,7 @@
       "max": "32",
       "start": "18:15",
       "type": "Tuesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
     },
     "c7807e48-81f4-4bc9-9480-4176ce52e29e": {
@@ -155,7 +155,7 @@
       "venue_slug": "la-salle-academy"
     },
     "e8d32f4c-7e65-4ccb-8a73-b596e60f1ff8": {
-      "count": "30",
+      "count": "31",
       "date": "2026-12-24T01:00:00+00:00",
       "end": "22:00",
       "full_name": "Wednesday 12/23 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 8PM",
@@ -173,7 +173,7 @@
       "max": "16",
       "start": "19:15",
       "type": "Monday - Volleyball - Midtown East",
-      "venue": "Art and Design",
+      "venue": "Art and Design Midtown East",
       "venue_slug": "art-and-design"
     }
   },
