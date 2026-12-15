@@ -33,17 +33,6 @@
       "venue": "The Door",
       "venue_slug": "the-door"
     },
-    "557c2a56-b3c5-4a0a-9387-ebd4a8e6a336": {
-      "count": "15",
-      "date": "2026-12-18T00:00:00+00:00",
-      "end": "19:45",
-      "full_name": "Thursday 12/17 - Volleyball (6v6) - La Salle Academy Lower East Side 7PM",
-      "max": "16",
-      "start": "19:00",
-      "type": "Thursday - Volleyball - Lower East Side",
-      "venue": "La Salle Academy",
-      "venue_slug": "la-salle-academy"
-    },
     "5e696031-af83-4cf2-97ab-a851232f1f0e": {
       "count": "14",
       "date": "2026-12-23T23:15:00+00:00",
@@ -118,7 +107,7 @@
       "max": "16",
       "start": "13:00",
       "type": "Saturday - Volleyball - Lower East Side",
-      "venue": "La Salle Academy Lower East Side 1PM",
+      "venue": "La Salle Academy",
       "venue_slug": "la-salle-academy"
     },
     "f3852906-a777-49fa-a177-003a36d88d54": {
