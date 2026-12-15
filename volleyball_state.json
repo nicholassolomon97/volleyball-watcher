@@ -55,6 +55,17 @@
       "venue": "Baruch College",
       "venue_slug": "baruch-college"
     },
+    "c6c52bcd-a9fb-4a0f-b0f7-d292a75ee3c7": {
+      "count": "15",
+      "date": "2026-12-15T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Tuesday 12/15 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
+      "max": "16",
+      "start": "18:00",
+      "type": "Tuesday - Volleyball - Williamsburg",
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
+    },
     "c7807e48-81f4-4bc9-9480-4176ce52e29e": {
       "count": "11",
       "date": "2026-12-22T23:15:00+00:00",
@@ -76,6 +87,17 @@
       "type": "Saturday - Volleyball - Lower East Side",
       "venue": "La Salle Academy",
       "venue_slug": "la-salle-academy"
+    },
+    "e352d045-5300-4168-aba4-f8103d326690": {
+      "count": "15",
+      "date": "2026-12-16T00:00:00+00:00",
+      "end": "21:00",
+      "full_name": "Tuesday 12/15 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 7PM",
+      "max": "16",
+      "start": "19:00",
+      "type": "Tuesday - Volleyball - Williamsburg",
+      "venue": "100 Dobbin St Williamsburg 7PM",
+      "venue_slug": null
     }
   },
   "seen": {
