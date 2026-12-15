@@ -1,5 +1,16 @@
 {
   "current": {
+    "11ff8ec2-74fb-46e0-97ac-6895a45b73cf": {
+      "count": "0",
+      "date": "2026-12-22T02:00:00+00:00",
+      "end": "22:00",
+      "full_name": "Monday 12/21 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 9PM",
+      "max": "16",
+      "start": "21:00",
+      "type": "Monday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side 9PM",
+      "venue_slug": "st-patricks-youth-center"
+    },
     "213c3d7e-a48e-489b-b239-7c3f362049d8": {
       "count": "8",
       "date": "2026-12-19T16:00:00+00:00",
@@ -74,7 +85,7 @@
       "max": "32",
       "start": "18:15",
       "type": "Tuesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
+      "venue": "St. Patrick's Youth Center Lower East Side",
       "venue_slug": "st-patricks-youth-center"
     },
     "dac172c8-a4d0-4d9d-8374-dc45d7a59aa7": {
@@ -87,10 +98,22 @@
       "type": "Saturday - Volleyball - Lower East Side",
       "venue": "La Salle Academy",
       "venue_slug": "la-salle-academy"
+    },
+    "fdbba225-0006-44e4-afc8-5ab5c0f96578": {
+      "count": "0",
+      "date": "2026-12-22T01:00:00+00:00",
+      "end": "21:00",
+      "full_name": "Monday 12/21 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 8PM",
+      "max": "16",
+      "start": "20:00",
+      "type": "Monday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center",
+      "venue_slug": "st-patricks-youth-center"
     }
   },
   "seen": {
     "086c8160-3a95-4c70-bb00-efb6d152f483": "2026-12-17",
+    "11ff8ec2-74fb-46e0-97ac-6895a45b73cf": "2026-12-21",
     "1ad12b75-2290-498b-a564-edeb2cb945ab": "2026-12-17",
     "1d69e883-361e-4e44-9c88-aeccf383f88b": "2026-12-16",
     "213c3d7e-a48e-489b-b239-7c3f362049d8": "2026-12-19",
@@ -126,6 +149,7 @@
     "e352d045-5300-4168-aba4-f8103d326690": "2026-12-15",
     "e8d32f4c-7e65-4ccb-8a73-b596e60f1ff8": "2026-12-23",
     "f3852906-a777-49fa-a177-003a36d88d54": "2026-12-16",
+    "fdbba225-0006-44e4-afc8-5ab5c0f96578": "2026-12-21",
     "feedb3c8-4fdb-4df3-b9ce-41cc63b3913f": "2026-12-21"
   }
 }
