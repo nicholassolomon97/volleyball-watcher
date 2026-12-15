@@ -66,6 +66,17 @@
       "venue": "Baruch College",
       "venue_slug": "baruch-college"
     },
+    "c0f0c817-e570-4a0e-a3c3-cb60af4a61b7": {
+      "count": "31",
+      "date": "2026-12-15T23:15:00+00:00",
+      "end": "19:30",
+      "full_name": "Tuesday 12/15 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
+      "max": "32",
+      "start": "18:15",
+      "type": "Tuesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center",
+      "venue_slug": "st-patricks-youth-center"
+    },
     "c7807e48-81f4-4bc9-9480-4176ce52e29e": {
       "count": "11",
       "date": "2026-12-22T23:15:00+00:00",
@@ -74,7 +85,7 @@
       "max": "32",
       "start": "18:15",
       "type": "Tuesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
+      "venue": "St. Patrick's Youth Center Lower East Side",
       "venue_slug": "st-patricks-youth-center"
     },
     "dac172c8-a4d0-4d9d-8374-dc45d7a59aa7": {
