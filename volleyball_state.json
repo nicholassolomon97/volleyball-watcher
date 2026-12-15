@@ -1,7 +1,7 @@
 {
   "current": {
     "213c3d7e-a48e-489b-b239-7c3f362049d8": {
-      "count": "7",
+      "count": "8",
       "date": "2026-12-19T16:00:00+00:00",
       "end": "13:00",
       "full_name": "Saturday 12/19 - Volleyball (6v6) - Kotofit - 88 Bishop Jersey City 11AM",
@@ -55,6 +55,17 @@
       "venue": "Xavier High School",
       "venue_slug": "xavier-high-school"
     },
+    "8811cc6b-2b08-4e54-b8b1-d7fca0b794da": {
+      "count": "15",
+      "date": "2026-12-20T17:00:00+00:00",
+      "end": "13:30",
+      "full_name": "Sunday 12/20 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 12PM",
+      "max": "16",
+      "start": "12:00",
+      "type": "Sunday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center",
+      "venue_slug": "st-patricks-youth-center"
+    },
     "8ec7d910-c1b2-4178-a0c7-b6f9f16f0517": {
       "count": "15",
       "date": "2026-12-19T17:00:00+00:00",
@@ -85,7 +96,7 @@
       "max": "32",
       "start": "18:15",
       "type": "Tuesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
+      "venue": "St. Patrick's Youth Center Lower East Side",
       "venue_slug": "st-patricks-youth-center"
     },
     "dac172c8-a4d0-4d9d-8374-dc45d7a59aa7": {
