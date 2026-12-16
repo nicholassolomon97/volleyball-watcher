@@ -67,7 +67,7 @@
       "venue_slug": "st-patricks-youth-center"
     },
     "9ded152a-b0c6-4f4a-8989-78e7093c58e5": {
-      "count": "27",
+      "count": "28",
       "date": "2026-12-17T23:15:00+00:00",
       "end": "19:45",
       "full_name": "Thursday 12/17 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 6:15PM",
@@ -109,17 +109,6 @@
       "type": "Wednesday - Volleyball - Lower East Side",
       "venue": "St. Patrick's Youth Center Lower East Side",
       "venue_slug": "st-patricks-youth-center"
-    },
-    "d56522cf-6b1c-4d16-9041-9bfae8cdc160": {
-      "count": "13",
-      "date": "2026-12-16T23:00:00+00:00",
-      "end": "19:00",
-      "full_name": "Wednesday 12/16 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
-      "max": "16",
-      "start": "18:00",
-      "type": "Wednesday - Volleyball - Williamsburg",
-      "venue": "The Post BK - 100 Dobbin St",
-      "venue_slug": "the-post-bk-100-dobbin-st"
     },
     "f3852906-a777-49fa-a177-003a36d88d54": {
       "count": "15",
