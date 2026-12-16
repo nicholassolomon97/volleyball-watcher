@@ -23,7 +23,7 @@
       "venue_slug": "chelsea-piers-1"
     },
     "1d69e883-361e-4e44-9c88-aeccf383f88b": {
-      "count": "14",
+      "count": "15",
       "date": "2026-12-17T00:30:00+00:00",
       "end": "20:45",
       "full_name": "Wednesday 12/16 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 7:30PM",
@@ -197,17 +197,6 @@
       "type": "Wednesday - Volleyball - Lower East Side",
       "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
-    },
-    "ff2836a8-c707-463d-81c4-7a75b45f6c32": {
-      "count": "15",
-      "date": "2026-12-23T02:15:00+00:00",
-      "end": "23:00",
-      "full_name": "Tuesday 12/22 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 9:15PM",
-      "max": "16",
-      "start": "21:15",
-      "type": "Tuesday - Volleyball - Williamsburg",
-      "venue": "100 Dobbin St Williamsburg",
-      "venue_slug": null
     }
   },
   "seen": {
