@@ -22,6 +22,17 @@
       "venue": "Kotofit - 88 Bishop",
       "venue_slug": "kotofit-88-bishop"
     },
+    "36ab058d-ae32-4b67-beed-2980fbcc0653": {
+      "count": "11",
+      "date": "2026-12-18T01:30:00+00:00",
+      "end": "22:00",
+      "full_name": "Thursday 12/17 - Volleyball (4v4) - John Jay High School Prospect Park 8:30PM",
+      "max": "12",
+      "start": "20:30",
+      "type": "Thursday - Volleyball - Prospect Park",
+      "venue": "John Jay High School",
+      "venue_slug": "john-jay-high-school"
+    },
     "4078563e-831e-4a22-9ab1-6dd1b70e2f65": {
       "count": "3",
       "date": "2026-12-20T17:00:00+00:00",
@@ -34,7 +45,7 @@
       "venue_slug": "the-door"
     },
     "7121f9e5-4388-445b-a5fe-b1d4f87c630b": {
-      "count": "28",
+      "count": "29",
       "date": "2026-12-16T23:15:00+00:00",
       "end": "20:00",
       "full_name": "Wednesday 12/16 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 6:15PM",
@@ -63,7 +74,7 @@
       "max": "12",
       "start": "17:00",
       "type": "Sunday - Volleyball - Prospect Park",
-      "venue": "John Jay High School",
+      "venue": "John Jay High School Prospect Park 5PM",
       "venue_slug": "john-jay-high-school"
     },
     "79a1618b-9123-4352-b5a4-da532fce7746": {
