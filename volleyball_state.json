@@ -52,7 +52,7 @@
       "max": "16",
       "start": "19:00",
       "type": "Monday - Volleyball - Lower East Side",
-      "venue": "La Salle Academy",
+      "venue": "La Salle Academy Lower East Side 7PM",
       "venue_slug": "la-salle-academy"
     },
     "4078563e-831e-4a22-9ab1-6dd1b70e2f65": {
@@ -65,6 +65,17 @@
       "type": "Sunday - Volleyball - West Village",
       "venue": "The Door",
       "venue_slug": "the-door"
+    },
+    "557c2a56-b3c5-4a0a-9387-ebd4a8e6a336": {
+      "count": "15",
+      "date": "2026-12-18T00:00:00+00:00",
+      "end": "19:45",
+      "full_name": "Thursday 12/17 - Volleyball (6v6) - La Salle Academy Lower East Side 7PM",
+      "max": "16",
+      "start": "19:00",
+      "type": "Thursday - Volleyball - Lower East Side",
+      "venue": "La Salle Academy",
+      "venue_slug": "la-salle-academy"
     },
     "7121f9e5-4388-445b-a5fe-b1d4f87c630b": {
       "count": "29",
@@ -122,7 +133,7 @@
       "venue_slug": "st-patricks-youth-center"
     },
     "9ded152a-b0c6-4f4a-8989-78e7093c58e5": {
-      "count": "19",
+      "count": "20",
       "date": "2026-12-17T23:15:00+00:00",
       "end": "19:45",
       "full_name": "Thursday 12/17 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 6:15PM",
