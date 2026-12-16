@@ -77,6 +77,17 @@
       "venue": "St. Patrick's Youth Center Lower East Side 9PM",
       "venue_slug": "st-patricks-youth-center"
     },
+    "a64e06c9-d5ca-43e9-8898-41e05a7bdb0c": {
+      "count": "31",
+      "date": "2026-12-17T00:15:00+00:00",
+      "end": "20:00",
+      "full_name": "Wednesday 12/16 - Volleyball (6v6) - Art and Design Midtown East 7:15PM",
+      "max": "32",
+      "start": "19:15",
+      "type": "Wednesday - Volleyball - Midtown East",
+      "venue": "Art and Design",
+      "venue_slug": "art-and-design"
+    },
     "ba980253-dd77-4c0a-b394-73c70b63e3d3": {
       "count": "29",
       "date": "2026-12-22T23:00:00+00:00",
