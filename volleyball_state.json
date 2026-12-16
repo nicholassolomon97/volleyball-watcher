@@ -12,7 +12,7 @@
       "venue_slug": "kotofit-88-bishop"
     },
     "3401a9a0-7c89-4be3-8e49-ac5315bd5e6d": {
-      "count": "14",
+      "count": "15",
       "date": "2026-12-22T00:00:00+00:00",
       "end": "20:00",
       "full_name": "Monday 12/21 - Volleyball (6v6) - La Salle Academy Lower East Side 7PM",
@@ -88,17 +88,6 @@
       "venue": "Art and Design",
       "venue_slug": "art-and-design"
     },
-    "ba980253-dd77-4c0a-b394-73c70b63e3d3": {
-      "count": "31",
-      "date": "2026-12-22T23:00:00+00:00",
-      "end": "19:00",
-      "full_name": "Tuesday 12/22 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 6PM",
-      "max": "32",
-      "start": "18:00",
-      "type": "Tuesday - Volleyball - Murray Hill & Gramercy",
-      "venue": "Baruch College",
-      "venue_slug": "baruch-college"
-    },
     "c7807e48-81f4-4bc9-9480-4176ce52e29e": {
       "count": "18",
       "date": "2026-12-22T23:15:00+00:00",
@@ -107,7 +96,7 @@
       "max": "32",
       "start": "18:15",
       "type": "Tuesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
     },
     "c962e2f4-b1f3-4e51-8d5a-bd6aacc239d9": {
@@ -142,17 +131,6 @@
       "type": "Saturday - Volleyball - Lower East Side",
       "venue": "La Salle Academy Lower East Side 1PM",
       "venue_slug": "la-salle-academy"
-    },
-    "fdbba225-0006-44e4-afc8-5ab5c0f96578": {
-      "count": "15",
-      "date": "2026-12-22T01:00:00+00:00",
-      "end": "21:00",
-      "full_name": "Monday 12/21 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 8PM",
-      "max": "16",
-      "start": "20:00",
-      "type": "Monday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
-      "venue_slug": "st-patricks-youth-center"
     }
   },
   "seen": {
