@@ -121,6 +121,17 @@
       "venue": "St. Patrick's Youth Center Lower East Side 9PM",
       "venue_slug": "st-patricks-youth-center"
     },
+    "9ded152a-b0c6-4f4a-8989-78e7093c58e5": {
+      "count": "0",
+      "date": "2026-12-17T23:15:00+00:00",
+      "end": "19:45",
+      "full_name": "Thursday 12/17 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 6:15PM",
+      "max": "32",
+      "start": "18:15",
+      "type": "Thursday - Volleyball - Murray Hill & Gramercy",
+      "venue": "Baruch College Murray Hill & Gramercy",
+      "venue_slug": "baruch-college"
+    },
     "a64e06c9-d5ca-43e9-8898-41e05a7bdb0c": {
       "count": "27",
       "date": "2026-12-17T00:15:00+00:00",
@@ -213,6 +224,7 @@
     "8dd5d167-1145-4a55-a790-ebcb986c7129": "2026-12-20",
     "8ec7d910-c1b2-4178-a0c7-b6f9f16f0517": "2026-12-19",
     "9a848127-ee44-4df1-9943-639f90a2ad90": "2026-12-23",
+    "9ded152a-b0c6-4f4a-8989-78e7093c58e5": "2026-12-17",
     "9f448681-f915-4b9e-a712-65d8e415578a": "2026-12-23",
     "a64e06c9-d5ca-43e9-8898-41e05a7bdb0c": "2026-12-16",
     "b7ce05ee-f4c8-4771-bc4b-1544eb5c5c4c": "2026-12-17",
