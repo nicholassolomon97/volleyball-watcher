@@ -1,5 +1,16 @@
 {
   "current": {
+    "1d69e883-361e-4e44-9c88-aeccf383f88b": {
+      "count": "15",
+      "date": "2026-12-17T00:30:00+00:00",
+      "end": "20:45",
+      "full_name": "Wednesday 12/16 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 7:30PM",
+      "max": "16",
+      "start": "19:30",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue_slug": "st-patricks-youth-center"
+    },
     "213c3d7e-a48e-489b-b239-7c3f362049d8": {
       "count": "12",
       "date": "2026-12-19T16:00:00+00:00",
@@ -43,6 +54,17 @@
       "type": "Thursday - Volleyball - Lower East Side",
       "venue": "La Salle Academy",
       "venue_slug": "la-salle-academy"
+    },
+    "775b219e-4cbf-4a39-a5c4-d8ca2b865708": {
+      "count": "15",
+      "date": "2026-12-17T01:45:00+00:00",
+      "end": "22:00",
+      "full_name": "Wednesday 12/16 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 8:45PM",
+      "max": "16",
+      "start": "20:45",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue_slug": "st-patricks-youth-center"
     },
     "7998a16b-d6b6-4f01-bf17-dd36e63e4f54": {
       "count": "5",
@@ -118,7 +140,7 @@
       "max": "32",
       "start": "18:15",
       "type": "Tuesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
+      "venue": "St. Patrick's Youth Center Lower East Side",
       "venue_slug": "st-patricks-youth-center"
     },
     "c962e2f4-b1f3-4e51-8d5a-bd6aacc239d9": {
@@ -153,6 +175,17 @@
       "type": "Saturday - Volleyball - Lower East Side",
       "venue": "La Salle Academy Lower East Side 1PM",
       "venue_slug": "la-salle-academy"
+    },
+    "f3852906-a777-49fa-a177-003a36d88d54": {
+      "count": "15",
+      "date": "2026-12-16T23:15:00+00:00",
+      "end": "19:30",
+      "full_name": "Wednesday 12/16 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
+      "max": "16",
+      "start": "18:15",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center",
+      "venue_slug": "st-patricks-youth-center"
     }
   },
   "seen": {
