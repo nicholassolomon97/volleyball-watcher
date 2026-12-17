@@ -1,7 +1,7 @@
 {
   "current": {
     "086c8160-3a95-4c70-bb00-efb6d152f483": {
-      "count": "14",
+      "count": "13",
       "date": "2026-12-17T23:00:00+00:00",
       "end": "19:00",
       "full_name": "Thursday 12/17 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 6PM",
@@ -12,7 +12,7 @@
       "venue_slug": "the-post-bk-100-dobbin-st"
     },
     "1ad12b75-2290-498b-a564-edeb2cb945ab": {
-      "count": "30",
+      "count": "28",
       "date": "2026-12-18T01:30:00+00:00",
       "end": "22:00",
       "full_name": "Thursday 12/17 - Volleyball (6v6) - Chelsea Piers Chelsea 8:30PM",
@@ -133,7 +133,7 @@
       "venue_slug": "baruch-college"
     },
     "b7ce05ee-f4c8-4771-bc4b-1544eb5c5c4c": {
-      "count": "25",
+      "count": "23",
       "date": "2026-12-18T00:00:00+00:00",
       "end": "20:30",
       "full_name": "Thursday 12/17 - Volleyball (6v6) - Chelsea Piers Chelsea 7PM",
@@ -164,6 +164,17 @@
       "type": "Tuesday - Volleyball - Lower East Side",
       "venue": "St. Patrick's Youth Center Lower East Side",
       "venue_slug": "st-patricks-youth-center"
+    },
+    "c7843269-dc06-4860-90e8-475a6cdd71a4": {
+      "count": "15",
+      "date": "2026-12-18T02:15:00+00:00",
+      "end": "23:00",
+      "full_name": "Thursday 12/17 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 9:15PM",
+      "max": "16",
+      "start": "21:15",
+      "type": "Thursday - Volleyball - Williamsburg",
+      "venue": "100 Dobbin St Williamsburg",
+      "venue_slug": null
     },
     "c962e2f4-b1f3-4e51-8d5a-bd6aacc239d9": {
       "count": "28",
