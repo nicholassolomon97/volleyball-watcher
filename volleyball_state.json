@@ -23,14 +23,14 @@
       "venue_slug": "kotofit-88-bishop"
     },
     "36ab058d-ae32-4b67-beed-2980fbcc0653": {
-      "count": "11",
+      "count": "10",
       "date": "2026-12-18T01:30:00+00:00",
       "end": "22:00",
       "full_name": "Thursday 12/17 - Volleyball (4v4) - John Jay High School Prospect Park 8:30PM",
       "max": "12",
       "start": "20:30",
       "type": "Thursday - Volleyball - Prospect Park",
-      "venue": "John Jay High School",
+      "venue": "John Jay High School Prospect Park",
       "venue_slug": "john-jay-high-school"
     },
     "4078563e-831e-4a22-9ab1-6dd1b70e2f65": {
@@ -54,6 +54,17 @@
       "type": "Thursday - Volleyball - Lower East Side",
       "venue": "La Salle Academy",
       "venue_slug": "la-salle-academy"
+    },
+    "5d3775e7-3ae5-444d-967a-800eecc87c8e": {
+      "count": "11",
+      "date": "2026-12-18T00:00:00+00:00",
+      "end": "20:30",
+      "full_name": "Thursday 12/17 - Volleyball (4v4) - John Jay High School Prospect Park 7PM",
+      "max": "12",
+      "start": "19:00",
+      "type": "Thursday - Volleyball - Prospect Park",
+      "venue": "John Jay High School",
+      "venue_slug": "john-jay-high-school"
     },
     "7998a16b-d6b6-4f01-bf17-dd36e63e4f54": {
       "count": "6",
