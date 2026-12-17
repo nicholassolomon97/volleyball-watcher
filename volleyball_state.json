@@ -1,7 +1,7 @@
 {
   "current": {
     "1ad12b75-2290-498b-a564-edeb2cb945ab": {
-      "count": "31",
+      "count": "30",
       "date": "2026-12-18T01:30:00+00:00",
       "end": "22:00",
       "full_name": "Thursday 12/17 - Volleyball (6v6) - Chelsea Piers Chelsea 8:30PM",
@@ -45,7 +45,7 @@
       "venue_slug": "the-door"
     },
     "557c2a56-b3c5-4a0a-9387-ebd4a8e6a336": {
-      "count": "14",
+      "count": "13",
       "date": "2026-12-18T00:00:00+00:00",
       "end": "19:45",
       "full_name": "Thursday 12/17 - Volleyball (6v6) - La Salle Academy Lower East Side 7PM",
@@ -87,6 +87,17 @@
       "type": "Wednesday - Volleyball - Lower East Side",
       "venue": "St. Patrick's Youth Center Lower East Side 9PM",
       "venue_slug": "st-patricks-youth-center"
+    },
+    "9ded152a-b0c6-4f4a-8989-78e7093c58e5": {
+      "count": "28",
+      "date": "2026-12-17T23:15:00+00:00",
+      "end": "19:45",
+      "full_name": "Thursday 12/17 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 6:15PM",
+      "max": "32",
+      "start": "18:15",
+      "type": "Thursday - Volleyball - Murray Hill & Gramercy",
+      "venue": "Baruch College",
+      "venue_slug": "baruch-college"
     },
     "b7ce05ee-f4c8-4771-bc4b-1544eb5c5c4c": {
       "count": "30",
