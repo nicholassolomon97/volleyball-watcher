@@ -154,6 +154,17 @@
       "venue": "St. Patrick's Youth Center Lower East Side",
       "venue_slug": "st-patricks-youth-center"
     },
+    "c7843269-dc06-4860-90e8-475a6cdd71a4": {
+      "count": "15",
+      "date": "2026-12-18T02:15:00+00:00",
+      "end": "23:00",
+      "full_name": "Thursday 12/17 - Volleyball (6v6) - The Post BK - 100 Dobbin St Williamsburg 9:15PM",
+      "max": "16",
+      "start": "21:15",
+      "type": "Thursday - Volleyball - Williamsburg",
+      "venue": "100 Dobbin St Williamsburg",
+      "venue_slug": null
+    },
     "c962e2f4-b1f3-4e51-8d5a-bd6aacc239d9": {
       "count": "27",
       "date": "2026-12-24T00:45:00+00:00",
