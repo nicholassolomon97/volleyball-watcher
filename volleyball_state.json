@@ -19,7 +19,7 @@
       "max": "16",
       "start": "12:00",
       "type": "Sunday - Volleyball - West Village",
-      "venue": "The Door West Village 12PM",
+      "venue": "The Door",
       "venue_slug": "the-door"
     },
     "478523cf-b26d-4f79-96c0-11e9ae8cd10e": {
@@ -54,17 +54,6 @@
       "type": "Tuesday - Volleyball - Union Square",
       "venue": "Xavier High School",
       "venue_slug": "xavier-high-school"
-    },
-    "8ec7d910-c1b2-4178-a0c7-b6f9f16f0517": {
-      "count": "15",
-      "date": "2026-12-19T17:00:00+00:00",
-      "end": "14:00",
-      "full_name": "Saturday 12/19 - Volleyball (6v6) - The Door West Village 12PM",
-      "max": "16",
-      "start": "12:00",
-      "type": "Saturday - Volleyball - West Village",
-      "venue": "The Door",
-      "venue_slug": "the-door"
     },
     "95f2c6d2-bd72-4cc8-aa42-5c862eea15c0": {
       "count": "2",
