@@ -1,5 +1,16 @@
 {
   "current": {
+    "3b06da3b-3280-4e98-bf26-18d2c237c9dc": {
+      "count": "0",
+      "date": "2027-01-06T23:15:00+00:00",
+      "end": "19:30",
+      "full_name": "Wednesday 1/6 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
+      "max": "16",
+      "start": "18:15",
+      "type": "Wednesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue_slug": "st-patricks-youth-center"
+    },
     "4078563e-831e-4a22-9ab1-6dd1b70e2f65": {
       "count": "3",
       "date": "2026-12-20T17:00:00+00:00",
@@ -66,6 +77,17 @@
       "venue": "St. Patrick's Youth Center Lower East Side 9PM",
       "venue_slug": "st-patricks-youth-center"
     },
+    "9fc27cd7-18cc-46f4-bbc9-f15cb3b428c4": {
+      "count": "0",
+      "date": "2027-01-05T23:15:00+00:00",
+      "end": "19:30",
+      "full_name": "Tuesday 1/5 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6:15PM",
+      "max": "32",
+      "start": "18:15",
+      "type": "Tuesday - Volleyball - Lower East Side",
+      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue_slug": "st-patricks-youth-center"
+    },
     "c7807e48-81f4-4bc9-9480-4176ce52e29e": {
       "count": "20",
       "date": "2026-12-22T23:15:00+00:00",
@@ -82,6 +104,7 @@
     "11ff8ec2-74fb-46e0-97ac-6895a45b73cf": "2026-12-21",
     "213c3d7e-a48e-489b-b239-7c3f362049d8": "2026-12-19",
     "3401a9a0-7c89-4be3-8e49-ac5315bd5e6d": "2026-12-21",
+    "3b06da3b-3280-4e98-bf26-18d2c237c9dc": "2027-01-06",
     "3bd6464f-6810-4519-9b91-f588eb53632f": "2026-12-22",
     "3c761f48-7c85-4abb-afe2-28d49b2cafad": "2026-12-21",
     "4078563e-831e-4a22-9ab1-6dd1b70e2f65": "2026-12-20",
@@ -97,6 +120,7 @@
     "95f2c6d2-bd72-4cc8-aa42-5c862eea15c0": "2026-12-28",
     "9a848127-ee44-4df1-9943-639f90a2ad90": "2026-12-23",
     "9f448681-f915-4b9e-a712-65d8e415578a": "2026-12-23",
+    "9fc27cd7-18cc-46f4-bbc9-f15cb3b428c4": "2027-01-05",
     "ba980253-dd77-4c0a-b394-73c70b63e3d3": "2026-12-22",
     "bcb324ec-427f-4e60-94eb-1dbbdfbbbc2f": "2026-12-22",
     "c7807e48-81f4-4bc9-9480-4176ce52e29e": "2026-12-22",
