@@ -55,17 +55,6 @@
       "venue": "Xavier High School",
       "venue_slug": "xavier-high-school"
     },
-    "8811cc6b-2b08-4e54-b8b1-d7fca0b794da": {
-      "count": "15",
-      "date": "2026-12-20T17:00:00+00:00",
-      "end": "13:30",
-      "full_name": "Sunday 12/20 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 12PM",
-      "max": "16",
-      "start": "12:00",
-      "type": "Sunday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center",
-      "venue_slug": "st-patricks-youth-center"
-    },
     "95f2c6d2-bd72-4cc8-aa42-5c862eea15c0": {
       "count": "8",
       "date": "2026-12-29T00:00:00+00:00",
@@ -96,7 +85,7 @@
       "max": "32",
       "start": "18:15",
       "type": "Tuesday - Volleyball - Lower East Side",
-      "venue": "St. Patrick's Youth Center Lower East Side",
+      "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
     }
   },
