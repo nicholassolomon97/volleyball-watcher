@@ -3,6 +3,7 @@ import json
 import os
 import re
 import signal
+import traceback
 import urllib.parse
 import urllib.request
 from datetime import date as date_cls, datetime, timedelta, timezone
@@ -257,9 +258,52 @@ def load_state():
         return json.load(f)
 
 
-def save_state(current, seen):
+def save_state(current, seen, health=None):
+    data = {"current": current, "seen": seen}
+    if health:
+        data["health"] = health
     with open(STATE_FILE, "w") as f:
-        json.dump({"current": current, "seen": seen}, f, indent=2, sort_keys=True)
+        json.dump(data, f, indent=2, sort_keys=True)
+
+
+# How many runs in a row must fail before you get pinged. At one run per
+# minute that is ~10 minutes down. A single success resets the count, so brief
+# blips (Volosports hiccups, timeouts) are retried silently.
+ALERT_AFTER_FAILURES = int(os.environ.get("ALERT_AFTER_FAILURES", "10"))
+
+
+def record_failure(exc):
+    """A run failed. Count consecutive failures and, on reaching
+    ALERT_AFTER_FAILURES, send ONE ping. The run itself then exits normally, so
+    GitHub doesn't send a failed-run email for every blip."""
+    print(f"RUN FAILED (will retry next run): {exc!r}")
+    try:
+        state = load_state()
+    except Exception:
+        state = None
+    if not state:  # nothing saved yet (or unreadable) - nothing to attach health to
+        return
+    health = state.get("health") or {}
+    if health.get("alerted"):  # already pinged for this outage; stop counting/committing
+        return
+    now = datetime.now(timezone.utc)
+    if not health.get("first_failure"):
+        health = {"first_failure": now.isoformat(), "failures": 0, "alerted": False}
+    health["failures"] = health.get("failures", 0) + 1
+    print(f"Consecutive failures: {health['failures']}/{ALERT_AFTER_FAILURES}")
+    if health["failures"] >= ALERT_AFTER_FAILURES:
+        try:
+            notify(
+                "\u26A0\uFE0F Watcher Down",
+                f"Volleyball watcher has failed {health['failures']} runs in a row. "
+                f"Last error: {type(exc).__name__}: {str(exc)[:150]}",
+            )
+            health["alerted"] = True
+        except Exception as send_exc:
+            print(f"Could not send outage ping: {send_exc!r}")
+    state["health"] = health
+    with open(STATE_FILE, "w") as f:
+        json.dump(state, f, indent=2, sort_keys=True)
 
 
 def main():
@@ -268,6 +312,12 @@ def main():
     state = load_state()
     previous_current = state.get("current", {}) if state else None
     seen = state.get("seen", {}) if state else {}
+
+    # A successful fetch ends any failure streak. If we'd already pinged you
+    # that it was down, say it's back.
+    health = state.get("health") if state else None
+    if health and health.get("alerted"):
+        notify("\u2705 Watcher Recovered", "Volleyball watcher is running normally again.")
 
     # Split out listings the page only sent partially. If we already knew a
     # listing from an earlier run, carry its last good record forward so a
@@ -343,4 +393,11 @@ RUN_DEADLINE_SECONDS = 120
 if __name__ == "__main__":
     signal.signal(signal.SIGALRM, _deadline_exceeded)
     signal.alarm(RUN_DEADLINE_SECONDS)
-    main()
+    try:
+        main()
+    except Exception as exc:
+        # Includes Volosports errors (503s, timeouts) and the 120s deadline.
+        # Nothing was saved by main(), so the next run starts clean and any
+        # alert that didn't get out is retried then.
+        traceback.print_exc()
+        record_failure(exc)

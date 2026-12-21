@@ -8,6 +8,12 @@ on:
 permissions:
   contents: write        # lets the workflow commit the saved state back to the repo
 
+# One run at a time. If runs pile up, GitHub keeps only the newest waiting one
+# and drops the rest, so runs can no longer overwrite each other's saved state.
+concurrency:
+  group: volleyball-watch
+  cancel-in-progress: false
+
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -15,6 +21,8 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
+        with:
+          ref: main        # always the newest saved state, not the snapshot from when the run was triggered
 
       - name: Check for new/removed games
         env:
@@ -33,6 +41,10 @@ jobs:
           PRIORITY_VENUES: "avenues,baruch-college,the-post-bk-100-dobbin-st,the-post-53-knickerbocker-ave,xavier-high-school"
 
           NTFY_TOPIC: "nick-volo-pickup-8x2q"   # <-- change this to your own topic
+
+          # Consecutive failed runs before you get one "Watcher Down" ping. One good
+          # run resets the count. At one run per minute, 10 = about 10 minutes.
+          ALERT_AFTER_FAILURES: "10"
         run: python3 scripts/check_volleyball.py
 
       - name: Commit updated state
@@ -42,7 +54,17 @@ jobs:
             git config user.email "github-actions[bot]@users.noreply.github.com"
             git add volleyball_state.json
             git commit -m "Update saved volleyball listing state"
-            git push
+            # If the repo moved while we ran, rebase onto it and retry. The
+            # saved state is only a cache that the next run rebuilds, so if it
+            # still can't be saved, skip quietly instead of failing the run.
+            for attempt in 1 2 3; do
+              if git pull --rebase origin main && git push; then
+                exit 0
+              fi
+              git rebase --abort 2>/dev/null || true
+              sleep 3
+            done
+            echo "Could not save state after 3 tries - next run will rebuild it."
           else
             echo "No changes to commit."
           fi
