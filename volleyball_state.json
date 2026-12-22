@@ -1,7 +1,7 @@
 {
   "current": {
     "25d1cd24-8d1b-4d92-9561-34cf2269c789": {
-      "count": "10",
+      "count": "11",
       "date": "2026-12-29T02:15:00+00:00",
       "end": "22:30",
       "full_name": "Monday 12/28 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 9:15PM",
@@ -43,17 +43,6 @@
       "type": "Tuesday - Volleyball - Union Square",
       "venue": "Xavier High School",
       "venue_slug": "xavier-high-school"
-    },
-    "95f2c6d2-bd72-4cc8-aa42-5c862eea15c0": {
-      "count": "15",
-      "date": "2026-12-29T00:00:00+00:00",
-      "end": "20:00",
-      "full_name": "Monday 12/28 - Volleyball (6v6) - La Salle Academy Lower East Side 7PM",
-      "max": "16",
-      "start": "19:00",
-      "type": "Monday - Volleyball - Lower East Side",
-      "venue": "La Salle Academy",
-      "venue_slug": "la-salle-academy"
     },
     "9fc27cd7-18cc-46f4-bbc9-f15cb3b428c4": {
       "count": "0",
