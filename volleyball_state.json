@@ -33,6 +33,17 @@
       "venue": "St. Patrick's Youth Center Lower East Side 9PM",
       "venue_slug": "st-patricks-youth-center"
     },
+    "79a1618b-9123-4352-b5a4-da532fce7746": {
+      "count": "15",
+      "date": "2026-12-22T23:30:00+00:00",
+      "end": "19:15",
+      "full_name": "Tuesday 12/22 - Volleyball (6v6) - Xavier High School Union Square 6:30PM",
+      "max": "16",
+      "start": "18:30",
+      "type": "Tuesday - Volleyball - Union Square",
+      "venue": "Xavier High School",
+      "venue_slug": "xavier-high-school"
+    },
     "95f2c6d2-bd72-4cc8-aa42-5c862eea15c0": {
       "count": "15",
       "date": "2026-12-29T00:00:00+00:00",
