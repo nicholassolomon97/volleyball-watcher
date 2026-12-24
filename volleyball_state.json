@@ -22,6 +22,17 @@
       "venue": "St. Patrick's Youth Center Lower East Side 9PM",
       "venue_slug": "st-patricks-youth-center"
     },
+    "994a3f90-5a83-4609-9226-4426cd87bcb0": {
+      "count": "7",
+      "date": "2027-01-03T17:30:00+00:00",
+      "end": "14:00",
+      "full_name": "Sunday 1/3 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 12:30PM",
+      "max": "16",
+      "start": "12:30",
+      "type": "Sunday - Volleyball - Murray Hill & Gramercy",
+      "venue": "Baruch College",
+      "venue_slug": "baruch-college"
+    },
     "9fc27cd7-18cc-46f4-bbc9-f15cb3b428c4": {
       "count": "0",
       "date": "2027-01-05T23:15:00+00:00",
@@ -32,21 +43,29 @@
       "type": "Tuesday - Volleyball - 6v6",
       "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
+    },
+    "cf2853dd-37b5-4462-8018-2183bdb5e08c": {
+      "count": "5",
+      "date": "2027-01-03T19:00:00+00:00",
+      "end": "16:00",
+      "full_name": "Sunday 1/3 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 2PM",
+      "max": "16",
+      "start": "14:00",
+      "type": "Sunday - Volleyball - Murray Hill & Gramercy",
+      "venue": "Baruch College Murray Hill & Gramercy 2PM",
+      "venue_slug": "baruch-college"
     }
   },
   "seen": {
     "25d1cd24-8d1b-4d92-9561-34cf2269c789": "2026-12-28",
     "3b06da3b-3280-4e98-bf26-18d2c237c9dc": "2027-01-06",
-    "5e696031-af83-4cf2-97ab-a851232f1f0e": "2026-12-23",
     "6e67e9f5-4981-48e1-8c61-845e60140156": "2026-12-30",
     "95f2c6d2-bd72-4cc8-aa42-5c862eea15c0": "2026-12-28",
-    "9a848127-ee44-4df1-9943-639f90a2ad90": "2026-12-23",
-    "9f448681-f915-4b9e-a712-65d8e415578a": "2026-12-23",
+    "994a3f90-5a83-4609-9226-4426cd87bcb0": "2027-01-03",
     "9fc27cd7-18cc-46f4-bbc9-f15cb3b428c4": "2027-01-05",
     "a2cce6f3-895e-49b9-ba8f-5628f434b39f": "2026-12-28",
     "bcedaf59-54ab-4e90-a04a-71006b46deaa": "2026-12-30",
-    "c962e2f4-b1f3-4e51-8d5a-bd6aacc239d9": "2026-12-23",
-    "e8d32f4c-7e65-4ccb-8a73-b596e60f1ff8": "2026-12-23",
+    "cf2853dd-37b5-4462-8018-2183bdb5e08c": "2027-01-03",
     "f566773f-af7d-4480-8d83-8fa3184fa211": "2026-12-30"
   }
 }
