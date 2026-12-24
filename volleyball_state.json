@@ -22,17 +22,6 @@
       "venue": "St. Patrick's Youth Center Lower East Side 9PM",
       "venue_slug": "st-patricks-youth-center"
     },
-    "994a3f90-5a83-4609-9226-4426cd87bcb0": {
-      "count": "11",
-      "date": "2027-01-03T17:30:00+00:00",
-      "end": "14:00",
-      "full_name": "Sunday 1/3 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 12:30PM",
-      "max": "16",
-      "start": "12:30",
-      "type": "Sunday - Volleyball - Murray Hill & Gramercy",
-      "venue": "Baruch College",
-      "venue_slug": "baruch-college"
-    },
     "9fc27cd7-18cc-46f4-bbc9-f15cb3b428c4": {
       "count": "0",
       "date": "2027-01-05T23:15:00+00:00",
@@ -43,17 +32,6 @@
       "type": "Tuesday - Volleyball - 6v6",
       "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
-    },
-    "cf2853dd-37b5-4462-8018-2183bdb5e08c": {
-      "count": "13",
-      "date": "2027-01-03T19:00:00+00:00",
-      "end": "16:00",
-      "full_name": "Sunday 1/3 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 2PM",
-      "max": "16",
-      "start": "14:00",
-      "type": "Sunday - Volleyball - Murray Hill & Gramercy",
-      "venue": "Baruch College Murray Hill & Gramercy 2PM",
-      "venue_slug": "baruch-college"
     }
   },
   "seen": {
