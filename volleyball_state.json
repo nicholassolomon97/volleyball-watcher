@@ -11,6 +11,17 @@
       "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
     },
+    "8b4f1b23-197f-433a-ab01-7a2554315834": {
+      "count": "0",
+      "date": "2027-01-05T00:15:00+00:00",
+      "end": "20:00",
+      "full_name": "Monday 1/4 - Volleyball (6v6) - Art and Design Midtown East 7:15PM",
+      "max": "32",
+      "start": "19:15",
+      "type": "Monday - Volleyball - Midtown East",
+      "venue": "Art and Design",
+      "venue_slug": "art-and-design"
+    },
     "9fc27cd7-18cc-46f4-bbc9-f15cb3b428c4": {
       "count": "0",
       "date": "2027-01-05T23:15:00+00:00",
@@ -21,6 +32,17 @@
       "type": "Tuesday - Volleyball - 6v6",
       "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
+    },
+    "c73a2a3a-fb36-4294-8fe9-bce34465dc38": {
+      "count": "0",
+      "date": "2027-01-05T00:15:00+00:00",
+      "end": "20:00",
+      "full_name": "Monday 1/4 - Volleyball (6v6) - Art and Design Midtown East 7:15PM",
+      "max": "16",
+      "start": "19:15",
+      "type": "Monday - Volleyball - Midtown East",
+      "venue": "Art and Design Midtown East",
+      "venue_slug": "art-and-design"
     }
   },
   "seen": {
@@ -29,11 +51,13 @@
     "25d1cd24-8d1b-4d92-9561-34cf2269c789": "2026-12-28",
     "3b06da3b-3280-4e98-bf26-18d2c237c9dc": "2027-01-06",
     "6e67e9f5-4981-48e1-8c61-845e60140156": "2026-12-30",
+    "8b4f1b23-197f-433a-ab01-7a2554315834": "2027-01-04",
     "95f2c6d2-bd72-4cc8-aa42-5c862eea15c0": "2026-12-28",
     "994a3f90-5a83-4609-9226-4426cd87bcb0": "2027-01-03",
     "9fc27cd7-18cc-46f4-bbc9-f15cb3b428c4": "2027-01-05",
     "a2cce6f3-895e-49b9-ba8f-5628f434b39f": "2026-12-28",
     "bcedaf59-54ab-4e90-a04a-71006b46deaa": "2026-12-30",
+    "c73a2a3a-fb36-4294-8fe9-bce34465dc38": "2027-01-04",
     "cf2853dd-37b5-4462-8018-2183bdb5e08c": "2027-01-03",
     "f566773f-af7d-4480-8d83-8fa3184fa211": "2026-12-30"
   }
