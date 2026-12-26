@@ -1,7 +1,18 @@
 {
   "current": {
+    "6bfaa5b5-f93b-4cd2-97b6-c53b74a0da22": {
+      "count": "0",
+      "date": "2027-01-06T00:00:00+00:00",
+      "end": "19:45",
+      "full_name": "Tuesday 1/5 - Volleyball (6v6) - Chelsea Piers Chelsea 7PM",
+      "max": "16",
+      "start": "19:00",
+      "type": "Tuesday - Volleyball - Chelsea",
+      "venue": "Chelsea Piers",
+      "venue_slug": "chelsea-piers-1"
+    },
     "8b4f1b23-197f-433a-ab01-7a2554315834": {
-      "count": "18",
+      "count": "19",
       "date": "2027-01-05T00:15:00+00:00",
       "end": "20:00",
       "full_name": "Monday 1/4 - Volleyball (6v6) - Art and Design Midtown East 7:15PM",
@@ -23,7 +34,7 @@
       "venue_slug": "st-patricks-youth-center"
     },
     "c73a2a3a-fb36-4294-8fe9-bce34465dc38": {
-      "count": "0",
+      "count": "1",
       "date": "2027-01-05T00:15:00+00:00",
       "end": "20:00",
       "full_name": "Monday 1/4 - Volleyball (6v6) - Art and Design Midtown East 7:15PM",
@@ -39,6 +50,7 @@
     "11fac1cb-4683-4a39-ba5d-9cab10c30d2b": "2026-12-30",
     "25d1cd24-8d1b-4d92-9561-34cf2269c789": "2026-12-28",
     "3b06da3b-3280-4e98-bf26-18d2c237c9dc": "2027-01-06",
+    "6bfaa5b5-f93b-4cd2-97b6-c53b74a0da22": "2027-01-05",
     "6e67e9f5-4981-48e1-8c61-845e60140156": "2026-12-30",
     "8b4f1b23-197f-433a-ab01-7a2554315834": "2027-01-04",
     "95f2c6d2-bd72-4cc8-aa42-5c862eea15c0": "2026-12-28",
