@@ -32,17 +32,6 @@
       "type": "Tuesday - Volleyball - 6v6",
       "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
-    },
-    "c73a2a3a-fb36-4294-8fe9-bce34465dc38": {
-      "count": "1",
-      "date": "2027-01-05T00:15:00+00:00",
-      "end": "20:00",
-      "full_name": "Monday 1/4 - Volleyball (6v6) - Art and Design Midtown East 7:15PM",
-      "max": "16",
-      "start": "19:15",
-      "type": "Monday - Volleyball - Midtown East",
-      "venue": "Art and Design Midtown East",
-      "venue_slug": "art-and-design"
     }
   },
   "seen": {
