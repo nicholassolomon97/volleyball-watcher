@@ -22,17 +22,6 @@
       "venue": "St. Patrick's Youth Center Lower East Side",
       "venue_slug": "st-patricks-youth-center"
     },
-    "5438ab95-b361-47a2-87c2-1c5a1d4476fb": {
-      "count": "15",
-      "date": "2027-01-07T23:00:00+00:00",
-      "end": "19:00",
-      "full_name": "Thursday 1/7 - Volleyball (6v6) - The Post BK - 100 Dobbin 6PM",
-      "max": "16",
-      "start": "18:00",
-      "type": "Thursday - Volleyball - 6v6",
-      "venue": "The Post BK - 100 Dobbin St",
-      "venue_slug": "the-post-bk-100-dobbin-st"
-    },
     "6bfaa5b5-f93b-4cd2-97b6-c53b74a0da22": {
       "count": "10",
       "date": "2027-01-06T00:00:00+00:00",
@@ -78,7 +67,7 @@
       "venue_slug": "st-patricks-youth-center"
     },
     "a2cce6f3-895e-49b9-ba8f-5628f434b39f": {
-      "count": "29",
+      "count": "30",
       "date": "2026-12-29T01:00:00+00:00",
       "end": "21:15",
       "full_name": "Monday 12/28 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 8PM",
