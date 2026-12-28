@@ -33,17 +33,6 @@
       "venue": "Chelsea Piers",
       "venue_slug": "chelsea-piers-1"
     },
-    "74bbb8da-7048-4220-a676-8fc72838db9a": {
-      "count": "15",
-      "date": "2027-01-05T00:00:00+00:00",
-      "end": "20:00",
-      "full_name": "Monday 1/4 - Volleyball (6v6) - La Salle Academy 7PM",
-      "max": "16",
-      "start": "19:00",
-      "type": "Monday - Volleyball - 6v6",
-      "venue": "La Salle Academy 7PM",
-      "venue_slug": "la-salle-academy"
-    },
     "95f2c6d2-bd72-4cc8-aa42-5c862eea15c0": {
       "count": "8",
       "date": "2026-12-29T00:00:00+00:00",
@@ -78,7 +67,7 @@
       "venue_slug": "st-patricks-youth-center"
     },
     "f81d8498-87d6-4bb8-9916-34d2967ff66c": {
-      "count": "10",
+      "count": "11",
       "date": "2027-01-05T01:00:00+00:00",
       "end": "21:00",
       "full_name": "Monday 1/4 - Volleyball (6v6) - St. Patrick's Youth Center 8PM",
