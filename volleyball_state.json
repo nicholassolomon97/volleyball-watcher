@@ -77,6 +77,17 @@
       "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
     },
+    "c3e4cb14-3e98-4767-aef4-d29eaeb5841e": {
+      "count": "15",
+      "date": "2027-01-04T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Monday 1/4 - Volleyball (6v6) - The Post BK - 100 Dobbin St 6PM",
+      "max": "16",
+      "start": "18:00",
+      "type": "Monday - Volleyball - 6v6",
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
+    },
     "f81d8498-87d6-4bb8-9916-34d2967ff66c": {
       "count": "6",
       "date": "2027-01-05T01:00:00+00:00",
