@@ -23,11 +23,6 @@
       "venue_slug": "chelsea-piers-1"
     }
   },
-  "health": {
-    "alerted": false,
-    "failures": 1,
-    "first_failure": "2026-12-29T08:52:45.150121+00:00"
-  },
   "seen": {
     "05cb4a6b-a40b-4d00-9845-cc0c58a841da": "2026-12-30",
     "11fac1cb-4683-4a39-ba5d-9cab10c30d2b": "2026-12-30",
