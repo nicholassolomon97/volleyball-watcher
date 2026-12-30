@@ -11,6 +11,17 @@
       "venue": "Kotofit - 88 Bishop",
       "venue_slug": "kotofit-88-bishop"
     },
+    "05cb4a6b-a40b-4d00-9845-cc0c58a841da": {
+      "count": "31",
+      "date": "2026-12-30T23:15:00+00:00",
+      "end": "20:00",
+      "full_name": "Wednesday 12/30 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 6:15PM",
+      "max": "32",
+      "start": "18:15",
+      "type": "Wednesday - Volleyball - Murray Hill & Gramercy",
+      "venue": "Baruch College",
+      "venue_slug": "baruch-college"
+    },
     "14a8ea27-9c1b-4a57-83c8-847fbd5acd2e": {
       "count": "14",
       "date": "2027-01-08T00:00:00+00:00",
@@ -67,7 +78,7 @@
       "venue_slug": "st-patricks-youth-center"
     },
     "f566773f-af7d-4480-8d83-8fa3184fa211": {
-      "count": "27",
+      "count": "28",
       "date": "2026-12-30T23:00:00+00:00",
       "end": "19:30",
       "full_name": "Wednesday 12/30 - Volleyball (6v6) - St. Patrick's Youth Center Lower East Side 6PM",
