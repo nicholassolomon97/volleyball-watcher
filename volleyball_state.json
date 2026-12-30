@@ -1,5 +1,16 @@
 {
   "current": {
+    "05cb4a6b-a40b-4d00-9845-cc0c58a841da": {
+      "count": "26",
+      "date": "2026-12-30T23:15:00+00:00",
+      "end": "20:00",
+      "full_name": "Wednesday 12/30 - Volleyball (6v6) - Baruch College Murray Hill & Gramercy 6:15PM",
+      "max": "16",
+      "start": "18:15",
+      "type": "Wednesday - Volleyball - Murray Hill & Gramercy",
+      "venue": "Baruch College",
+      "venue_slug": "baruch-college"
+    },
     "14a8ea27-9c1b-4a57-83c8-847fbd5acd2e": {
       "count": "14",
       "date": "2027-01-08T00:00:00+00:00",
