@@ -65,17 +65,6 @@
       "type": "Wednesday - Volleyball - Lower East Side",
       "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
-    },
-    "f81d8498-87d6-4bb8-9916-34d2967ff66c": {
-      "count": "15",
-      "date": "2027-01-05T01:00:00+00:00",
-      "end": "21:00",
-      "full_name": "Monday 1/4 - Volleyball (6v6) - St. Patrick's Youth Center 8PM",
-      "max": "16",
-      "start": "20:00",
-      "type": "Monday - Volleyball - 6v6",
-      "venue": "St. Patrick's Youth Center 8PM",
-      "venue_slug": "st-patricks-youth-center"
     }
   },
   "seen": {
