@@ -1,5 +1,16 @@
 {
   "current": {
+    "01c2ebac-8683-4fe7-905f-aa065410dcd5": {
+      "count": "0",
+      "date": "2027-01-07T00:00:00+00:00",
+      "end": "20:30",
+      "full_name": "Wednesday 1/6 - Volleyball (6v6) - Kotofit - 88 Bishop Jersey City 7PM",
+      "max": "16",
+      "start": "19:00",
+      "type": "Wednesday - Volleyball - 6v6",
+      "venue": "Kotofit - 88 Bishop",
+      "venue_slug": "kotofit-88-bishop"
+    },
     "14a8ea27-9c1b-4a57-83c8-847fbd5acd2e": {
       "count": "13",
       "date": "2027-01-08T00:00:00+00:00",
@@ -21,9 +32,32 @@
       "type": "Tuesday - Volleyball - Chelsea",
       "venue": "Chelsea Piers",
       "venue_slug": "chelsea-piers-1"
+    },
+    "c7316006-7243-48af-9c80-c992bd28898f": {
+      "count": "3",
+      "date": "2027-01-06T23:00:00+00:00",
+      "end": "19:00",
+      "full_name": "Wednesday 1/6 - Volleyball (6v6) - The Post BK - 100 Dobbin 6PM",
+      "max": "16",
+      "start": "18:00",
+      "type": "Wednesday - Volleyball - 6v6",
+      "venue": "The Post BK - 100 Dobbin St",
+      "venue_slug": "the-post-bk-100-dobbin-st"
+    },
+    "c91f6f12-ef8e-4928-9c4c-f7e818df1b4b": {
+      "count": "0",
+      "date": "2027-01-06T23:15:00+00:00",
+      "end": "19:00",
+      "full_name": "Wednesday 1/6 - Volleyball (6v6) - St. Patrick's Youth Center 6:15PM",
+      "max": "16",
+      "start": "18:15",
+      "type": "Wednesday - Volleyball - 6v6",
+      "venue": "St. Patrick's Youth Center",
+      "venue_slug": "st-patricks-youth-center"
     }
   },
   "seen": {
+    "01c2ebac-8683-4fe7-905f-aa065410dcd5": "2027-01-06",
     "05cb4a6b-a40b-4d00-9845-cc0c58a841da": "2026-12-30",
     "11fac1cb-4683-4a39-ba5d-9cab10c30d2b": "2026-12-30",
     "14a8ea27-9c1b-4a57-83c8-847fbd5acd2e": "2027-01-07",
@@ -38,7 +72,9 @@
     "9fc27cd7-18cc-46f4-bbc9-f15cb3b428c4": "2027-01-05",
     "bcedaf59-54ab-4e90-a04a-71006b46deaa": "2026-12-30",
     "c3e4cb14-3e98-4767-aef4-d29eaeb5841e": "2027-01-04",
+    "c7316006-7243-48af-9c80-c992bd28898f": "2027-01-06",
     "c73a2a3a-fb36-4294-8fe9-bce34465dc38": "2027-01-04",
+    "c91f6f12-ef8e-4928-9c4c-f7e818df1b4b": "2027-01-06",
     "cf2853dd-37b5-4462-8018-2183bdb5e08c": "2027-01-03",
     "f566773f-af7d-4480-8d83-8fa3184fa211": "2026-12-30",
     "f81d8498-87d6-4bb8-9916-34d2967ff66c": "2027-01-04"
