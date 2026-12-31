@@ -1,16 +1,5 @@
 {
   "current": {
-    "c91f6f12-ef8e-4928-9c4c-f7e818df1b4b": {
-      "count": "15",
-      "date": "2027-01-06T23:15:00+00:00",
-      "end": "19:00",
-      "full_name": "Wednesday 1/6 - Volleyball (6v6) - St. Patrick's Youth Center 6:15PM",
-      "max": "16",
-      "start": "18:15",
-      "type": "Wednesday - Volleyball - 6v6",
-      "venue": "St. Patrick's Youth Center",
-      "venue_slug": "st-patricks-youth-center"
-    },
     "fe1f2faa-60e8-4c31-8443-e9df05d765c7": {
       "count": "2",
       "date": "2027-01-08T02:00:00+00:00",
