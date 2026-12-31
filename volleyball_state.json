@@ -1,5 +1,16 @@
 {
   "current": {
+    "7279616f-f761-495c-921d-b33cf4b5ffcc": {
+      "count": "21",
+      "date": "2027-01-07T23:30:00+00:00",
+      "end": "19:45",
+      "full_name": "Thursday 1/7 - Volleyball (6v6) - Baruch College 6:30PM",
+      "max": "32",
+      "start": "18:30",
+      "type": "Thursday - Volleyball - 6v6",
+      "venue": "Baruch College",
+      "venue_slug": "baruch-college"
+    },
     "c91f6f12-ef8e-4928-9c4c-f7e818df1b4b": {
       "count": "10",
       "date": "2027-01-06T23:15:00+00:00",
@@ -10,29 +21,37 @@
       "type": "Wednesday - Volleyball - 6v6",
       "venue": "St. Patrick's Youth Center",
       "venue_slug": "st-patricks-youth-center"
+    },
+    "fe1f2faa-60e8-4c31-8443-e9df05d765c7": {
+      "count": "0",
+      "date": "2027-01-08T02:00:00+00:00",
+      "end": "22:00",
+      "full_name": "Thursday 1/7 - Volleyball (6v6) - Kotofit - 88 Bishop Jersey City 9PM",
+      "max": "14",
+      "start": "21:00",
+      "type": "Thursday - Volleyball - 6v6",
+      "venue": "Kotofit - 88 Bishop",
+      "venue_slug": "kotofit-88-bishop"
     }
   },
   "seen": {
     "01c2ebac-8683-4fe7-905f-aa065410dcd5": "2027-01-06",
-    "05cb4a6b-a40b-4d00-9845-cc0c58a841da": "2026-12-30",
-    "11fac1cb-4683-4a39-ba5d-9cab10c30d2b": "2026-12-30",
     "14a8ea27-9c1b-4a57-83c8-847fbd5acd2e": "2027-01-07",
     "19ff4db1-c3e6-4ca4-bb90-8bcf5888b314": "2027-01-03",
     "3b06da3b-3280-4e98-bf26-18d2c237c9dc": "2027-01-06",
     "5438ab95-b361-47a2-87c2-1c5a1d4476fb": "2027-01-07",
     "6bfaa5b5-f93b-4cd2-97b6-c53b74a0da22": "2027-01-05",
-    "6e67e9f5-4981-48e1-8c61-845e60140156": "2026-12-30",
+    "7279616f-f761-495c-921d-b33cf4b5ffcc": "2027-01-07",
     "74bbb8da-7048-4220-a676-8fc72838db9a": "2027-01-04",
     "8b4f1b23-197f-433a-ab01-7a2554315834": "2027-01-04",
     "994a3f90-5a83-4609-9226-4426cd87bcb0": "2027-01-03",
     "9fc27cd7-18cc-46f4-bbc9-f15cb3b428c4": "2027-01-05",
-    "bcedaf59-54ab-4e90-a04a-71006b46deaa": "2026-12-30",
     "c3e4cb14-3e98-4767-aef4-d29eaeb5841e": "2027-01-04",
     "c7316006-7243-48af-9c80-c992bd28898f": "2027-01-06",
     "c73a2a3a-fb36-4294-8fe9-bce34465dc38": "2027-01-04",
     "c91f6f12-ef8e-4928-9c4c-f7e818df1b4b": "2027-01-06",
     "cf2853dd-37b5-4462-8018-2183bdb5e08c": "2027-01-03",
-    "f566773f-af7d-4480-8d83-8fa3184fa211": "2026-12-30",
-    "f81d8498-87d6-4bb8-9916-34d2967ff66c": "2027-01-04"
+    "f81d8498-87d6-4bb8-9916-34d2967ff66c": "2027-01-04",
+    "fe1f2faa-60e8-4c31-8443-e9df05d765c7": "2027-01-07"
   }
 }
