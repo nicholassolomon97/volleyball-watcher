@@ -1,16 +1,5 @@
 {
   "current": {
-    "7279616f-f761-495c-921d-b33cf4b5ffcc": {
-      "count": "25",
-      "date": "2027-01-07T23:30:00+00:00",
-      "end": "19:45",
-      "full_name": "Thursday 1/7 - Volleyball (6v6) - Baruch College 6:30PM",
-      "max": "32",
-      "start": "18:30",
-      "type": "Thursday - Volleyball - 6v6",
-      "venue": "Baruch College",
-      "venue_slug": "baruch-college"
-    },
     "c91f6f12-ef8e-4928-9c4c-f7e818df1b4b": {
       "count": "10",
       "date": "2027-01-06T23:15:00+00:00",
